@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "landscape",
+    "name": "风景",
+    "nameEn": "Landscape",
+    "description": "山川湖海·日出星河",
+    "icon": "🏔️",
+    "color": "#2D5016",
+    "coverImage": "/images/covers/landscape.jpg"
+  },
+  {
+    "slug": "anime",
+    "name": "动漫",
+    "nameEn": "Anime",
+    "description": "二次元·角色立绘",
+    "icon": "🎭",
+    "color": "#E91E63",
+    "coverImage": "/images/covers/anime.jpg"
+  },
+  {
+    "slug": "abstract",
+    "name": "抽象",
+    "nameEn": "Abstract",
+    "description": "几何·流光·色块",
+    "icon": "🎨",
+    "color": "#9C27B0",
+    "coverImage": "/images/covers/abstract.jpg"
+  },
+  {
+    "slug": "people",
+    "name": "人物",
+    "nameEn": "People",
+    "description": "人像·古风·角色",
+    "icon": "👤",
+    "color": "#DAA520",
+    "coverImage": "/images/covers/people.jpg"
+  },
+  {
+    "slug": "animals",
+    "name": "动物",
+    "nameEn": "Animals",
+    "description": "萌宠·神兽·生灵",
+    "icon": "🐉",
+    "color": "#4CAF50",
+    "coverImage": "/images/covers/animals.jpg"
+  },
+  {
+    "slug": "tech",
+    "name": "科技",
+    "nameEn": "Tech & Sci-fi",
+    "description": "赛博·未来·机甲",
+    "icon": "🤖",
+    "color": "#00BCD4",
+    "coverImage": "/images/covers/tech.jpg"
+  },
+  {
+    "slug": "minimalist",
+    "name": "简约",
+    "nameEn": "Minimalist",
+    "description": "极简·留白·纯粹",
+    "icon": "◻️",
+    "color": "#607D8B",
+    "coverImage": "/images/covers/minimalist.jpg"
+  },
+  {
+    "slug": "art",
+    "name": "艺术",
+    "nameEn": "Art",
+    "description": "油画·水墨·插画",
+    "icon": "🖼️",
+    "color": "#FF5722",
+    "coverImage": "/images/covers/art.jpg"
+  }
+]
