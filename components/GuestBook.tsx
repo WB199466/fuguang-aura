@@ -40,7 +40,7 @@ export default function GuestBook() {
   
   // 追评状态
   const [appendingTo, setAppendingTo] = useState<string | null>(null)
-  const [appendContent, setAppendContent] = useState('')
+  const [appendText, setAppendText] = useState('')
   
   // 图片预览
   const [previewImage, setPreviewImage] = useState<string | null>(null)
@@ -193,16 +193,16 @@ export default function GuestBook() {
 
   // 提交追评
   const handleSubmitAppend = async (messageId: string) => {
-    if (!appendContent.trim()) {
+    if (!appendText.trim()) {
       alert('请输入追评内容')
       return
     }
     
-    const updated = appendContent(messageId, appendContent.trim())
+    const updated = appendContent(messageId, appendText.trim())
     if (updated) {
       setMessages(prev => prev.map(m => m.id === messageId ? updated : m))
       setAppendingTo(null)
-      setAppendContent('')
+      setAppendText('')
     }
   }
 
@@ -564,8 +564,8 @@ export default function GuestBook() {
                       <div className="mt-4 pl-3 border-l-2 border-fg-gold/30 space-y-3">
                         <div className="text-sm text-fg-gold">✏️ 追加内容</div>
                         <textarea
-                          value={appendContent}
-                          onChange={(e) => setAppendContent(e.target.value)}
+                          value={appendText}
+                          onChange={(e) => setAppendText(e.target.value)}
                           placeholder="写下你想补充的内容..."
                           maxLength={200}
                           rows={2}
@@ -575,7 +575,7 @@ export default function GuestBook() {
                           <button
                             onClick={() => {
                               setAppendingTo(null)
-                              setAppendContent('')
+                              setAppendText('')
                             }}
                             className="px-3 py-1 text-sm text-fg-text-secondary hover:text-fg-text"
                           >
@@ -583,7 +583,7 @@ export default function GuestBook() {
                           </button>
                           <button
                             onClick={() => handleSubmitAppend(message.id)}
-                            disabled={!appendContent.trim()}
+                            disabled={!appendText.trim()}
                             className="px-3 py-1 text-sm bg-fg-gold text-fg-bg rounded hover:bg-fg-gold/90 disabled:opacity-50"
                           >
                             发布追评
