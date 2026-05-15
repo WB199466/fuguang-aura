@@ -16,7 +16,8 @@ import CustomizeButton from '@/components/CustomizeButton'
 import CustomRequestPanel from '@/components/CustomRequestPanel'
 import wallpapersData from '@/data/wallpapers.json'
 import categoriesData from '@/data/categories.json'
-import carouselData from '@/data/carousel.json'
+import carouselTopData from '@/data/carousel-top.json'
+import carouselBottomData from '@/data/carousel-bottom.json'
 
 export const metadata: Metadata = {
   title: '浮光 - AI生成高质量壁纸',
@@ -31,6 +32,7 @@ export const metadata: Metadata = {
 interface Wallpaper {
   id: string
   image: string
+  thumbnail?: string
   category: string
   tags?: string[]
   aspectRatio?: '9:16' | '16:9' | '1:1'
@@ -44,11 +46,13 @@ interface Category {
   icon: string
   color: string
   coverImage: string
+  thumbnail?: string
 }
 
 const wallpapers = wallpapersData as Wallpaper[]
 const categories = categoriesData as Category[]
-const carouselItems = carouselData
+const carouselTopItems = carouselTopData
+const carouselBottomItems = carouselBottomData
 
 export default function HomePage() {
   // 分类去重（取唯一的slug）
@@ -95,119 +99,137 @@ export default function HomePage() {
 
       {/* Hero Section - 轮播图作为底层背景，标题叠加在上面 */}
       <section className="relative overflow-hidden" style={{ height: '33.33vh', minHeight: '280px' }}>
-        {/* 轮播图底层 */}
-        <HeroCarousel items={carouselItems} />
+        {/* 轮播图底层 - 使用拆分的 top 和 bottom 数据 */}
+        <HeroCarousel 
+          topItems={carouselTopItems} 
+          bottomItems={carouselBottomItems} 
+        />
 
-        {/* 标题叠加层 */}
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-center">
-          <h1 
-            className="hero-title"
-          >
-            浮光
+        {/* 标题和副标题叠加层 */}
+        <div className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-4">
+          <h1 className="text-4xl md:text-5xl font-bold text-white drop-shadow-lg mb-2">
+            浮光 AURA
           </h1>
-          <p className="text-lg md:text-xl text-fg-text/60 mt-3 tracking-[0.3em]">
-            AI生成 · 高质量壁纸
+          <p className="text-lg text-white/80 drop-shadow-md max-w-2xl">
+            AI 生成 · 东方美学 · 视觉艺术
           </p>
         </div>
       </section>
 
-      {/* 分类导航 - 大封面卡片横铺满 */}
-      <section className="py-8 lg:pr-60">
-        <div className="max-w-7xl mx-auto px-4">
-          {/* 8个分类一行，平铺满整行 */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-3">
+      <main className="container mx-auto px-4 py-8">
+        {/* 分类导航 */}
+        <section className="mb-12">
+          <div className="flex items-center mb-6">
+            <h2 className="text-2xl font-bold text-fg-text flex items-center">
+              <span className="w-1 h-6 bg-fg-gold mr-3"></span>
+              📂 主题分类
+            </h2>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {uniqueCategories.map((category) => (
               <Link
                 key={category.slug}
                 href={`/category/${category.slug}`}
-                className="group relative overflow-hidden rounded-xl aspect-[16/9] cursor-pointer"
+                className="group"
               >
-                {/* 背景图 - 使用 next/image 优化 */}
-                <div 
-                  className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
-                  style={{ 
-                    backgroundImage: `url(${category.coverImage})`,
-                    backgroundColor: category.color,
-                  }}
-                />
-                {/* 暗色遮罩 - hover时变浅 */}
-                <div 
-                  className="absolute inset-0 bg-black/60 group-hover:bg-black/30 transition-all duration-300"
-                  style={{ backgroundColor: `color-mix(in srgb, ${category.color} 30%, rgb(0,0,0))` }}
-                />
-                {/* 分类名称和英文名 */}
-                <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-2 z-10">
-                  <span className="text-xl mb-1">{category.icon}</span>
-                  <span className="text-sm font-bold text-white drop-shadow-lg">{category.name}</span>
-                  <span className="text-xs text-white/70 mt-0.5">{category.nameEn}</span>
+                <div className="relative h-32 rounded-xl overflow-hidden card-hover">
+                  {/* 分类封面 - 使用缩略图 */}
+                  <img
+                    src={category.thumbnail || category.coverImage}
+                    alt={category.name}
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                  />
+                  {/* 渐变遮罩 */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+                  {/* 分类名称 */}
+                  <div className="absolute bottom-3 left-3 right-3">
+                    <div className="flex items-center gap-2">
+                      <span className="text-2xl">{category.icon}</span>
+                      <div>
+                        <h3 className="text-white font-bold">{category.name}</h3>
+                        <p className="text-white/60 text-xs">{category.nameEn}</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </Link>
             ))}
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* 全宽内容区 - 右侧留出侧边栏空间 */}
-      <div className="max-w-7xl mx-auto px-4 lg:pr-60">
-        {/* 热门排行区 - 使用轮播组件 */}
+        {/* 手机壁纸区域 */}
+        {mobileWallpapers.length > 0 && (
+          <section className="mb-12">
+            <div className="flex items-center justify-between mb-6">
+              <h2 className="text-2xl font-bold text-fg-text flex items-center">
+                <span className="w-1 h-6 bg-fg-gold mr-3"></span>
+                📱 手机壁纸
+              </h2>
+              <Link href="/category/mobile" className="text-fg-gold hover:text-fg-gold/80 transition-colors">
+                查看更多 →
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+              {mobileWallpapers.map((wallpaper) => (
+                <WallpaperCard
+                  key={wallpaper.id}
+                  id={wallpaper.id}
+                  image={wallpaper.image}
+                  thumbnail={wallpaper.thumbnail}
+                  category={wallpaper.category}
+                  aspectRatio={wallpaper.aspectRatio || '9:16'}
+                />
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* 热门排行 - 使用缩略图 */}
         <TrendingSection />
 
-        {/* 手机壁纸专区 */}
-        <section className="py-8">
-          <div className="mb-6">
-            <h2 className="text-2xl font-bold text-fg-text flex items-center">
-              <span className="w-1 h-6 bg-fg-gold mr-3"></span>
-              📱 手机壁纸
-            </h2>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            {mobileWallpapers.map((wallpaper) => (
-              <WallpaperCard
-                key={wallpaper.id}
-                id={wallpaper.id}
-                image={wallpaper.image}
-                category={wallpaper.category}
-                tags={wallpaper.tags}
-                aspectRatio="9:16"
-              />
-            ))}
-          </div>
-        </section>
+        {/* 桌面壁纸区域 */}
+        {desktopWallpapers.length > 0 && (
+          <section className="mb-12">
+            <div className="flex items-center justify-between mb-6">
+              <h2 className="text-2xl font-bold text-fg-text flex items-center">
+                <span className="w-1 h-6 bg-fg-gold mr-3"></span>
+                🖥️ 桌面壁纸
+              </h2>
+              <Link href="/category/desktop" className="text-fg-gold hover:text-fg-gold/80 transition-colors">
+                查看更多 →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {desktopWallpapers.map((wallpaper) => (
+                <WallpaperCard
+                  key={wallpaper.id}
+                  id={wallpaper.id}
+                  image={wallpaper.image}
+                  thumbnail={wallpaper.thumbnail}
+                  category={wallpaper.category}
+                  aspectRatio={wallpaper.aspectRatio || '16:9'}
+                />
+              ))}
+            </div>
+          </section>
+        )}
 
-        {/* 桌面壁纸专区 - 16:9横版显示 */}
-        <section className="py-8">
-          <div className="flex items-center justify-between mb-6">
-            <h2 className="text-2xl font-bold text-fg-text flex items-center">
-              <span className="w-1 h-6 bg-fg-gold mr-3"></span>
-              🖥️ 桌面壁纸
-            </h2>
-            <Link 
-              href="/search"
-              className="text-fg-gold hover:text-fg-text transition-colors text-sm flex items-center group"
-            >
-              查看全部
-              <svg className="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </Link>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
-            {desktopWallpapers.map((wallpaper) => (
-              <WallpaperCard
-                key={wallpaper.id}
-                id={wallpaper.id}
-                image={wallpaper.image}
-                category={wallpaper.category}
-                tags={wallpaper.tags}
-                aspectRatio="16:9"
-              />
-            ))}
-          </div>
-        </section>
-
-        {/* 友友留言专区 */}
+        {/* 留言区 */}
         <GuestBook />
-      </div>
+      </main>
+
+      {/* 页脚 */}
+      <footer className="bg-fg-surface py-8 mt-12 border-t border-fg-border/30">
+        <div className="container mx-auto px-4 text-center">
+          <p className="text-fg-text-secondary text-sm">
+            © 2024 浮光 AURA · AI 生成壁纸 · 让光影流动
+          </p>
+          <p className="text-fg-text-secondary/50 text-xs mt-2">
+            Powered by Next.js · fuguang.art
+          </p>
+        </div>
+      </footer>
     </div>
   )
 }

@@ -111,7 +111,8 @@ export default function TrendingSection() {
                   style={{ aspectRatio: '9/16' }}
                 >
                   <img
-                    src={wallpaper.image}
+                    // 使用缩略图
+                    src={wallpaper.thumbnail || wallpaper.image}
                     alt=""
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -146,7 +147,8 @@ export default function TrendingSection() {
                   style={{ aspectRatio: '9/16' }}
                 >
                   <img
-                    src={wallpaper.image}
+                    // 使用缩略图
+                    src={wallpaper.thumbnail || wallpaper.image}
                     alt=""
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"

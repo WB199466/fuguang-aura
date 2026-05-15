@@ -7,6 +7,7 @@ import { incrementDownload, getDownloadCount } from '@/lib/download-stats'
 interface WallpaperCardProps {
   id: string
   image: string
+  thumbnail?: string
   category: string
   tags?: string[]
   aspectRatio?: '9:16' | '16:9' | '1:1'
@@ -34,7 +35,7 @@ const categoryIcons: Record<string, string> = {
   'art': '🖼️',
 }
 
-export default function WallpaperCard({ id, image, category, tags, aspectRatio = '16:9' }: WallpaperCardProps) {
+export default function WallpaperCard({ id, image, thumbnail, category, tags, aspectRatio = '16:9' }: WallpaperCardProps) {
   const gradient = categoryGradients[category] || categoryGradients['minimalist']
   const icon = categoryIcons[category] || '◻️'
   const [imgError, setImgError] = useState(false)
@@ -49,7 +50,7 @@ export default function WallpaperCard({ id, image, category, tags, aspectRatio =
   // 将 aspectRatio 从 "9:16" 格式转换为 CSS 可识别的 "9/16" 格式
   const cssAspectRatio = aspectRatio.replace(':', '/')
 
-  // 快捷下载功能
+  // 快捷下载功能 - 下载原图
   const handleQuickDownload = async (e: React.MouseEvent) => {
     e.preventDefault()
     e.stopPropagation()
@@ -89,7 +90,9 @@ export default function WallpaperCard({ id, image, category, tags, aspectRatio =
         >
           {!imgError ? (
             <img 
-              src={image}
+              // 优先使用缩略图加载，hover时预加载原图
+              src={thumbnail || image}
+              data-src={image}
               alt=""
               loading="lazy"
               className="w-full h-full object-cover transition-opacity duration-500 opacity-0"
@@ -101,54 +104,33 @@ export default function WallpaperCard({ id, image, category, tags, aspectRatio =
             />
           ) : (
             <div 
-              className="w-full h-full flex items-center justify-center animate-gradient-shift"
+              className="absolute inset-0 flex items-center justify-center animate-gradient-shift"
               style={{ background: gradient }}
             >
               <span className="text-5xl opacity-30">{icon}</span>
             </div>
           )}
           
-          {/* Hover Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
-            <div className="flex items-center justify-between w-full">
-              <span className="text-white text-sm font-medium flex items-center">
-                查看详情
-                <svg className="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </span>
-              
-              {/* 快捷下载按钮 */}
-              <button
-                onClick={handleQuickDownload}
-                disabled={isDownloading}
-                className="w-8 h-8 rounded-full bg-fg-gold/90 hover:bg-fg-gold flex items-center justify-center transition-all hover:scale-110 active:scale-95"
-                title="快速下载"
-              >
-                {isDownloading ? (
-                  <svg className="w-4 h-4 text-fg-bg animate-spin" fill="none" viewBox="0 0 24 24">
-                    <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
-                    <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-                  </svg>
-                ) : (
-                  <svg className="w-4 h-4 text-fg-bg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                  </svg>
-                )}
-              </button>
-            </div>
+          {/* 悬停时显示下载按钮 */}
+          <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+            <button
+              onClick={handleQuickDownload}
+              disabled={isDownloading}
+              className="px-4 py-2 bg-fg-gold text-black rounded-lg font-medium hover:bg-fg-gold/90 transition-colors flex items-center gap-2"
+            >
+              {isDownloading ? (
+                <>
+                  <span className="animate-spin">⏳</span>
+                  <span>下载中...</span>
+                </>
+              ) : (
+                <>
+                  <span>⬇️</span>
+                  <span>下载</span>
+                </>
+              )}
+            </button>
           </div>
-
-          {/* Animated border glow on hover */}
-          <div className="absolute inset-0 border-2 border-transparent group-hover:border-fg-gold/50 rounded-lg transition-all duration-300 pointer-events-none" />
-          
-          {/* 下载量显示 - 右下角 */}
-          {downloadCount > 0 && (
-            <div className="absolute bottom-2 right-2 bg-black/60 backdrop-blur-sm rounded-full px-2 py-0.5 flex items-center gap-1">
-              <span className="text-fg-gold text-xs">📥</span>
-              <span className="text-fg-gold text-xs font-medium">{downloadCount}</span>
-            </div>
-          )}
         </div>
       </div>
     </Link>

@@ -6,7 +6,8 @@
     "description": "山川湖海·日出星河",
     "icon": "🏔️",
     "color": "#2D5016",
-    "coverImage": "/images/covers/landscape.jpg"
+    "coverImage": "/images/covers/landscape.jpg",
+    "thumbnail": "/images/thumbs/covers/landscape.webp"
   },
   {
     "slug": "anime",
@@ -15,7 +16,8 @@
     "description": "二次元·角色立绘",
     "icon": "🎭",
     "color": "#E91E63",
-    "coverImage": "/images/covers/anime.jpg"
+    "coverImage": "/images/covers/anime.jpg",
+    "thumbnail": "/images/thumbs/covers/anime.webp"
   },
   {
     "slug": "abstract",
@@ -24,7 +26,8 @@
     "description": "几何·流光·色块",
     "icon": "🎨",
     "color": "#9C27B0",
-    "coverImage": "/images/covers/abstract.jpg"
+    "coverImage": "/images/covers/abstract.jpg",
+    "thumbnail": "/images/thumbs/covers/abstract.webp"
   },
   {
     "slug": "people",
@@ -33,7 +36,8 @@
     "description": "人像·古风·角色",
     "icon": "👤",
     "color": "#DAA520",
-    "coverImage": "/images/covers/people.jpg"
+    "coverImage": "/images/covers/people.jpg",
+    "thumbnail": "/images/thumbs/covers/people.webp"
   },
   {
     "slug": "animals",
@@ -42,7 +46,8 @@
     "description": "萌宠·神兽·生灵",
     "icon": "🐉",
     "color": "#4CAF50",
-    "coverImage": "/images/covers/animals.jpg"
+    "coverImage": "/images/covers/animals.jpg",
+    "thumbnail": "/images/thumbs/covers/animals.webp"
   },
   {
     "slug": "tech",
@@ -51,7 +56,8 @@
     "description": "赛博·未来·机甲",
     "icon": "🤖",
     "color": "#00BCD4",
-    "coverImage": "/images/covers/tech.jpg"
+    "coverImage": "/images/covers/tech.jpg",
+    "thumbnail": "/images/thumbs/covers/tech.webp"
   },
   {
     "slug": "minimalist",
@@ -60,7 +66,8 @@
     "description": "极简·留白·纯粹",
     "icon": "◻️",
     "color": "#607D8B",
-    "coverImage": "/images/covers/minimalist.jpg"
+    "coverImage": "/images/covers/minimalist.jpg",
+    "thumbnail": "/images/thumbs/covers/minimalist.webp"
   },
   {
     "slug": "art",
@@ -69,6 +76,7 @@
     "description": "油画·水墨·插画",
     "icon": "🖼️",
     "color": "#FF5722",
-    "coverImage": "/images/covers/art.jpg"
+    "coverImage": "/images/covers/art.jpg",
+    "thumbnail": "/images/thumbs/covers/art.webp"
   }
 ]

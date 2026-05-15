@@ -10,6 +10,7 @@ import { getAllTags } from '@/lib/data'
 interface Wallpaper {
   id: string
   image: string
+  thumbnail?: string
   category: string
   tags?: string[]
   aspectRatio?: '9:16' | '16:9' | '1:1'
@@ -200,6 +201,7 @@ function SearchContent() {
                   key={wallpaper.id}
                   id={wallpaper.id}
                   image={wallpaper.image}
+                  thumbnail={wallpaper.thumbnail}
                   category={wallpaper.category}
                   tags={wallpaper.tags}
                   aspectRatio={wallpaper.aspectRatio}

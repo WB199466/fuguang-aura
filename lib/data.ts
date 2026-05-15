@@ -23,7 +23,7 @@ export function searchWallpapers(query: string): Wallpaper[] {
   const lowerQuery = query.toLowerCase();
   return wallpapers.filter(w => 
     w.category.toLowerCase().includes(lowerQuery) ||
-    w.prompt.positive.toLowerCase().includes(lowerQuery) ||
+    w.prompt?.positive.toLowerCase().includes(lowerQuery) ||
     w.tags?.some(tag => tag.toLowerCase().includes(lowerQuery))
   );
 }

@@ -4,14 +4,16 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/generate-manifest.js && next build",
+    "build": "node scripts/generate-thumbnails.js && node scripts/generate-manifest.js && next build",
     "start": "next start",
-    "generate": "node scripts/generate-manifest.js"
+    "generate": "node scripts/generate-thumbnails.js && node scripts/generate-manifest.js",
+    "thumbnails": "node scripts/generate-thumbnails.js"
   },
   "dependencies": {
     "next": "^14.2.0",
     "react": "^18.3.0",
-    "react-dom": "^18.3.0"
+    "react-dom": "^18.3.0",
+    "sharp": "^0.33.5"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",

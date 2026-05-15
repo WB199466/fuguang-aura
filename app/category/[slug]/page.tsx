@@ -8,9 +8,10 @@ import categoriesData from '@/data/categories.json'
 interface Wallpaper {
   id: string
   image: string
+  thumbnail?: string
   category: string
   tags?: string[]
-  aspectRatio?: '9:16' | '16:9'
+  aspectRatio?: '9:16' | '16:9' | '1:1'
   createdAt: string
 }
 
@@ -22,6 +23,7 @@ interface Category {
   icon: string
   color: string
   coverImage: string
+  thumbnail?: string
 }
 
 const wallpapers = wallpapersData as Wallpaper[]
@@ -91,11 +93,11 @@ export default async function CategoryPage({ params }: PageProps) {
             background: `linear-gradient(135deg, ${category.color}40, ${category.color}20)`,
           }}
         >
-          {/* 封面背景图（带暗色遮罩） */}
+          {/* 封面背景图（使用缩略图，带暗色遮罩） */}
           <div 
             className="absolute inset-0 bg-cover bg-center"
             style={{ 
-              backgroundImage: `url(${category.coverImage})`,
+              backgroundImage: `url(${category.thumbnail || category.coverImage})`,
             }}
           >
             <div className="absolute inset-0 bg-black/50" />
@@ -120,6 +122,7 @@ export default async function CategoryPage({ params }: PageProps) {
                 key={wallpaper.id}
                 id={wallpaper.id}
                 image={wallpaper.image}
+                thumbnail={wallpaper.thumbnail}
                 category={wallpaper.category}
                 tags={wallpaper.tags}
                 aspectRatio={wallpaper.aspectRatio}

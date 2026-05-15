@@ -4,10 +4,12 @@ import { useEffect, useRef } from 'react'
 
 interface CarouselItem {
   image: string
+  thumbnail?: string
 }
 
 interface HeroCarouselProps {
-  items: CarouselItem[]
+  topItems: CarouselItem[]
+  bottomItems: CarouselItem[]
 }
 
 // 占位渐变背景
@@ -22,7 +24,7 @@ const gradients = [
   'linear-gradient(135deg, #BF360C 0%, #FF6D00 100%)',
 ]
 
-export default function HeroCarousel({ items }: HeroCarouselProps) {
+export default function HeroCarousel({ topItems, bottomItems }: HeroCarouselProps) {
   const containerRef = useRef<HTMLDivElement>(null)
   const row1Ref = useRef<HTMLDivElement>(null)
   const row2Ref = useRef<HTMLDivElement>(null)
@@ -32,14 +34,22 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
   const animationRef = useRef<number>()
 
   // 如果没有图片，用渐变占位
-  const displayItems = items.length > 0 
-    ? items 
+  const displayTopItems = topItems.length > 0 
+    ? topItems 
     : gradients.map((g, i) => ({ image: '', gradient: g, id: i }))
+  
+  const displayBottomItems = bottomItems.length > 0 
+    ? bottomItems 
+    : gradients.map((g, i) => ({ image: '', gradient: g, id: i + 100 }))
 
   // 自动丝滑滚动 - 使用 transform 替代 scrollLeft
   useEffect(() => {
     const container = containerRef.current
-    if (!container || displayItems.length <= 2) return
+    if (!container) return
+    
+    // 上下两行独立判断，但同步滚动
+    const totalItems = Math.max(displayTopItems.length, displayBottomItems.length)
+    if (totalItems <= 2) return
 
     const itemWidth = container.offsetWidth / 3 // 每项宽度
     let lastTime = performance.now()
@@ -52,7 +62,7 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
         
         positionRef.current += speed * deltaTime
         // 无缝循环：滚到一半时重置
-        const totalWidth = itemWidth * displayItems.length
+        const totalWidth = itemWidth * totalItems
         if (positionRef.current >= totalWidth) {
           positionRef.current = 0
         }
@@ -76,7 +86,7 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
         cancelAnimationFrame(animationRef.current)
       }
     }
-  }, [displayItems.length])
+  }, [displayTopItems.length, displayBottomItems.length])
 
   // 鼠标悬停暂停
   const handleMouseEnter = () => {
@@ -88,11 +98,8 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
   }
 
   // 为无缝循环，将数据复制一份
-  const loopItems = [...displayItems, ...displayItems]
-
-  // 计算每行的半图偏移量
-  const halfItemWidth = '12.5vw'
-  const minHalfItemWidth = '100px'
+  const loopTopItems = [...displayTopItems, ...displayTopItems]
+  const loopBottomItems = [...displayBottomItems, ...displayBottomItems]
 
   return (
     <div 
@@ -110,14 +117,14 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
         style={{ background: 'linear-gradient(to bottom, rgba(10,10,10,0.3) 0%, transparent 20%, transparent 80%, rgba(10,10,10,0.6) 100%)' }} 
       />
 
-      {/* 第一行 - 上排，从右到左滚动 */}
+      {/* 第一行 - 上排，显示 topItems，从右到左滚动 */}
       <div className="absolute top-0 left-0 right-0 overflow-hidden" style={{ height: '50%' }}>
         <div 
           ref={row1Ref}
           className="flex items-center h-full"
           style={{ willChange: 'transform' }}
         >
-          {loopItems.map((item, index) => {
+          {loopTopItems.map((item, index) => {
             const gradientIndex = index % gradients.length
             return (
               <div 
@@ -126,8 +133,9 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
                 style={{ width: '25vw', minWidth: '180px', aspectRatio: '16/9' }}
               >
                 {'image' in item && item.image ? (
+                  // 使用缩略图（960px宽的轮播图缩略图）
                   <img 
-                    src={item.image} 
+                    src={'thumbnail' in item ? (item.thumbnail || item.image) : item.image} 
                     alt="" 
                     className="w-full h-full object-cover"
                   />
@@ -143,7 +151,7 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
         </div>
       </div>
 
-      {/* 第二行 - 下排，错位半张图 */}
+      {/* 第二行 - 下排，显示 bottomItems，错位半张图 */}
       <div className="absolute bottom-0 left-0 right-0 overflow-hidden" style={{ height: '50%' }}>
         {/* 偏移半张图片形成砖砌效果 */}
         <div 
@@ -154,7 +162,7 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
             marginLeft: `calc(12.5vw / 2)`,
           }}
         >
-          {loopItems.map((item, index) => {
+          {loopBottomItems.map((item, index) => {
             const gradientIndex = index % gradients.length
             return (
               <div 
@@ -163,8 +171,9 @@ export default function HeroCarousel({ items }: HeroCarouselProps) {
                 style={{ width: '25vw', minWidth: '180px', aspectRatio: '16/9' }}
               >
                 {'image' in item && item.image ? (
+                  // 使用缩略图（960px宽的轮播图缩略图）
                   <img 
-                    src={item.image} 
+                    src={'thumbnail' in item ? (item.thumbnail || item.image) : item.image} 
                     alt="" 
                     className="w-full h-full object-cover"
                   />

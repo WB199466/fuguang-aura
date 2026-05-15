@@ -13,10 +13,11 @@ import { incrementDownload, getDownloadCount } from '@/lib/download-stats'
 interface Wallpaper {
   id: string
   image: string
+  thumbnail?: string
   category: string
   tags?: string[]
-  aspectRatio?: '9:16' | '16:9'
-  prompt: {
+  aspectRatio?: '9:16' | '16:9' | '1:1'
+  prompt?: {
     positive: string
     negative: string
     model: string
@@ -339,7 +340,7 @@ export default function WallpaperDetailPage() {
                 </svg>
               </button>
               
-              {showPrompt && (
+              {showPrompt && wallpaper.prompt && (
                 <div className="p-4 pt-0">
                   <PromptBlock
                     positive={wallpaper.prompt.positive}
@@ -381,6 +382,7 @@ export default function WallpaperDetailPage() {
                       key={wp.id}
                       id={wp.id}
                       image={wp.image}
+                      thumbnail={wp.thumbnail}
                       category={wp.category}
                     />
                   ))}
