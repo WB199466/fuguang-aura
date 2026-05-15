@@ -36,14 +36,24 @@ function getThumbnailPath(imagePath, thumbnailMap) {
   return thumbPath;
 }
 
-// 1. 生成轮播数据 - 分别处理 top 和 bottom
+// 加载缩略图映射
+const thumbnailMap = loadThumbnailMap();
+
+// 1. 生成轮播数据 - 分别处理 top 和 bottom，并为每张图添加缩略图
 const carouselTopDir = path.join(IMAGES_DIR, 'carousel-top');
 const carouselBottomDir = path.join(IMAGES_DIR, 'carousel-bottom');
 const carouselTopImages = getImagesFromDir(carouselTopDir);
 const carouselBottomImages = getImagesFromDir(carouselBottomDir);
 
-const carouselTopData = carouselTopImages.map(img => ({ image: img }));
-const carouselBottomData = carouselBottomImages.map(img => ({ image: img }));
+// 为轮播图添加缩略图字段
+const carouselTopData = carouselTopImages.map(img => ({
+  image: img,
+  thumbnail: getThumbnailPath(img, thumbnailMap)
+}));
+const carouselBottomData = carouselBottomImages.map(img => ({
+  image: img,
+  thumbnail: getThumbnailPath(img, thumbnailMap)
+}));
 
 fs.writeFileSync(
   path.join(DATA_DIR, 'carousel-top.json'),
@@ -57,7 +67,7 @@ fs.writeFileSync(
 );
 console.log(`✅ carousel-bottom.json: ${carouselBottomImages.length} images`);
 
-// 兼容旧版 - 合并两份数据生成旧的 carousel.json（可选）
+// 兼容旧版 - 合并两份数据生成旧的 carousel.json
 const combinedCarousel = [...carouselTopData, ...carouselBottomData];
 fs.writeFileSync(
   path.join(DATA_DIR, 'carousel.json'),
@@ -67,7 +77,6 @@ console.log(`✅ carousel.json (combined): ${combinedCarousel.length} images`);
 
 // 2. 生成分类封面
 const categoriesData = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'categories.json'), 'utf-8'));
-const thumbnailMap = loadThumbnailMap();
 const coversDir = path.join(IMAGES_DIR, 'covers');
 categoriesData.forEach(cat => {
   const coverPath = `/images/covers/${cat.slug}.jpg`;
@@ -115,17 +124,3 @@ fs.writeFileSync(
   JSON.stringify(wallpapers, null, 2)
 );
 console.log(`✅ wallpapers.json: ${wallpapers.length} wallpapers with thumbnail fields`);
-
-// 5. 生成 category-images.json 各图片的缩略图路径
-const categoryImagesWithThumbnails = {};
-categories.forEach(cat => {
-  categoryImagesWithThumbnails[cat] = categoryImages[cat].map(img => ({
-    original: img,
-    thumbnail: getThumbnailPath(img, thumbnailMap)
-  }));
-});
-fs.writeFileSync(
-  path.join(DATA_DIR, 'category-images.json'),
-  JSON.stringify(categoryImagesWithThumbnails, null, 2)
-);
-console.log('✅ category-images.json: thumbnail fields added');
