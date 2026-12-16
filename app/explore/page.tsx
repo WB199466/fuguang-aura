@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 }
 
 interface ExplorePageProps {
-  searchParams?: Record<string, string | string[] | undefined>
+  searchParams?: Promise<Record<string, string | string[] | undefined>>
 }
 
 /**
@@ -20,7 +20,8 @@ interface ExplorePageProps {
  * 分类、12 张初始画廊、榜单、专题、关于、页脚、两个原生 dialog ），
  * 之后由 <ExploreApp> 接管筛选 / 搜索 / 排序 / URL 同步 / 详情弹层 / 投稿 / 喜欢。
  */
-export default function ExplorePage({ searchParams }: ExplorePageProps) {
-  const initialFilter = parseExploreSearchParams(searchParams)
+export default async function ExplorePage({ searchParams }: ExplorePageProps) {
+  const resolvedSearchParams = (await searchParams) ?? {}
+  const initialFilter = parseExploreSearchParams(resolvedSearchParams)
   return <ExploreApp initialFilter={initialFilter} />
 }

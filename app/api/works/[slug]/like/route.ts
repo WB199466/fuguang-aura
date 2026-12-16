@@ -20,7 +20,7 @@ export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 
 interface RouteContext {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 /**
@@ -33,8 +33,9 @@ interface RouteContext {
  * - 安全闸（先于业务逻辑）：有 Origin 且非同源 → 403 FORBIDDEN；Content-Type 不是 application/json
  *   → 415 UNSUPPORTED_MEDIA_TYPE；同 IP 60 秒超过 90 次 → 429 RATE_LIMITED + Retry-After
  */
-export function POST(request: NextRequest, { params }: RouteContext) {
+export async function POST(request: NextRequest, { params }: RouteContext) {
   return guard(async () => {
+    const { slug } = await params
     const crossOrigin = crossOriginResponse(request)
     if (crossOrigin) return crossOrigin
     const contentType = jsonContentTypeResponse(request)
@@ -44,7 +45,7 @@ export function POST(request: NextRequest, { params }: RouteContext) {
     const limit = consumeMemoryRateLimit(`like:${clientIp(request)}`, LIKE_RATE_LIMIT)
     if (!limit.allowed) return rateLimited(limit.retryAfterSeconds, '操作太频繁，请稍后再试')
 
-    if (!findWork(params.slug)) return notFound()
+    if (!findWork(slug)) return notFound()
 
     const body = await readJsonBody(request, LIKE_BODY_MAX_BYTES)
     if (!body.ok) return body.response
@@ -55,7 +56,7 @@ export function POST(request: NextRequest, { params }: RouteContext) {
     }
 
     const visitor = resolveVisitor(request)
-    const result = setLike(params.slug, visitor.visitorId, validated.value.like)
+    const result = setLike(slug, visitor.visitorId, validated.value.like)
     if (!result) return notFound()
 
     const response = jsonResponse(result, 200, { Vary: 'Cookie' })

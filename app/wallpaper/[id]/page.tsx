@@ -16,7 +16,7 @@ import { ResolutionDownload } from '@/components/fuguang/explore/ResolutionDownl
 import '../../explore.css'
 
 interface WallpaperPageProps {
-  params: { id: string }
+  params: Promise<{ id: string }>
 }
 
 const DEVICE_LABEL: Record<Work['device'], string> = {
@@ -52,8 +52,9 @@ function relatedWorks(current: Work): Work[] {
     .slice(0, 3)
 }
 
-export function generateMetadata({ params }: WallpaperPageProps): Metadata {
-  const work = getWork(params.id)
+export async function generateMetadata({ params }: WallpaperPageProps): Promise<Metadata> {
+  const { id } = await params
+  const work = getWork(id)
   if (!work) {
     return { title: '未找到这张壁纸', robots: { index: false, follow: false } }
   }
@@ -76,8 +77,9 @@ export function generateMetadata({ params }: WallpaperPageProps): Metadata {
  * - 大图用 1080P 基准图（非缩略图）；清晰度选择器可切 2K/4K，无 JS 时默认直链下载最高档。
  * - 站内入口保持同一套筛选 URL 契约：/explore?category=... /explore?color=... 等。
  */
-export default function WallpaperPage({ params }: WallpaperPageProps) {
-  const work = getWork(params.id)
+export default async function WallpaperPage({ params }: WallpaperPageProps) {
+  const { id } = await params
+  const work = getWork(id)
   if (!work) notFound()
 
   const category = categoryMap[work.category]

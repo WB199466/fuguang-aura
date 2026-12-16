@@ -1,0 +1,163 @@
+
+> fuguang-wallpaper@1.0.0 build
+> next build
+
+▲ Next.js 16.5.2 (Turbopack)
+⚠ React 18 support is deprecated in Next.js 16 and will be removed in Next.js 17. Please upgrade to React 19. Learn more: https://nextjs.org/docs/messages/react-version
+✓ Running next.config.js took 29ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 702ms
+  Running TypeScript ...
+  Finished TypeScript in 2.0s ...
+  Collecting page data using 14 workers ...
+  Generating static pages using 14 workers (0/5) ...
+  Generating static pages using 14 workers (1/5) 
+  Generating static pages using 14 workers (2/5) 
+  Generating static pages using 14 workers (3/5) 
+✓ Generating static pages using 14 workers (5/5) in 273ms
+Turbopack build encountered 5 warnings:
+./lib/fuguang/store.ts:100:11
+Warning: Dynamic filesystem access causes tracing of the whole project
+  [90m 98 |[0m   [36mlet[0m raw: string
+  [90m 99 |[0m   [36mtry[0m {
+[33m[1m>[0m [90m100 |[0m     raw = readFileSync(file, [32m'utf8'[0m)
+  [90m    |[0m           [33m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m101 |[0m   } [36mcatch[0m (err) {
+  [90m102 |[0m     [36mif[0m (errnoCode(err) === [32m'ENOENT'[0m) [36mreturn[0m [36mundefined[0m
+  [90m103 |[0m     [36mthrow[0m err
+
+Static analysis determined that this filesystem access causes the whole project to be traced and included in the output.
+This is usually unintentional and leads to all source files (including the public folder) to be deployed as part of the server code.
+This can slow down deployments or lead to failures when size limits are exceeded.
+To resolve this, you can
+- make sure the path is statically scoped to some subfolder, for example path.join(process.cwd(), 'data', bar), or
+- only use them in development, or
+- opt out by adding an ignore comment to the highlighted call: fs.readFileSync(/*turbopackIgnore: true*/ ...), or
+- remove them.
+
+Import trace:
+  App Route:
+    ./lib/fuguang/store.ts
+    ./app/api/works/[slug]/like/route.ts
+
+
+./lib/fuguang/store.ts:668:15
+Warning: Dynamic filesystem access causes tracing of the whole project
+  [90m666 |[0m   [36mlet[0m entries: string[]
+  [90m667 |[0m   [36mtry[0m {
+[33m[1m>[0m [90m668 |[0m     entries = readdirSync(dir)
+  [90m    |[0m               [33m[1m^^^^^^^^^^^^^^^^[0m
+  [90m669 |[0m   } [36mcatch[0m (err) {
+  [90m670 |[0m     [36mif[0m (errnoCode(err) === [32m'ENOENT'[0m) [36mreturn[0m []
+  [90m671 |[0m     [36mthrow[0m err
+
+Static analysis determined that this filesystem access causes the whole project to be traced and included in the output.
+This is usually unintentional and leads to all source files (including the public folder) to be deployed as part of the server code.
+This can slow down deployments or lead to failures when size limits are exceeded.
+To resolve this, you can
+- make sure the path is statically scoped to some subfolder, for example path.join(process.cwd(), 'data', bar), or
+- only use them in development, or
+- opt out by adding an ignore comment to the highlighted call: fs.readdir(/*turbopackIgnore: true*/ ...), or
+- remove them.
+
+Import trace:
+  App Route:
+    ./lib/fuguang/store.ts
+    ./app/api/works/[slug]/like/route.ts
+
+
+./lib/fuguang/store.ts:709:9
+Warning: Dynamic filesystem access causes tracing of the whole project
+  [90m707 |[0m   }
+  [90m708 |[0m   [36mtry[0m {
+[33m[1m>[0m [90m709 |[0m     [36mif[0m (readdirSync(dir).length === [35m0[0m) rmdirSync(dir)
+  [90m    |[0m         [33m[1m^^^^^^^^^^^^^^^^[0m
+  [90m710 |[0m   } [36mcatch[0m {
+  [90m711 |[0m     [90m/* 目录非空或被占用：保留即可 */[0m
+  [90m712 |[0m   }
+
+Static analysis determined that this filesystem access causes the whole project to be traced and included in the output.
+This is usually unintentional and leads to all source files (including the public folder) to be deployed as part of the server code.
+This can slow down deployments or lead to failures when size limits are exceeded.
+To resolve this, you can
+- make sure the path is statically scoped to some subfolder, for example path.join(process.cwd(), 'data', bar), or
+- only use them in development, or
+- opt out by adding an ignore comment to the highlighted call: fs.readdir(/*turbopackIgnore: true*/ ...), or
+- remove them.
+
+Import trace:
+  App Route:
+    ./lib/fuguang/store.ts
+    ./app/api/works/[slug]/like/route.ts
+
+
+./lib/fuguang/store.ts:97:16
+Warning: Dynamic filesystem access causes tracing of the whole project
+  [90m 95 |[0m
+  [90m 96 |[0m [36mfunction[0m readJsonFile(filename: string): unknown | [36mundefined[0m {
+[33m[1m>[0m [90m 97 |[0m   [36mconst[0m file = path.join(getDataDir(), filename)
+  [90m    |[0m                [33m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 98 |[0m   [36mlet[0m raw: string
+  [90m 99 |[0m   [36mtry[0m {
+  [90m100 |[0m     raw = readFileSync(file, [32m'utf8'[0m)
+
+Static analysis determined that this filesystem access causes the whole project to be traced and included in the output.
+This is usually unintentional and leads to all source files (including the public folder) to be deployed as part of the server code.
+This can slow down deployments or lead to failures when size limits are exceeded.
+To resolve this, you can
+- make sure the path is statically scoped to some subfolder, for example path.join(process.cwd(), 'data', bar), or
+- only use them in development, or
+- opt out by adding an ignore comment to the highlighted call: path.join(/*turbopackIgnore: true*/ ...), or
+- remove them.
+
+Import trace:
+  App Route:
+    ./lib/fuguang/store.ts
+    ./app/api/works/[slug]/like/route.ts
+
+
+./lib/fuguang/store.ts:679:18
+Warning: Dynamic filesystem access causes tracing of the whole project
+  [90m677 |[0m     [36mif[0m (!isKnown && !isTmp) [36mcontinue[0m
+  [90m678 |[0m     [36mtry[0m {
+[33m[1m>[0m [90m679 |[0m       unlinkSync(path.join(dir, name))
+  [90m    |[0m                  [33m[1m^^^^^^^^^^^^^^^^^^^^[0m
+  [90m680 |[0m       removed.push(name)
+  [90m681 |[0m     } [36mcatch[0m (err) {
+  [90m682 |[0m       [36mif[0m (errnoCode(err) !== [32m'ENOENT'[0m) [36mthrow[0m err
+
+Static analysis determined that this filesystem access causes the whole project to be traced and included in the output.
+This is usually unintentional and leads to all source files (including the public folder) to be deployed as part of the server code.
+This can slow down deployments or lead to failures when size limits are exceeded.
+To resolve this, you can
+- make sure the path is statically scoped to some subfolder, for example path.join(process.cwd(), 'data', bar), or
+- only use them in development, or
+- opt out by adding an ignore comment to the highlighted call: path.join(/*turbopackIgnore: true*/ ...), or
+- remove them.
+
+Import trace:
+  App Route:
+    ./lib/fuguang/store.ts
+    ./app/api/works/[slug]/like/route.ts
+
+
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/health
+├ ƒ /api/me
+├ ƒ /api/submissions
+├ ƒ /api/works
+├ ƒ /api/works/[slug]
+├ ƒ /api/works/[slug]/download
+├ ƒ /api/works/[slug]/like
+├ ƒ /explore
+└ ƒ /wallpaper/[id]
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

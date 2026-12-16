@@ -6,16 +6,17 @@ export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 
 interface RouteContext {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 /**
  * GET /api/works/[slug] → 200 { work（含有效 likes）, likes, downloads }
  * 未知 slug → 404 NOT_FOUND。
  */
-export function GET(_request: NextRequest, { params }: RouteContext) {
-  return guard(() => {
-    const detail = getWorkDetail(params.slug)
+export async function GET(_request: NextRequest, { params }: RouteContext) {
+  return guard(async () => {
+    const { slug } = await params
+    const detail = getWorkDetail(slug)
     if (!detail) return notFound()
     return jsonResponse(detail)
   })

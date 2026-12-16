@@ -20,7 +20,7 @@ export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
 
 interface RouteContext {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 /**
@@ -39,8 +39,9 @@ interface RouteContext {
  * UNSUPPORTED_MEDIA_TYPE；同 IP 60 秒超过 60 次 → 429 RATE_LIMITED + Retry-After。
  * （前端 requestDownload 是无 body 的 fetch POST，不带 Content-Type，必须放行缺省。）
  */
-export function POST(request: NextRequest, { params }: RouteContext) {
-  return guard(() => {
+export async function POST(request: NextRequest, { params }: RouteContext) {
+  return guard(async () => {
+    const { slug } = await params
     const crossOrigin = crossOriginResponse(request)
     if (crossOrigin) return crossOrigin
     const contentType = jsonOrAbsentContentTypeResponse(request)
@@ -49,7 +50,7 @@ export function POST(request: NextRequest, { params }: RouteContext) {
     const limit = consumeMemoryRateLimit(`download:${clientIp(request)}`, DOWNLOAD_RATE_LIMIT)
     if (!limit.allowed) return rateLimited(limit.retryAfterSeconds, '操作太频繁，请稍后再试')
 
-    const work = findWork(params.slug)
+    const work = findWork(slug)
     if (!work) return notFound()
 
     const requestedRes = request.nextUrl.searchParams.get('res')
@@ -58,7 +59,7 @@ export function POST(request: NextRequest, { params }: RouteContext) {
       return jsonError(400, 'INVALID_QUERY', '该壁纸不支持所选分辨率档位。')
     }
 
-    const downloads = recordDownload(params.slug)
+    const downloads = recordDownload(slug)
     if (downloads === undefined) return notFound()
 
     const resolution = parseResolution(target?.res ?? work.res)
