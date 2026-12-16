@@ -11,7 +11,7 @@ import {
   SUBMISSION_BODY_MAX_BYTES,
 } from '../_lib/http'
 import { clientIp } from '../_lib/visitor'
-import { consumeSubmissionAttempt, createSubmission } from '@/lib/fuguang/store'
+import { consumeSubmissionAttempt, createSubmission } from '@/lib/fuguang/store-runtime'
 import { isHoneypotFilled, validateSubmission } from '@/lib/fuguang/validation'
 
 export const runtime = 'nodejs'
@@ -47,7 +47,7 @@ export async function POST(request: NextRequest) {
 
     if (!body.ok) {
       // 无法解析的请求体同样可能是机器人刷接口：占一次配额后再返回原错误。
-      const limit = consumeSubmissionAttempt(ip)
+      const limit = await consumeSubmissionAttempt(ip)
       if (!limit.allowed) return rateLimited(limit.retryAfterSeconds)
       return body.response
     }
@@ -57,7 +57,7 @@ export async function POST(request: NextRequest) {
       return jsonResponse({ ok: true, id: 'discarded' }, 201)
     }
 
-    const limit = consumeSubmissionAttempt(ip)
+    const limit = await consumeSubmissionAttempt(ip)
     if (!limit.allowed) return rateLimited(limit.retryAfterSeconds)
 
     const validated = validateSubmission(body.value)
@@ -65,7 +65,7 @@ export async function POST(request: NextRequest) {
       return jsonError(400, 'VALIDATION_ERROR', '请检查填写内容后重试', validated.fields)
     }
 
-    const record = createSubmission(validated.value)
+    const record = await createSubmission(validated.value)
     return jsonResponse({ ok: true, id: record.id }, 201)
   })
 }

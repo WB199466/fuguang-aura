@@ -13,7 +13,8 @@ import {
 } from '../../../_lib/http'
 import { consumeMemoryRateLimit, LIKE_RATE_LIMIT } from '../../../_lib/rate-limit'
 import { attachVisitorCookie, clientIp, resolveVisitor } from '../../../_lib/visitor'
-import { findWork, setLike } from '@/lib/fuguang/store'
+import { findWork } from '@/lib/fuguang/store'
+import { setLike } from '@/lib/fuguang/store-runtime'
 import { validateLikeBody } from '@/lib/fuguang/validation'
 
 export const runtime = 'nodejs'
@@ -56,7 +57,7 @@ export async function POST(request: NextRequest, { params }: RouteContext) {
     }
 
     const visitor = resolveVisitor(request)
-    const result = setLike(slug, visitor.visitorId, validated.value.like)
+    const result = await setLike(slug, visitor.visitorId, validated.value.like)
     if (!result) return notFound()
 
     const response = jsonResponse(result, 200, { Vary: 'Cookie' })

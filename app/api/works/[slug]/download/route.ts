@@ -11,7 +11,8 @@ import {
 } from '../../../_lib/http'
 import { consumeMemoryRateLimit, DOWNLOAD_RATE_LIMIT } from '../../../_lib/rate-limit'
 import { clientIp } from '../../../_lib/visitor'
-import { findWork, recordDownload } from '@/lib/fuguang/store'
+import { findWork } from '@/lib/fuguang/store'
+import { recordDownload } from '@/lib/fuguang/store-runtime'
 import { parseResolution } from '@/lib/fuguang/validation'
 import { findResolution } from '@/lib/fuguang/resolutions'
 import { buildDownloadFilename } from '@/lib/fuguang/client/ui'
@@ -59,7 +60,7 @@ export async function POST(request: NextRequest, { params }: RouteContext) {
       return jsonError(400, 'INVALID_QUERY', '该壁纸不支持所选分辨率档位。')
     }
 
-    const downloads = recordDownload(slug)
+    const downloads = await recordDownload(slug)
     if (downloads === undefined) return notFound()
 
     const resolution = parseResolution(target?.res ?? work.res)

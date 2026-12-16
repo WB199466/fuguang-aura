@@ -1,6 +1,6 @@
 import type { NextRequest } from 'next/server'
 import { guard, jsonResponse, methodNotAllowed, notFound } from '../../_lib/http'
-import { getWorkDetail } from '@/lib/fuguang/store'
+import { getWorkDetail } from '@/lib/fuguang/store-runtime'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -16,7 +16,7 @@ interface RouteContext {
 export async function GET(_request: NextRequest, { params }: RouteContext) {
   return guard(async () => {
     const { slug } = await params
-    const detail = getWorkDetail(slug)
+    const detail = await getWorkDetail(slug)
     if (!detail) return notFound()
     return jsonResponse(detail)
   })
