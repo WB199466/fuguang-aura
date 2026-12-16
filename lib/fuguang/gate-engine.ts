@@ -306,7 +306,9 @@ export function createGateGalaxy(
   let bgCanvas: HTMLCanvasElement | null = null
   let coreGlow: HTMLCanvasElement | null = null
   let dustSprites: HTMLCanvasElement[] = []
-  const sprites: Array<HTMLCanvasElement | null> = items.map(() => null)
+  // 先用统一朱砂星粒即时点亮星盘；每张真图就绪后再逐颗换成对应缩略图。
+  // 这样慢网络下不会因为等待 36 张图而空转，超时后晚到的图也能补上。
+  const sprites: Array<HTMLCanvasElement | null> = items.map(() => makeFallbackSprite())
   const loaded: boolean[] = items.map(() => false)
   const loadTimers = new Set<number>()
 
@@ -422,7 +424,10 @@ export function createGateGalaxy(
     return c
   }
 
-  function loadImage(src: string): Promise<HTMLImageElement | null> {
+  function loadImage(
+    src: string,
+    onLate: (img: HTMLImageElement) => void,
+  ): Promise<HTMLImageElement | null> {
     return new Promise(resolve => {
       let settled = false
       let timer = 0
@@ -437,9 +442,12 @@ export function createGateGalaxy(
         }
         resolve(value)
       }
-      timer = window.setTimeout(() => done(null), 5000)
+      timer = window.setTimeout(() => done(null), 9000)
       loadTimers.add(timer)
-      img.onload = () => done(img)
+      img.onload = () => {
+        if (settled) onLate(img)
+        else done(img)
+      }
       img.onerror = () => done(null)
       img.src = src
     })
@@ -447,10 +455,14 @@ export function createGateGalaxy(
 
   const spritesReady = Promise.all(
     items.map((item, idx) =>
-      loadImage(item.thumb).then(img => {
-        if (destroyed) return
-        loaded[idx] = !!(img && img.naturalWidth > 0)
-        sprites[idx] = loaded[idx] && img ? makeSprite(img, item) : makeFallbackSprite()
+      loadImage(item.thumb, img => {
+        if (destroyed || !img.naturalWidth) return
+        loaded[idx] = true
+        sprites[idx] = makeSprite(img, item)
+      }).then(img => {
+        if (destroyed || !img || !img.naturalWidth) return
+        loaded[idx] = true
+        sprites[idx] = makeSprite(img, item)
       }),
     ),
   ).then(() => {

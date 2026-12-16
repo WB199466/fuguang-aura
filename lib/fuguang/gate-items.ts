@@ -23,7 +23,8 @@ export function buildGateItems(works: readonly Work[], categories: readonly Cate
       orientation: isDesktop ? 'landscape' : 'portrait',
       device: w.device || 'phone',
       weight: w.legacy ? 0.58 : 1.15,
-      thumb: w.thumb,
+      // 星门一次载入 36 张 256px 轻量图；星门外的列表仍使用完整缩略图。
+      thumb: `/v2/gate-thumbs/${w.slug}.webp`,
       kind: '星粒 · ' + categoryName,
       meta: (w.author || '浮光') + ' / ' + categoryName + ' · ' + (isDesktop ? '电脑 16:9' : '手机 9:16'),
     }
