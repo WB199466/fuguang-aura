@@ -1,0 +1,371 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "at": "2026-12-16T04:43:41.918Z",
+  "steps": {
+    "initial": {
+      "title": "探索壁纸 · 浮光宇宙",
+      "lang": "zh-CN",
+      "h1": [
+        "每一屏，都值得 一眼惊艳。"
+      ],
+      "h1Count": 1,
+      "h2": [
+        "先看这几张，一眼入坑。",
+        "八大品类，装下所有换屏心情。",
+        "整座壁纸库，随你挑。",
+        "此刻， 大家在点亮什么？",
+        "不想一张张翻？从一个专题开始。",
+        "一面全品类的墙， 一扇随时可换的窗。",
+        "把你的一屏好风景，挂上这面墙。"
+      ],
+      "h3": [
+        "天阙悬舆",
+        "朱砂妆",
+        "玄猫望月",
+        "星环之海",
+        "云海晨曦",
+        "玄猫望月",
+        "朱砂妆",
+        "天阙悬舆",
+        "极光入梦",
+        "山城夜航",
+        "天空列车",
+        "深空来信",
+        "樱色列车",
+        "雪鹤",
+        "赤阙巡星",
+        "这一格，暂时没有壁纸。",
+        "一抹中国红",
+        "山河入屏",
+        "赛博夜色",
+        "全品类，不偏科",
+        "只做两种刚需规格",
+        "多维筛选，快速抵达",
+        "编辑精选，持续更新",
+        "逛壁纸",
+        "热门分类",
+        "关于浮光"
+      ],
+      "headings": [
+        "H1: 每一屏，都值得 一眼惊艳。",
+        "H2: 先看这几张，一眼入坑。",
+        "H3: 天阙悬舆",
+        "H3: 朱砂妆",
+        "H3: 玄猫望月",
+        "H2: 八大品类，装下所有换屏心情。",
+        "H2: 整座壁纸库，随你挑。",
+        "H3: 星环之海",
+        "H3: 云海晨曦",
+        "H3: 玄猫望月",
+        "H3: 朱砂妆",
+        "H3: 天阙悬舆",
+        "H3: 极光入梦",
+        "H3: 山城夜航",
+        "H3: 天空列车",
+        "H3: 深空来信",
+        "H3: 樱色列车",
+        "H3: 雪鹤",
+        "H3: 赤阙巡星",
+        "H3: 这一格，暂时没有壁纸。",
+        "H2: 此刻， 大家在点亮什么？",
+        "H2: 不想一张张翻？从一个专题开始。",
+        "H3: 一抹中国红",
+        "H3: 山河入屏",
+        "H3: 赛博夜色",
+        "H2: 一面全品类的墙， 一扇随时可换的窗。",
+        "H3: 全品类，不偏科",
+        "H3: 只做两种刚需规格",
+        "H3: 多维筛选，快速抵达",
+        "H3: 编辑精选，持续更新",
+        "H3: 逛壁纸",
+        "H3: 热门分类",
+        "H3: 关于浮光",
+        "H2: 把你的一屏好风景，挂上这面墙。"
+      ],
+      "fonts": {
+        "status": "loaded",
+        "ancient": false,
+        "serif": true,
+        "sans": true,
+        "loaded": [
+          "Fuguang Serif 200 900",
+          "Fuguang Sans 100 900"
+        ]
+      },
+      "fontOf": {
+        "h1": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "h2": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "body": "\"Fuguang Sans\", \"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif"
+      },
+      "overflow": {
+        "innerW": 1440,
+        "scrollW": 1440,
+        "innerH": 900,
+        "scrollH": 6604,
+        "overs": [
+          {
+            "tag": "SPAN",
+            "cls": "hero-orbit hero-orbit--a",
+            "left": 732,
+            "right": 1808
+          },
+          {
+            "tag": "SPAN",
+            "cls": "hero-orbit hero-orbit--b",
+            "left": 894,
+            "right": 1646
+          },
+          {
+            "tag": "DIV",
+            "cls": "ticker-track",
+            "left": -71,
+            "right": 2700
+          },
+          {
+            "tag": "DIV",
+            "cls": "ticker-group",
+            "left": -71,
+            "right": 1314
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": -71,
+            "right": 45
+          },
+          {
+            "tag": "DIV",
+            "cls": "ticker-group",
+            "left": 1314,
+            "right": 2700
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": 1436,
+            "right": 1552
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "left": 1551,
+            "right": 1558
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": 1557,
+            "right": 1674
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "left": 1673,
+            "right": 1680
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": 1679,
+            "right": 1795
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "left": 1794,
+            "right": 1801
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": 1800,
+            "right": 1917
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "left": 1916,
+            "right": 1923
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": 1922,
+            "right": 2038
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "left": 2037,
+            "right": 2044
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": 2043,
+            "right": 2160
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "left": 2159,
+            "right": 2166
+          },
+          {
+            "tag": "SPAN",
+            "cls": "",
+            "left": 2165,
+            "right": 2281
+          },
+          {
+            "tag": "I",
+            "cls": "",
+            "left": 2280,
+            "right": 2287
+          }
+        ]
+      },
+      "images": {
+        "total": 40,
+        "visible": 39,
+        "broken": [
+          "/v2/thumbs/chique-xunxing.webp",
+          "/v2/thumbs/yunhai-chenxi.webp",
+          "/v2/thumbs/shancheng-yehang.webp",
+          "/v2/thumbs/tiankong-lieche.webp",
+          "/v2/thumbs/zhusha-zhuang.webp",
+          "/v2/thumbs/chiri-liubai.webp",
+          "/v2/thumbs/xinghuan-zhihai.webp",
+          "/v2/thumbs/xuanmao-wangyue.webp",
+          "/v2/thumbs/xinghuan-zhihai.webp",
+          "/v2/thumbs/yunhai-chenxi.webp",
+          "/v2/thumbs/xuanmao-wangyue.webp",
+          "/v2/thumbs/zhusha-zhuang.webp",
+          "/v2/thumbs/tianque-xuanyu.webp",
+          "/v2/thumbs/jiguang-rumeng.webp",
+          "/v2/thumbs/shancheng-yehang.webp",
+          "/v2/thumbs/tiankong-lieche.webp",
+          "/v2/thumbs/legacy-shenkong.webp",
+          "/v2/thumbs/legacy-landscape-03.webp",
+          "/v2/thumbs/xuehe.webp",
+          "/v2/thumbs/chique-xunxing.webp",
+          "/v2/thumbs/xinghuan-zhihai.webp",
+          "/v2/thumbs/yunhai-chenxi.webp",
+          "/v2/thumbs/xuanmao-wangyue.webp",
+          "/v2/thumbs/zhusha-zhuang.webp",
+          "/v2/thumbs/tianque-xuanyu.webp",
+          "/v2/thumbs/jiguang-rumeng.webp",
+          "/v2/thumbs/chique-xunxing.webp",
+          "/v2/thumbs/zhusha-zhuang.webp",
+          "/v2/thumbs/yunhai-chenxi.webp",
+          "/v2/thumbs/jiguang-rumeng.webp",
+          "/v2/thumbs/legacy-landscape-04.webp",
+          "/v2/thumbs/shancheng-yehang.webp",
+          "/v2/thumbs/yuye-nihong.webp",
+          "/v2/thumbs/xinghuan-zhihai.webp"
+        ],
+        "missingAlt": [],
+        "emptyAlt": 0
+      },
+      "interactives": 119,
+      "nameless": [
+        "<input id=\"heroSearchInput\" type=\"search\" placeholder=\"搜壁纸：极光、玄猫、国风、留白…\" autocomplete=\"off\" enterkeyhint=\"search\" maxlength=\"60\" name=\"q\" value=\"\">",
+        "<input id=\"searchInput\" type=\"search\" placeholder=\"搜壁纸：极光、玄猫、留白…\" autocomplete=\"off\" enterkeyhint=\"search\" maxlength=\"60\" name=\"q\" value=\"\">"
+      ],
+      "counts": {
+        "8": 25,
+        "16": 54,
+        "20": 14,
+        "36": 16
+      },
+      "forbidden": [],
+      "resText": {
+        "p": 4,
+        "d": 4
+      },
+      "stats": [
+        {
+          "k": "works",
+          "v": "36"
+        },
+        {
+          "k": "categories",
+          "v": "8"
+        },
+        {
+          "k": "devices",
+          "v": "2"
+        },
+        {
+          "k": "legacy",
+          "v": "16"
+        }
+      ],
+      "deviceTabs": [
+        "全部 36|true",
+        "手机 · 9:16 20|false",
+        "电脑 · 16:9 16|false"
+      ],
+      "sectionIds": [
+        "featured",
+        "categories",
+        "gallery",
+        "ranking",
+        "collections",
+        "about"
+      ],
+      "header": {
+        "h": 77,
+        "pos": "sticky"
+      },
+      "heroTitleBox": {
+        "x": 60,
+        "y": 209,
+        "w": 686,
+        "h": 182,
+        "font": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "size": "79.2px"
+      },
+      "state": {
+        "device": "all",
+        "category": "all",
+        "color": "all",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "36",
+        "shown": "12",
+        "active": "0",
+        "cards": 12,
+        "status": "显示 12 / 36 张",
+        "url": "/explore",
+        "locked": false
+      },
+      "logs": {
+        "console": [
+          "error: Failed to load resource: the server responded with a status of 400 (Bad Request)",
+          "error: Refused to execute script from 'http://127.0.0.1:3100/_next/static/chunks/app/explore/page-bbd111bed4655028.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled."
+        ],
+        "pageerror": [],
+        "failed": [
+          "http://127.0.0.1:3100/_next/static/chunks/app/explore/page-bbd111bed4655028.js :: net::ERR_ABORTED"
+        ]
+      }
+    },
+    "axeInitial": [
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "help": "Aside should not be contained in another landmark",
+        "count": 1,
+        "nodes": [
+          {
+            "target": "aside",
+            "html": "<aside class=\"editor-note\" aria-label=\"编辑手记\"><span class=\"note-mark\" aria-hidden=\"true\">“</span><p>把东方幻想画成一座可进入的城，再留一扇窗给日常的风景。这是「浮光」的全部野心。</p><small>— 浮光编辑部 · 本周手记</small></aside>",
+            "summary": "Fix any of the following:   The complementary landmark is contained in another landmark."
+          }
+        ]
+      }
+    ]
+  }
+}

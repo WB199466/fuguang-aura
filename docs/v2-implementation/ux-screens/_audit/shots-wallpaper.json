@@ -1,0 +1,20 @@
+{
+  "small": [],
+  "headerAt0": {
+    "scrollY": 0,
+    "top": 0,
+    "scrollBehavior": "smooth"
+  },
+  "scrolled": {
+    "scrollY": 700,
+    "headerTop": -700,
+    "mediaTop": -593,
+    "mediaBottom": 268,
+    "scrollBehavior": "smooth"
+  },
+  "mobileHeaderAt0": {
+    "scrollY": 0,
+    "top": 29,
+    "h": 420
+  }
+}

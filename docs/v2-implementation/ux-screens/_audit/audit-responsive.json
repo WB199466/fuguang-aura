@@ -1,0 +1,1995 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "at": "2026-12-16T04:47:04.057Z",
+  "steps": {
+    "mobileInitial": {
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 9776,
+      "header": {
+        "h": 71,
+        "pos": "sticky"
+      },
+      "menuToggleDisplay": "flex",
+      "menuToggleBox": {
+        "w": 38,
+        "h": 36
+      },
+      "siteNavDisplay": "none",
+      "headerSearchDisplay": "none",
+      "gateLinkDisplay": "none",
+      "submitDisplay": "none",
+      "heroTitle": {
+        "x": 20,
+        "y": 130,
+        "w": 350,
+        "h": 95
+      },
+      "heroEyebrow": {
+        "x": 20,
+        "y": 97,
+        "w": 350,
+        "h": 17
+      },
+      "heroLead": {
+        "x": 20,
+        "y": 240,
+        "w": 350,
+        "h": 77
+      },
+      "heroSearch": {
+        "x": 20,
+        "y": 334,
+        "w": 350,
+        "h": 52
+      },
+      "heroVisual": null,
+      "heroStats": {
+        "x": 20,
+        "y": 801,
+        "w": 350,
+        "h": 99
+      },
+      "ticker": {
+        "x": 0,
+        "y": 900,
+        "w": 390,
+        "h": 44
+      },
+      "heroKeywords": {
+        "x": 20,
+        "y": 397,
+        "w": 350,
+        "h": 21
+      },
+      "quickCards": null,
+      "galleryHead": {
+        "x": 20,
+        "y": 3389,
+        "w": 350,
+        "h": 37
+      },
+      "filterBar": {
+        "x": 20,
+        "y": 3535,
+        "w": 350,
+        "h": 381
+      },
+      "colCount": 2,
+      "featuredCols": 2,
+      "overflow": [
+        {
+          "tag": "SPAN",
+          "cls": "hero-orbit hero-orbit--a",
+          "left": 82,
+          "right": 678
+        },
+        {
+          "tag": "DIV",
+          "cls": "ticker-track",
+          "left": -55,
+          "right": 1991
+        },
+        {
+          "tag": "DIV",
+          "cls": "ticker-group",
+          "left": -55,
+          "right": 968
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": -55,
+          "right": 29
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 385,
+          "right": 392
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 391,
+          "right": 475
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 474,
+          "right": 481
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 480,
+          "right": 564
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 563,
+          "right": 570
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 569,
+          "right": 653
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 652,
+          "right": 660
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 658,
+          "right": 748
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 747,
+          "right": 754
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 753,
+          "right": 842
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 841,
+          "right": 848
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 847,
+          "right": 963
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 962,
+          "right": 969
+        },
+        {
+          "tag": "DIV",
+          "cls": "ticker-group",
+          "left": 968,
+          "right": 1991
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 968,
+          "right": 1052
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1051,
+          "right": 1058
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1057,
+          "right": 1142
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1140,
+          "right": 1148
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1147,
+          "right": 1231
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1230,
+          "right": 1237
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1236,
+          "right": 1320
+        }
+      ]
+    },
+    "mobileAxe": [
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "help": "Aside should not be contained in another landmark",
+        "count": 1,
+        "nodes": [
+          {
+            "target": "aside",
+            "html": "<aside class=\"editor-note\" aria-label=\"编辑手记\"><span class=\"note-mark\" aria-hidden=\"true\">“</span><p>把东方幻想画成一座可进入的城，再留一扇窗给日常的风景。这是「浮光」的全部野心。</p><small>— 浮光编辑部 · 本周手记</small></aside>",
+            "summary": "Fix any of the following:   The complementary landmark is contained in another landmark."
+          }
+        ]
+      },
+      {
+        "id": "target-size",
+        "impact": "serious",
+        "help": "All touch targets must be 24px large, or leave sufficient space",
+        "count": 12,
+        "nodes": [
+          {
+            "target": "button[data-like=\"xinghuan-zhihai\"]",
+            "html": "<button class=\"like-btn\" type=\"button\" data-like=\"xinghuan-zhihai\" aria-pressed=\"false\" aria-label=\"喜欢《星环之海》\">",
+            "summary": "Fix any of the following:   Target has insufficient size (50.9px by 21.9px, should be at least 24px by 24px)   Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 21.8px instead"
+          },
+          {
+            "target": "button[data-like=\"yunhai-chenxi\"]",
+            "html": "<button class=\"like-btn\" type=\"button\" data-like=\"yunhai-chenxi\" aria-pressed=\"false\" aria-label=\"喜欢《云海晨曦》\">",
+            "summary": "Fix any of the following:   Target has insufficient size (50.9px by 21.9px, should be at least 24px by 24px)   Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 21.8px instead"
+          },
+          {
+            "target": "button[data-like=\"xuanmao-wangyue\"]",
+            "html": "<button class=\"like-btn\" type=\"button\" data-like=\"xuanmao-wangyue\" aria-pressed=\"false\" aria-label=\"喜欢《玄猫望月》\">",
+            "summary": "Fix any of the following:   Target has insufficient size (50.9px by 21.9px, should be at least 24px by 24px)   Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 21.8px instead"
+          },
+          {
+            "target": "button[data-like=\"zhusha-zhuang\"]",
+            "html": "<button class=\"like-btn\" type=\"button\" data-like=\"zhusha-zhuang\" aria-pressed=\"false\" aria-label=\"喜欢《朱砂妆》\">",
+            "summary": "Fix any of the following:   Target has insufficient size (50.9px by 21.9px, should be at least 24px by 24px)   Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 21.8px instead"
+          },
+          {
+            "target": "button[data-like=\"tianque-xuanyu\"]",
+            "html": "<button class=\"like-btn\" type=\"button\" data-like=\"tianque-xuanyu\" aria-pressed=\"false\" aria-label=\"喜欢《天阙悬舆》\">",
+            "summary": "Fix any of the following:   Target has insufficient size (50.9px by 21.9px, should be at least 24px by 24px)   Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 21.8px instead"
+          },
+          {
+            "target": "button[data-like=\"jiguang-rumeng\"]",
+            "html": "<button class=\"like-btn\" type=\"button\" data-like=\"jiguang-rumeng\" aria-pressed=\"false\" aria-label=\"喜欢《极光入梦》\">",
+            "summary": "Fix any of the following:   Target has insufficient size (50.9px by 21.9px, should be at least 24px by 24px)   Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 21.8px instead"
+          }
+        ]
+      }
+    ],
+    "mobileImages": {
+      "total": 40,
+      "complete": 40,
+      "zero": [],
+      "notComplete": [],
+      "noAlt": [],
+      "alts": [
+        "云海之上的中国风未来宫城，金色浑天仪与星环高悬",
+        "玄黑长毛猫蹲坐中式青瓦屋脊，身后是一轮巨大的红色满月",
+        "朱红背景前身穿红缎礼服、簪金饰的东方女性侧身回眸",
+        "国风幻想分类封面",
+        "自然风景分类封面",
+        "城市建筑分类封面",
+        "动漫插画分类封面",
+        "人物时尚分类封面"
+      ]
+    },
+    "mobileTapAll": {
+      "total": 112,
+      "below44": 79,
+      "groups": [
+        {
+          "k": "a.",
+          "count": 16,
+          "minW": 37.5,
+          "minH": 16.1,
+          "sample": "今日精选",
+          "sizes": [
+            "50x21.9",
+            "37.5x21.9",
+            "77.1x21.9",
+            "350x16.1"
+          ]
+        },
+        {
+          "k": "button.",
+          "count": 7,
+          "minW": 24,
+          "minH": 21.2,
+          "sample": "极光",
+          "sizes": [
+            "24x21.2",
+            "48x21.2",
+            "47.7x30",
+            "50x21.9"
+          ]
+        },
+        {
+          "k": "button.like-btn",
+          "count": 12,
+          "minW": 50.9,
+          "minH": 21.9,
+          "sample": "喜欢《星环之海》",
+          "sizes": [
+            "50.9x21.9"
+          ]
+        },
+        {
+          "k": "a.text-link",
+          "count": 2,
+          "minW": 136.8,
+          "minH": 25,
+          "sample": "把整座壁纸库逛一遍 →",
+          "sizes": [
+            "136.8x25",
+            "149.6x25"
+          ]
+        },
+        {
+          "k": "button.text-link",
+          "count": 1,
+          "minW": 239.8,
+          "minH": 25,
+          "sample": "也想让你的作品出现在这里？投稿试试 →",
+          "sizes": [
+            "239.8x25"
+          ]
+        },
+        {
+          "k": "button.chip",
+          "count": 27,
+          "minW": 53,
+          "minH": 29.3,
+          "sample": "全部题材，共 36 张",
+          "sizes": [
+            "60.5x29.3",
+            "83.5x29.3",
+            "87x29.3",
+            "75.5x29.3",
+            "78x29.3"
+          ]
+        },
+        {
+          "k": "a.brand",
+          "count": 2,
+          "minW": 117.6,
+          "minH": 29.5,
+          "sample": "浮光宇宙 · 首页",
+          "sizes": [
+            "117.6x29.5"
+          ]
+        },
+        {
+          "k": "button.device-tab",
+          "count": 3,
+          "minW": 103.3,
+          "minH": 32.1,
+          "sample": "全部壁纸，共 36 张",
+          "sizes": [
+            "103.3x32.1"
+          ]
+        },
+        {
+          "k": "button.collection-btn",
+          "count": 3,
+          "minW": 314,
+          "minH": 36,
+          "sample": "打开专题：一抹中国红",
+          "sizes": [
+            "314x36"
+          ]
+        },
+        {
+          "k": "select.",
+          "count": 1,
+          "minW": 90,
+          "minH": 36,
+          "sample": "人气优先 最新上架 最早馆藏",
+          "sizes": [
+            "90x36"
+          ]
+        },
+        {
+          "k": "button.menu-toggle",
+          "count": 1,
+          "minW": 38,
+          "minH": 36,
+          "sample": "打开导航菜单",
+          "sizes": [
+            "38x36"
+          ]
+        },
+        {
+          "k": "input.",
+          "count": 2,
+          "minW": 213.5,
+          "minH": 38,
+          "sample": "搜壁纸：极光、玄猫、国风、留白…",
+          "sizes": [
+            "213.5x40",
+            "231.3x38"
+          ]
+        },
+        {
+          "k": "button.hero-search-btn",
+          "count": 1,
+          "minW": 81.5,
+          "minH": 40,
+          "sample": "搜一搜 →",
+          "sizes": [
+            "81.5x40"
+          ]
+        },
+        {
+          "k": "a.skip-link",
+          "count": 1,
+          "minW": 97,
+          "minH": 40.8,
+          "sample": "跳到壁纸库",
+          "sizes": [
+            "97x40.8"
+          ]
+        }
+      ],
+      "under24": [
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "极光",
+          "w": 24,
+          "h": 21.2,
+          "y": 397
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "玄猫",
+          "w": 24,
+          "h": 21.2,
+          "y": 397
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "国风",
+          "w": 24,
+          "h": 21.2,
+          "y": 397
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "留白",
+          "w": 24,
+          "h": 21.2,
+          "y": 397
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "天空列车",
+          "w": 48,
+          "h": 21.2,
+          "y": 397
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《星环之海》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 3968
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《云海晨曦》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 3968
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《玄猫望月》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 4163
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《朱砂妆》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 4163
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《天阙悬舆》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 4568
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《极光入梦》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 4568
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《山城夜航》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 4763
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《天空列车》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 4958
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《深空来信》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 4973
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《樱色列车》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 5153
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《雪鹤》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 5168
+        },
+        {
+          "tag": "button",
+          "cls": "like-btn",
+          "name": "喜欢《赤阙巡星》",
+          "w": 50.9,
+          "h": 21.9,
+          "y": 5348
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "今日精选",
+          "w": 50,
+          "h": 21.9,
+          "y": 9321
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "全部壁纸",
+          "w": 50,
+          "h": 21.9,
+          "y": 9351
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "人气榜",
+          "w": 37.5,
+          "h": 21.9,
+          "y": 9381
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "专题策展",
+          "w": 50,
+          "h": 21.9,
+          "y": 9411
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "手机壁纸 9:16",
+          "w": 77.1,
+          "h": 21.9,
+          "y": 9441
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "电脑壁纸 16:9",
+          "w": 77.1,
+          "h": 21.9,
+          "y": 9470
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "国风幻想",
+          "w": 50,
+          "h": 21.9,
+          "y": 9321
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "自然风景",
+          "w": 50,
+          "h": 21.9,
+          "y": 9351
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "动漫插画",
+          "w": 50,
+          "h": 21.9,
+          "y": 9381
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "极简设计",
+          "w": 50,
+          "h": 21.9,
+          "y": 9411
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "城市建筑",
+          "w": 50,
+          "h": 21.9,
+          "y": 9441
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "动物生活",
+          "w": 50,
+          "h": 21.9,
+          "y": 9470
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "关于我们",
+          "w": 50,
+          "h": 21.9,
+          "y": 9544
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "返回星门",
+          "w": 50,
+          "h": 21.9,
+          "y": 9574
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "投稿壁纸",
+          "w": 50,
+          "h": 21.9,
+          "y": 9604
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "搜索壁纸",
+          "w": 50,
+          "h": 21.9,
+          "y": 9634
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "回到顶部 ↑",
+          "w": 350,
+          "h": 16.1,
+          "y": 9742
+        }
+      ]
+    },
+    "mobileFilter": {
+      "device": "phone",
+      "category": "guofeng",
+      "color": "red",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "6",
+      "shown": "6",
+      "active": "1",
+      "cards": 6,
+      "status": "筛选出 6 张 · 已显示 6 张",
+      "url": "/explore?category=guofeng&device=phone&color=red",
+      "tapLib": {
+        "total": 100,
+        "below44": 74,
+        "groups": [
+          {
+            "k": "a.",
+            "count": 16,
+            "minW": 37.5,
+            "minH": 16.1,
+            "sample": "今日精选",
+            "sizes": [
+              "50x21.9",
+              "37.5x21.9",
+              "77.1x21.9",
+              "350x16.1"
+            ]
+          },
+          {
+            "k": "button.",
+            "count": 7,
+            "minW": 24,
+            "minH": 21.2,
+            "sample": "极光",
+            "sizes": [
+              "24x21.2",
+              "48x21.2",
+              "47.7x30",
+              "50x21.9"
+            ]
+          },
+          {
+            "k": "button.like-btn",
+            "count": 6,
+            "minW": 50.9,
+            "minH": 21.9,
+            "sample": "喜欢《赤阙巡星》",
+            "sizes": [
+              "50.9x21.9"
+            ]
+          },
+          {
+            "k": "a.text-link",
+            "count": 2,
+            "minW": 136.8,
+            "minH": 25,
+            "sample": "把整座壁纸库逛一遍 →",
+            "sizes": [
+              "136.8x25",
+              "149.6x25"
+            ]
+          },
+          {
+            "k": "button.text-link",
+            "count": 1,
+            "minW": 239.8,
+            "minH": 25,
+            "sample": "也想让你的作品出现在这里？投稿试试 →",
+            "sizes": [
+              "239.8x25"
+            ]
+          },
+          {
+            "k": "button.chip",
+            "count": 27,
+            "minW": 53,
+            "minH": 29.3,
+            "sample": "全部题材，共 36 张",
+            "sizes": [
+              "60.5x29.3",
+              "83.5x29.3",
+              "87x29.3",
+              "75.5x29.3",
+              "78x29.3"
+            ]
+          },
+          {
+            "k": "a.brand",
+            "count": 2,
+            "minW": 117.6,
+            "minH": 29.5,
+            "sample": "浮光宇宙 · 首页",
+            "sizes": [
+              "117.6x29.5"
+            ]
+          },
+          {
+            "k": "button.clear-btn",
+            "count": 1,
+            "minW": 50,
+            "minH": 29.9,
+            "sample": "清空筛选",
+            "sizes": [
+              "50x29.9"
+            ]
+          },
+          {
+            "k": "button.device-tab",
+            "count": 3,
+            "minW": 103.3,
+            "minH": 32.1,
+            "sample": "全部壁纸，共 36 张",
+            "sizes": [
+              "103.3x32.1"
+            ]
+          },
+          {
+            "k": "button.collection-btn",
+            "count": 3,
+            "minW": 314,
+            "minH": 36,
+            "sample": "打开专题：一抹中国红",
+            "sizes": [
+              "314x36"
+            ]
+          },
+          {
+            "k": "select.",
+            "count": 1,
+            "minW": 90,
+            "minH": 36,
+            "sample": "人气优先 最新上架 最早馆藏",
+            "sizes": [
+              "90x36"
+            ]
+          },
+          {
+            "k": "button.menu-toggle",
+            "count": 1,
+            "minW": 38,
+            "minH": 36,
+            "sample": "打开导航菜单",
+            "sizes": [
+              "38x36"
+            ]
+          },
+          {
+            "k": "input.",
+            "count": 2,
+            "minW": 213.5,
+            "minH": 38,
+            "sample": "搜壁纸：极光、玄猫、国风、留白…",
+            "sizes": [
+              "213.5x40",
+              "231.3x38"
+            ]
+          },
+          {
+            "k": "button.hero-search-btn",
+            "count": 1,
+            "minW": 81.5,
+            "minH": 40,
+            "sample": "搜一搜 →",
+            "sizes": [
+              "81.5x40"
+            ]
+          },
+          {
+            "k": "a.skip-link",
+            "count": 1,
+            "minW": 97,
+            "minH": 40.8,
+            "sample": "跳到壁纸库",
+            "sizes": [
+              "97x40.8"
+            ]
+          }
+        ],
+        "under24": [
+          {
+            "tag": "button",
+            "cls": "",
+            "name": "极光",
+            "w": 24,
+            "h": 21.2,
+            "y": 397
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "name": "玄猫",
+            "w": 24,
+            "h": 21.2,
+            "y": 397
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "name": "国风",
+            "w": 24,
+            "h": 21.2,
+            "y": 397
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "name": "留白",
+            "w": 24,
+            "h": 21.2,
+            "y": 397
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "name": "天空列车",
+            "w": 48,
+            "h": 21.2,
+            "y": 397
+          },
+          {
+            "tag": "button",
+            "cls": "like-btn",
+            "name": "喜欢《赤阙巡星》",
+            "w": 50.9,
+            "h": 21.9,
+            "y": 3968
+          },
+          {
+            "tag": "button",
+            "cls": "like-btn",
+            "name": "喜欢《机关醒狮》",
+            "w": 50.9,
+            "h": 21.9,
+            "y": 3968
+          },
+          {
+            "tag": "button",
+            "cls": "like-btn",
+            "name": "喜欢《朱雀曜世》",
+            "w": 50.9,
+            "h": 21.9,
+            "y": 4373
+          },
+          {
+            "tag": "button",
+            "cls": "like-btn",
+            "name": "喜欢《赤霞引》",
+            "w": 50.9,
+            "h": 21.9,
+            "y": 4373
+          },
+          {
+            "tag": "button",
+            "cls": "like-btn",
+            "name": "喜欢《星汉飞天》",
+            "w": 50.9,
+            "h": 21.9,
+            "y": 4778
+          },
+          {
+            "tag": "button",
+            "cls": "like-btn",
+            "name": "喜欢《霓虹江南》",
+            "w": 50.9,
+            "h": 21.9,
+            "y": 4778
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "今日精选",
+            "w": 50,
+            "h": 21.9,
+            "y": 8721
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "全部壁纸",
+            "w": 50,
+            "h": 21.9,
+            "y": 8751
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "人气榜",
+            "w": 37.5,
+            "h": 21.9,
+            "y": 8781
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "专题策展",
+            "w": 50,
+            "h": 21.9,
+            "y": 8811
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "手机壁纸 9:16",
+            "w": 77.1,
+            "h": 21.9,
+            "y": 8840
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "电脑壁纸 16:9",
+            "w": 77.1,
+            "h": 21.9,
+            "y": 8870
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "国风幻想",
+            "w": 50,
+            "h": 21.9,
+            "y": 8721
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "自然风景",
+            "w": 50,
+            "h": 21.9,
+            "y": 8751
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "动漫插画",
+            "w": 50,
+            "h": 21.9,
+            "y": 8781
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "极简设计",
+            "w": 50,
+            "h": 21.9,
+            "y": 8811
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "城市建筑",
+            "w": 50,
+            "h": 21.9,
+            "y": 8840
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "动物生活",
+            "w": 50,
+            "h": 21.9,
+            "y": 8870
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "关于我们",
+            "w": 50,
+            "h": 21.9,
+            "y": 8944
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "返回星门",
+            "w": 50,
+            "h": 21.9,
+            "y": 8974
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "name": "投稿壁纸",
+            "w": 50,
+            "h": 21.9,
+            "y": 9004
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "搜索壁纸",
+            "w": 50,
+            "h": 21.9,
+            "y": 9034
+          },
+          {
+            "tag": "a",
+            "cls": "",
+            "name": "回到顶部 ↑",
+            "w": 350,
+            "h": 16.1,
+            "y": 9142
+          }
+        ]
+      }
+    },
+    "mobileEmpty": {
+      "device": "all",
+      "category": "all",
+      "color": "all",
+      "style": "all",
+      "q": "zzzzzz不存在的壁纸",
+      "sort": "hot",
+      "total": "0",
+      "shown": "0",
+      "active": "BUTTON",
+      "cards": 0,
+      "status": "没有找到匹配的壁纸",
+      "url": "/explore?q=zzzzzz%E4%B8%8D%E5%AD%98%E5%9C%A8%E7%9A%84%E5%A3%81%E7%BA%B8"
+    },
+    "mobileLoadMore": {
+      "device": "all",
+      "category": "all",
+      "color": "all",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "36",
+      "shown": "36",
+      "active": "0",
+      "cards": 36,
+      "status": "显示 36 / 36 张",
+      "url": "/explore"
+    },
+    "mobileMenuOpen": {
+      "hidden": false,
+      "expanded": "true",
+      "label": "关闭导航菜单",
+      "bbox": {
+        "x": 0,
+        "y": 70,
+        "w": 390,
+        "h": 485
+      },
+      "scrollH": 13766,
+      "innerH": 844,
+      "locked": false,
+      "active": "menuToggle",
+      "links": [
+        {
+          "name": "今日精选 EDITOR'S PICKS",
+          "w": 350,
+          "h": 61
+        },
+        {
+          "name": "壁纸分类 BROWSE BY MOOD",
+          "w": 350,
+          "h": 61
+        },
+        {
+          "name": "全部壁纸 THE LIBRARY",
+          "w": 350,
+          "h": 61
+        },
+        {
+          "name": "人气榜 MOST LOVED",
+          "w": 350,
+          "h": 61
+        },
+        {
+          "name": "专题 CURATED SETS",
+          "w": 350,
+          "h": 61
+        },
+        {
+          "name": "搜一搜壁纸",
+          "w": 350,
+          "h": 44
+        },
+        {
+          "name": "投稿你的壁纸",
+          "w": 350,
+          "h": 40
+        },
+        {
+          "name": "← 重返星门，再看一眼银河",
+          "w": 350,
+          "h": 30
+        }
+      ],
+      "navOverflow": false
+    },
+    "mobileMenuAxe": [],
+    "mobileMenuEsc": {
+      "hidden": true,
+      "expanded": "false",
+      "active": "menuToggle"
+    },
+    "mobileAnchor": {
+      "galleryTop": 159,
+      "headerBottom": -3077,
+      "headerH": 71,
+      "hidden": true,
+      "scrollY": 3148,
+      "hash": "#gallery"
+    },
+    "mobileDialog": {
+      "bbox": {
+        "x": 10,
+        "y": 25,
+        "w": 370,
+        "h": 793
+      },
+      "scrollH": 793,
+      "clientH": 791,
+      "scrollW": 368,
+      "clientW": 368,
+      "shell": {
+        "x": 11,
+        "y": 26,
+        "w": 368,
+        "h": 793
+      },
+      "closeBox": {
+        "w": 34,
+        "h": 34
+      },
+      "downloadBox": {
+        "w": 332,
+        "h": 56
+      },
+      "active": "wdClose",
+      "imgW": 1920,
+      "imgH": 1080,
+      "imgRenderedW": 342,
+      "title": "星环之海",
+      "index": "01 / 36",
+      "overflowX": false
+    },
+    "mobileDialogScroll": {
+      "st": 2,
+      "ch": 791,
+      "sh": 793
+    },
+    "mobileDialogBottom": {
+      "#wdDownload": {
+        "top": 888,
+        "bottom": 944,
+        "visible": false,
+        "w": 332,
+        "h": 56,
+        "pos": "static"
+      },
+      "#wdLike": {
+        "top": 953,
+        "bottom": 993,
+        "visible": false,
+        "w": 332,
+        "h": 40,
+        "pos": "static"
+      },
+      ".wd-permalink": {
+        "top": 1046,
+        "bottom": 1069,
+        "visible": false,
+        "w": 102,
+        "h": 22,
+        "pos": "static"
+      },
+      ".wd-index": null,
+      "scrollTop": 2,
+      "footerSticky": null
+    },
+    "mobileSubmitOpen": {
+      "bbox": {
+        "x": 14,
+        "y": 76,
+        "w": 363,
+        "h": 692
+      },
+      "scrollH": 690,
+      "clientH": 690,
+      "scrollW": 361,
+      "clientW": 361,
+      "active": "submitName",
+      "locked": true,
+      "menuHidden": true
+    },
+    "mobileSubmitEmpty": {
+      "errorHidden": false,
+      "errorText": "请先留下你的称呼。",
+      "errorRect": {
+        "top": 625,
+        "bottom": 644,
+        "inView": true
+      },
+      "nameRect": {
+        "top": 297,
+        "bottom": 339,
+        "inView": true
+      },
+      "active": "submitName",
+      "scrollTop": 0,
+      "scrollH": 720,
+      "clientH": 720
+    },
+    "mobileSubmitAfterEdit": {
+      "errorHidden": true,
+      "text": ""
+    },
+    "mobileSubmitEsc": {
+      "open": false,
+      "locked": false,
+      "active": ""
+    },
+    "mobileLogs": {
+      "console": [],
+      "pageerror": [],
+      "bad": []
+    },
+    "tabletInitial": {
+      "innerW": 768,
+      "innerH": 1024,
+      "scrollW": 768,
+      "scrollH": 9269,
+      "header": {
+        "h": 71,
+        "pos": "sticky"
+      },
+      "menuToggleDisplay": "flex",
+      "menuToggleBox": {
+        "w": 38,
+        "h": 36
+      },
+      "siteNavDisplay": "none",
+      "headerSearchDisplay": "none",
+      "gateLinkDisplay": "flex",
+      "submitDisplay": "none",
+      "heroTitle": {
+        "x": 32,
+        "y": 138,
+        "w": 704,
+        "h": 101
+      },
+      "heroEyebrow": {
+        "x": 32,
+        "y": 105,
+        "w": 704,
+        "h": 17
+      },
+      "heroLead": {
+        "x": 32,
+        "y": 255,
+        "w": 500,
+        "h": 53
+      },
+      "heroSearch": {
+        "x": 32,
+        "y": 326,
+        "w": 630,
+        "h": 54
+      },
+      "heroVisual": null,
+      "heroStats": {
+        "x": 32,
+        "y": 1100,
+        "w": 704,
+        "h": 74
+      },
+      "ticker": {
+        "x": 0,
+        "y": 1175,
+        "w": 768,
+        "h": 48
+      },
+      "heroKeywords": {
+        "x": 32,
+        "y": 391,
+        "w": 704,
+        "h": 21
+      },
+      "quickCards": null,
+      "galleryHead": {
+        "x": 32,
+        "y": 3488,
+        "w": 704,
+        "h": 38
+      },
+      "filterBar": {
+        "x": 32,
+        "y": 3617,
+        "w": 704,
+        "h": 294
+      },
+      "colCount": 3,
+      "featuredCols": 2,
+      "overflow": [
+        {
+          "tag": "SPAN",
+          "cls": "hero-orbit hero-orbit--a",
+          "left": 60,
+          "right": 1136
+        },
+        {
+          "tag": "SPAN",
+          "cls": "hero-orbit hero-orbit--b",
+          "left": 222,
+          "right": 974
+        },
+        {
+          "tag": "DIV",
+          "cls": "ticker-track",
+          "left": -58,
+          "right": 2239
+        },
+        {
+          "tag": "DIV",
+          "cls": "ticker-group",
+          "left": -58,
+          "right": 1090
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": -58,
+          "right": 37
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 741,
+          "right": 842
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 841,
+          "right": 848
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 847,
+          "right": 948
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 947,
+          "right": 954
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 953,
+          "right": 1085
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1084,
+          "right": 1091
+        },
+        {
+          "tag": "DIV",
+          "cls": "ticker-group",
+          "left": 1090,
+          "right": 2239
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1090,
+          "right": 1185
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1184,
+          "right": 1191
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1190,
+          "right": 1285
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1284,
+          "right": 1291
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1290,
+          "right": 1385
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1384,
+          "right": 1391
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1390,
+          "right": 1485
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1484,
+          "right": 1491
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1490,
+          "right": 1585
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1584,
+          "right": 1591
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1590,
+          "right": 1685
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 1684,
+          "right": 1691
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 1690,
+          "right": 1785
+        }
+      ]
+    },
+    "tabletImages": {
+      "total": 40,
+      "complete": 40,
+      "zero": [],
+      "notComplete": [],
+      "noAlt": [],
+      "alts": [
+        "云海之上的中国风未来宫城，金色浑天仪与星环高悬",
+        "玄黑长毛猫蹲坐中式青瓦屋脊，身后是一轮巨大的红色满月",
+        "朱红背景前身穿红缎礼服、簪金饰的东方女性侧身回眸",
+        "国风幻想分类封面",
+        "自然风景分类封面",
+        "城市建筑分类封面",
+        "动漫插画分类封面",
+        "人物时尚分类封面"
+      ]
+    },
+    "tabletAxe": [
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "help": "Aside should not be contained in another landmark",
+        "count": 1,
+        "nodes": [
+          {
+            "target": "aside",
+            "html": "<aside class=\"editor-note\" aria-label=\"编辑手记\"><span class=\"note-mark\" aria-hidden=\"true\">“</span><p>把东方幻想画成一座可进入的城，再留一扇窗给日常的风景。这是「浮光」的全部野心。</p><small>— 浮光编辑部 · 本周手记</small></aside>",
+            "summary": "Fix any of the following:   The complementary landmark is contained in another landmark."
+          }
+        ]
+      }
+    ],
+    "tabletTap": {
+      "total": 113,
+      "below44": 80,
+      "groups": [
+        {
+          "k": "a.",
+          "count": 16,
+          "minW": 37.5,
+          "minH": 17.8,
+          "sample": "今日精选",
+          "sizes": [
+            "50x21.9",
+            "37.5x21.9",
+            "77.1x21.9",
+            "54.9x17.8"
+          ]
+        },
+        {
+          "k": "button.",
+          "count": 7,
+          "minW": 24,
+          "minH": 21.2,
+          "sample": "极光",
+          "sizes": [
+            "24x21.2",
+            "48x21.2",
+            "47.7x30",
+            "50x21.9"
+          ]
+        },
+        {
+          "k": "a.text-link",
+          "count": 2,
+          "minW": 136.8,
+          "minH": 25,
+          "sample": "把整座壁纸库逛一遍 →",
+          "sizes": [
+            "136.8x25",
+            "149.6x25"
+          ]
+        },
+        {
+          "k": "button.text-link",
+          "count": 1,
+          "minW": 239.8,
+          "minH": 25,
+          "sample": "也想让你的作品出现在这里？投稿试试 →",
+          "sizes": [
+            "239.8x25"
+          ]
+        },
+        {
+          "k": "button.like-btn",
+          "count": 12,
+          "minW": 62.3,
+          "minH": 26,
+          "sample": "喜欢《星环之海》",
+          "sizes": [
+            "62.3x26"
+          ]
+        },
+        {
+          "k": "button.chip",
+          "count": 27,
+          "minW": 53,
+          "minH": 29.3,
+          "sample": "全部题材，共 36 张",
+          "sizes": [
+            "62.5x29.3",
+            "85.5x29.3",
+            "89x29.3",
+            "77.5x29.3",
+            "80x29.3"
+          ]
+        },
+        {
+          "k": "a.brand",
+          "count": 2,
+          "minW": 135.8,
+          "minH": 32,
+          "sample": "浮光宇宙 · 首页",
+          "sizes": [
+            "135.8x32"
+          ]
+        },
+        {
+          "k": "button.device-tab",
+          "count": 3,
+          "minW": 66.1,
+          "minH": 33.5,
+          "sample": "全部壁纸，共 36 张",
+          "sizes": [
+            "66.1x33.5",
+            "108.5x33.5"
+          ]
+        },
+        {
+          "k": "select.",
+          "count": 1,
+          "minW": 90,
+          "minH": 36,
+          "sample": "人气优先 最新上架 最早馆藏",
+          "sizes": [
+            "90x36"
+          ]
+        },
+        {
+          "k": "button.menu-toggle",
+          "count": 1,
+          "minW": 38,
+          "minH": 36,
+          "sample": "打开导航菜单",
+          "sizes": [
+            "38x36"
+          ]
+        },
+        {
+          "k": "a.gate-link",
+          "count": 1,
+          "minW": 66.7,
+          "minH": 36,
+          "sample": "回到星盘入口",
+          "sizes": [
+            "66.7x36"
+          ]
+        },
+        {
+          "k": "button.collection-btn",
+          "count": 3,
+          "minW": 290.1,
+          "minH": 38,
+          "sample": "打开专题：一抹中国红",
+          "sizes": [
+            "290.1x38"
+          ]
+        },
+        {
+          "k": "input.",
+          "count": 2,
+          "minW": 141,
+          "minH": 38,
+          "sample": "搜壁纸：极光、玄猫、国风、留白…",
+          "sizes": [
+            "479.9x42",
+            "141x38"
+          ]
+        },
+        {
+          "k": "a.skip-link",
+          "count": 1,
+          "minW": 97,
+          "minH": 40.8,
+          "sample": "跳到壁纸库",
+          "sizes": [
+            "97x40.8"
+          ]
+        },
+        {
+          "k": "button.hero-search-btn",
+          "count": 1,
+          "minW": 91.1,
+          "minH": 42,
+          "sample": "搜一搜 →",
+          "sizes": [
+            "91.1x42"
+          ]
+        }
+      ],
+      "under24": [
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "极光",
+          "w": 24,
+          "h": 21.2,
+          "y": 391
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "玄猫",
+          "w": 24,
+          "h": 21.2,
+          "y": 391
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "国风",
+          "w": 24,
+          "h": 21.2,
+          "y": 391
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "留白",
+          "w": 24,
+          "h": 21.2,
+          "y": 391
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "天空列车",
+          "w": 48,
+          "h": 21.2,
+          "y": 391
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "今日精选",
+          "w": 50,
+          "h": 21.9,
+          "y": 9648
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "全部壁纸",
+          "w": 50,
+          "h": 21.9,
+          "y": 9677
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "人气榜",
+          "w": 37.5,
+          "h": 21.9,
+          "y": 9707
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "专题策展",
+          "w": 50,
+          "h": 21.9,
+          "y": 9737
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "手机壁纸 9:16",
+          "w": 77.1,
+          "h": 21.9,
+          "y": 9767
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "电脑壁纸 16:9",
+          "w": 77.1,
+          "h": 21.9,
+          "y": 9797
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "国风幻想",
+          "w": 50,
+          "h": 21.9,
+          "y": 9648
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "自然风景",
+          "w": 50,
+          "h": 21.9,
+          "y": 9677
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "动漫插画",
+          "w": 50,
+          "h": 21.9,
+          "y": 9707
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "极简设计",
+          "w": 50,
+          "h": 21.9,
+          "y": 9737
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "城市建筑",
+          "w": 50,
+          "h": 21.9,
+          "y": 9767
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "动物生活",
+          "w": 50,
+          "h": 21.9,
+          "y": 9797
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "关于我们",
+          "w": 50,
+          "h": 21.9,
+          "y": 9648
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "返回星门",
+          "w": 50,
+          "h": 21.9,
+          "y": 9677
+        },
+        {
+          "tag": "button",
+          "cls": "",
+          "name": "投稿壁纸",
+          "w": 50,
+          "h": 21.9,
+          "y": 9707
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "搜索壁纸",
+          "w": 50,
+          "h": 21.9,
+          "y": 9737
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "name": "回到顶部 ↑",
+          "w": 54.9,
+          "h": 17.8,
+          "y": 9868
+        }
+      ]
+    },
+    "tabletMenuToggle": "flex",
+    "tabletDialog": {
+      "bbox": {
+        "x": 23,
+        "y": 126,
+        "w": 722,
+        "h": 771
+      },
+      "scrollH": 769,
+      "clientH": 769,
+      "scrollW": 720,
+      "clientW": 720
+    },
+    "tabletSubmit": {
+      "bbox": {
+        "x": 104,
+        "y": 171,
+        "w": 560,
+        "h": 682
+      },
+      "scrollH": 680,
+      "clientH": 680
+    },
+    "tabletLogs": {
+      "console": [],
+      "pageerror": [],
+      "bad": []
+    }
+  }
+}

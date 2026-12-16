@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "name": "浮光宇宙",
+    "tagline": "每一屏，都值得一眼惊艳",
+    "line": "以东方为坐标，向星海借光",
+    "archived": 58,
+    "updated": "2026.12.16",
+    "version": "v0.2"
+  },
+  "categories": [
+    {
+      "id": "guofeng",
+      "name": "国风幻想",
+      "en": "GUOFENG FANTASY",
+      "glyph": "阙",
+      "desc": "东方幻想 · 神话国潮 · 赛博东方",
+      "cover": "chique-xunxing"
+    },
+    {
+      "id": "landscape",
+      "name": "自然风景",
+      "en": "NATURAL LANDSCAPES",
+      "glyph": "山",
+      "desc": "山川湖海 · 极光 · 晨光",
+      "cover": "yunhai-chenxi"
+    },
+    {
+      "id": "city",
+      "name": "城市建筑",
+      "en": "CITY & ARCHITECTURE",
+      "glyph": "城",
+      "desc": "都市霓虹 · 街巷 · 建筑几何",
+      "cover": "shancheng-yehang"
+    },
+    {
+      "id": "anime",
+      "name": "动漫插画",
+      "en": "ANIME & ILLUSTRATION",
+      "glyph": "梦",
+      "desc": "二次元 · 治愈插画 · 场景",
+      "cover": "tiankong-lieche"
+    },
+    {
+      "id": "people",
+      "name": "人物时尚",
+      "en": "PEOPLE & FASHION",
+      "glyph": "影",
+      "desc": "人像 · 国风妆造 · 时尚",
+      "cover": "zhusha-zhuang"
+    },
+    {
+      "id": "minimal",
+      "name": "极简设计",
+      "en": "MINIMAL DESIGN",
+      "glyph": "白",
+      "desc": "留白 · 几何 · 抽象",
+      "cover": "chiri-liubai"
+    },
+    {
+      "id": "scifi",
+      "name": "科技太空",
+      "en": "SCI-FI & SPACE",
+      "glyph": "星",
+      "desc": "星环 · 深空 · 未来机甲",
+      "cover": "xinghuan-zhihai"
+    },
+    {
+      "id": "life",
+      "name": "动物生活",
+      "en": "ANIMALS & LIFE",
+      "glyph": "灵",
+      "desc": "玄猫 · 丹顶鹤 · 人间烟火",
+      "cover": "xuanmao-wangyue"
+    }
+  ],
+  "devices": [
+    {
+      "id": "phone",
+      "name": "手机壁纸",
+      "glyph": "掌",
+      "en": "PHONE WALLPAPERS",
+      "ratio": "9:16",
+      "res": "1080×1920",
+      "line": "为掌心，留一片天地",
+      "desc": "锁屏与主屏都出彩的竖幅壁纸。"
+    },
+    {
+      "id": "desktop",
+      "name": "电脑壁纸",
+      "glyph": "幕",
+      "en": "DESKTOP WALLPAPERS",
+      "ratio": "16:9",
+      "res": "1920×1080",
+      "line": "为桌面，铺开一整个世界",
+      "desc": "打开电脑，先看见一片辽阔。"
+    }
+  ],
+  "colors": [
+    {
+      "id": "red",
+      "name": "中国红",
+      "swatch": "#D6281E"
+    },
+    {
+      "id": "gold",
+      "name": "鎏金",
+      "swatch": "#E7B864"
+    },
+    {
+      "id": "cyan",
+      "name": "星青",
+      "swatch": "#63DDE4"
+    },
+    {
+      "id": "blue",
+      "name": "靛蓝",
+      "swatch": "#4775D1"
+    },
+    {
+      "id": "green",
+      "name": "山青",
+      "swatch": "#5DA58B"
+    },
+    {
+      "id": "white",
+      "name": "月白",
+      "swatch": "#EBE4D6"
+    },
+    {
+      "id": "dark",
+      "name": "玄墨",
+      "swatch": "#3B2C30"
+    }
+  ],
+  "styles": [
+    {
+      "id": "guofeng",
+      "name": "国风插画"
+    },
+    {
+      "id": "photo",
+      "name": "写实摄影"
+    },
+    {
+      "id": "cg",
+      "name": "CG 场景"
+    },
+    {
+      "id": "anime",
+      "name": "二次元"
+    },
+    {
+      "id": "portrait",
+      "name": "人像"
+    },
+    {
+      "id": "minimal",
+      "name": "极简图形"
+    }
+  ],
+  "collections": [
+    {
+      "id": "red",
+      "en": "VERMILION",
+      "title": "一抹中国红",
+      "desc": "从宫阙到人间，把最热烈的东方色装进屏幕。",
+      "filter": {
+        "color": "red"
+      },
+      "cover": [
+        "chique-xunxing",
+        "zhusha-zhuang",
+        "jiguan-xingshi"
+      ]
+    },
+    {
+      "id": "landscape",
+      "en": "MOUNTAINS & SEA",
+      "title": "山河入屏",
+      "desc": "云海、极光与林间晨光，适合把呼吸放慢的屏幕时刻。",
+      "filter": {
+        "category": "landscape"
+      },
+      "cover": [
+        "yunhai-chenxi",
+        "jiguang-rumeng",
+        "legacy-landscape-04"
+      ]
+    },
+    {
+      "id": "night",
+      "en": "AFTER DARK",
+      "title": "赛博夜色",
+      "desc": "霓虹、星环与雨夜，给屏幕一点未来的光。",
+      "filter": {
+        "color": "cyan"
+      },
+      "cover": [
+        "shancheng-yehang",
+        "yuye-nihong",
+        "xinghuan-zhihai"
+      ]
+    }
+  ],
+  "featured": {
+    "main": "tianque-xuanyu",
+    "picks": [
+      "tianque-xuanyu",
+      "zhusha-zhuang",
+      "xuanmao-wangyue"
+    ],
+    "heroDesktop": "tianque-xuanyu",
+    "heroPhone": "xuanmao-wangyue"
+  }
+}

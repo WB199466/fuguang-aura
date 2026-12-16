@@ -1,0 +1,137 @@
+{
+  "at": "2026-12-16T05:00:14.102Z",
+  "base": "http://127.0.0.1:3100",
+  "reducedGate": {
+    "yaw": 0.3,
+    "spinning": false,
+    "reduced": true,
+    "loopActive": true,
+    "pressed": "true",
+    "label": "暂停/继续星盘自动旋转",
+    "text": "继续",
+    "ready": "true",
+    "later": {
+      "yaw": 0.3,
+      "spinning": false
+    },
+    "yawDelta": 0,
+    "screenshotsIdentical": false,
+    "enterMs": 384,
+    "urlAfterEnter": "http://127.0.0.1:3100/explore",
+    "errs": []
+  },
+  "gateToggle": {
+    "before": {
+      "spinning": true,
+      "pressed": "false",
+      "label": "暂停/继续星盘自动旋转",
+      "text": "暂停"
+    },
+    "after": {
+      "spinning": false,
+      "pressed": "true",
+      "label": "暂停/继续星盘自动旋转",
+      "text": "继续"
+    }
+  },
+  "wallpaperSticky": {
+    "s0": {
+      "scrollY": 0,
+      "header": {
+        "top": 0,
+        "bottom": 77
+      },
+      "media": {
+        "top": 157,
+        "bottom": 615
+      },
+      "article": {
+        "top": 157,
+        "bottom": 926
+      },
+      "mediaPos": "sticky"
+    },
+    "s150": {
+      "scrollY": 150,
+      "header": {
+        "top": 0,
+        "bottom": 77
+      },
+      "media": {
+        "top": 96,
+        "bottom": 554
+      },
+      "article": {
+        "top": 7,
+        "bottom": 776
+      },
+      "mediaPos": "sticky"
+    },
+    "s300": {
+      "scrollY": 300,
+      "header": {
+        "top": 0,
+        "bottom": 77
+      },
+      "media": {
+        "top": 96,
+        "bottom": 554
+      },
+      "article": {
+        "top": -143,
+        "bottom": 626
+      },
+      "mediaPos": "sticky"
+    },
+    "s450": {
+      "scrollY": 450,
+      "header": {
+        "top": 0,
+        "bottom": 77
+      },
+      "media": {
+        "top": 18,
+        "bottom": 476
+      },
+      "article": {
+        "top": -293,
+        "bottom": 476
+      },
+      "mediaPos": "sticky"
+    },
+    "s700": {
+      "scrollY": 700,
+      "header": {
+        "top": 0,
+        "bottom": 77
+      },
+      "media": {
+        "top": -232,
+        "bottom": 226
+      },
+      "article": {
+        "top": -543,
+        "bottom": 226
+      },
+      "mediaPos": "sticky"
+    }
+  },
+  "notFound": {
+    "status": 404,
+    "title": "未找到这张壁纸 · 浮光宇宙",
+    "h1": "这一页，飘到星海之外了"
+  },
+  "phoneDetail": {
+    "status": 0,
+    "h1": "玄猫望月",
+    "natural": [
+      1080,
+      1920
+    ],
+    "rect": [
+      324,
+      574
+    ],
+    "overflow": 0
+  }
+}

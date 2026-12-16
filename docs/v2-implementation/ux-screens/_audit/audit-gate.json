@@ -1,0 +1,1038 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "at": "2026-12-16T04:41:29.206Z",
+  "viewports": {
+    "desktop": {
+      "title": "星门入口",
+      "lang": "zh-CN",
+      "h1": "浮光宇宙 星 海",
+      "h1Count": 1,
+      "diag": {
+        "count": 388,
+        "itemCount": 36,
+        "distinctItems": 36,
+        "arms": 4,
+        "lanes": 4,
+        "structure": {
+          "arms": 4,
+          "lanesPerArm": 4,
+          "rowsPerLane": 21,
+          "core": 8,
+          "inner": 10,
+          "middle": 18,
+          "armParticles": 336,
+          "tips": 16,
+          "total": 388
+        },
+        "ready": true,
+        "zoom": 1,
+        "zoomTarget": 1,
+        "mode": "全景观测",
+        "yaw": 0.31685300000000005,
+        "pitch": 0.32,
+        "spinning": true,
+        "paused": false,
+        "reducedMotion": false,
+        "loopActive": true,
+        "viewport": {
+          "width": 1440,
+          "height": 900,
+          "dpr": 1,
+          "isMobile": false
+        }
+      },
+      "fonts": {
+        "ready": "loaded",
+        "ancient": true,
+        "serif": true,
+        "sans": true,
+        "faces": [
+          {
+            "family": "Fuguang Serif",
+            "weight": "200 900",
+            "status": "loaded"
+          },
+          {
+            "family": "Fuguang Sans",
+            "weight": "100 900",
+            "status": "loaded"
+          },
+          {
+            "family": "Fuguang Ancient",
+            "weight": "400",
+            "status": "loaded"
+          }
+        ]
+      },
+      "boxes": {
+        "h1": {
+          "x": 357,
+          "y": 134,
+          "w": 726,
+          "h": 173,
+          "font": "\"Fuguang Ancient\"",
+          "fontSize": "172.8px",
+          "color": "rgb(244, 233, 218)",
+          "display": "block",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "eyebrow": {
+          "x": 507,
+          "y": 104,
+          "w": 426,
+          "h": 14,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "10px",
+          "color": "rgb(235, 201, 138)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "sub": {
+          "x": 600,
+          "y": 324,
+          "w": 241,
+          "h": 21,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "14px",
+          "color": "rgba(247, 227, 202, 0.82)",
+          "display": "block",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "enter": {
+          "x": 562,
+          "y": 748,
+          "w": 315,
+          "h": 95,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(248, 226, 183)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "hint": {
+          "x": 567,
+          "y": 851,
+          "w": 306,
+          "h": 18,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "11px",
+          "color": "rgba(244, 224, 205, 0.6)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "hud": {
+          "x": 60,
+          "y": 835,
+          "w": 243,
+          "h": 34,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "9px",
+          "color": "rgba(244, 234, 220, 0.56)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "controls": {
+          "x": 1163,
+          "y": 799,
+          "w": 217,
+          "h": 70,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(244, 233, 218)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 80,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(244, 233, 218)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "meta": {
+          "x": 1136,
+          "y": 34,
+          "w": 244,
+          "h": 13,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "9px",
+          "color": "rgba(244, 234, 220, 0.52)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        }
+      },
+      "texts": [
+        {
+          "sel": "gate-id",
+          "tag": "DIV",
+          "text": "浮光星盘 FUGUANG OBSERVATORY · 001",
+          "x": 60,
+          "y": 25,
+          "w": 209,
+          "h": 30,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-meta",
+          "tag": "P",
+          "text": "星历 2026.12.16 卷首 / PROLOGUE",
+          "x": 1136,
+          "y": 34,
+          "w": 244,
+          "h": 13,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-eyebrow",
+          "tag": "P",
+          "text": "ORIENTAL CYBER AESTHETICS · 星图卷首",
+          "x": 507,
+          "y": 104,
+          "w": 426,
+          "h": 14,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-title",
+          "tag": "H1",
+          "text": "浮光宇宙 星 海",
+          "x": 357,
+          "y": 134,
+          "w": 726,
+          "h": 173,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-sub",
+          "tag": "P",
+          "text": "以东方为坐标，向星海借光",
+          "x": 600,
+          "y": 324,
+          "w": 241,
+          "h": 21,
+          "ariaHidden": null
+        },
+        {
+          "sel": "enter-btn js-enter",
+          "tag": "A",
+          "text": "进入宇宙 ENTER THE UNIVERSE",
+          "x": 562,
+          "y": 748,
+          "w": 315,
+          "h": 95,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-hint",
+          "tag": "P",
+          "text": "拖动旋转星盘 / 滚轮放大星粒 / 点击星粒近观",
+          "x": 567,
+          "y": 851,
+          "w": 306,
+          "h": 18,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-hud",
+          "tag": "ASIDE",
+          "text": "GALAXY 001 · 4 ARMS · 388 枚图片粒子 FUGUANG OBSERVATORY / LIVE STAR CHART",
+          "x": 60,
+          "y": 835,
+          "w": 243,
+          "h": 34,
+          "ariaHidden": "true"
+        },
+        {
+          "sel": "gate-controls",
+          "tag": "DIV",
+          "text": "ZOOM 1.00 × 全景观测 复位 暂停",
+          "x": 1163,
+          "y": 799,
+          "w": 217,
+          "h": 70,
+          "ariaHidden": null
+        },
+        {
+          "sel": "zoom-readout",
+          "tag": "DIV",
+          "text": "ZOOM 1.00 × 全景观测",
+          "x": 1219,
+          "y": 799,
+          "w": 161,
+          "h": 20,
+          "ariaHidden": "true"
+        }
+      ],
+      "overflow": {
+        "innerW": 1440,
+        "scrollW": 1440,
+        "innerH": 900,
+        "scrollH": 900
+      },
+      "cta": {
+        "text": "进入宇宙 ENTER THE UNIVERSE",
+        "href": "/explore",
+        "brandHref": "/explore"
+      },
+      "canvas": {
+        "role": "img",
+        "label": "浮光宇宙交互星盘：四旋臂星图，三十六件作品化作图片星粒。拖动旋转，滚轮缩放，点击星粒近观。",
+        "tabindex": "0"
+      },
+      "logs": {
+        "console": [],
+        "pageerror": [],
+        "failed": []
+      },
+      "axe": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "nodes": [
+            {
+              "target": "#space",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            },
+            {
+              "target": "#galaxyHelp",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            },
+            {
+              "target": ".gate-controls",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ]
+    },
+    "tablet": {
+      "title": "星门入口",
+      "lang": "zh-CN",
+      "h1": "浮光宇宙 星 海",
+      "h1Count": 1,
+      "diag": {
+        "count": 388,
+        "itemCount": 36,
+        "distinctItems": 36,
+        "arms": 4,
+        "lanes": 4,
+        "structure": {
+          "arms": 4,
+          "lanesPerArm": 4,
+          "rowsPerLane": 21,
+          "core": 8,
+          "inner": 10,
+          "middle": 18,
+          "armParticles": 336,
+          "tips": 16,
+          "total": 388
+        },
+        "ready": true,
+        "zoom": 1,
+        "zoomTarget": 1,
+        "mode": "全景观测",
+        "yaw": 0.33521460000000003,
+        "pitch": 0.32,
+        "spinning": true,
+        "paused": false,
+        "reducedMotion": false,
+        "loopActive": true,
+        "viewport": {
+          "width": 768,
+          "height": 1024,
+          "dpr": 1,
+          "isMobile": false
+        }
+      },
+      "fonts": {
+        "ready": "loaded",
+        "ancient": true,
+        "serif": true,
+        "sans": true,
+        "faces": [
+          {
+            "family": "Fuguang Serif",
+            "weight": "200 900",
+            "status": "loaded"
+          },
+          {
+            "family": "Fuguang Sans",
+            "weight": "100 900",
+            "status": "loaded"
+          },
+          {
+            "family": "Fuguang Ancient",
+            "weight": "400",
+            "status": "loaded"
+          }
+        ]
+      },
+      "boxes": {
+        "h1": {
+          "x": 190,
+          "y": 150,
+          "w": 387,
+          "h": 92,
+          "font": "\"Fuguang Ancient\"",
+          "fontSize": "92.16px",
+          "color": "rgb(244, 233, 218)",
+          "display": "block",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "eyebrow": {
+          "x": 193,
+          "y": 118,
+          "w": 382,
+          "h": 14,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "10px",
+          "color": "rgb(235, 201, 138)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "sub": {
+          "x": 289,
+          "y": 262,
+          "w": 189,
+          "h": 17,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "11px",
+          "color": "rgba(247, 227, 202, 0.82)",
+          "display": "block",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "enter": {
+          "x": 258,
+          "y": 884,
+          "w": 252,
+          "h": 79,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(248, 226, 183)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "hint": {
+          "x": 236,
+          "y": 971,
+          "w": 296,
+          "h": 17,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "10.5px",
+          "color": "rgba(244, 224, 205, 0.6)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "hud": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "9px",
+          "color": "rgba(244, 234, 220, 0.56)",
+          "display": "none",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "controls": {
+          "x": 519,
+          "y": 920,
+          "w": 217,
+          "h": 70,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(244, 233, 218)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 87,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(244, 233, 218)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "meta": {
+          "x": 640,
+          "y": 37,
+          "w": 96,
+          "h": 13,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "9px",
+          "color": "rgba(244, 234, 220, 0.52)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        }
+      },
+      "texts": [
+        {
+          "sel": "gate-id",
+          "tag": "DIV",
+          "text": "浮光星盘 FUGUANG OBSERVATORY · 001",
+          "x": 32,
+          "y": 29,
+          "w": 209,
+          "h": 30,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-meta",
+          "tag": "P",
+          "text": "星历 2026.12.16",
+          "x": 640,
+          "y": 37,
+          "w": 96,
+          "h": 13,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-eyebrow",
+          "tag": "P",
+          "text": "ORIENTAL CYBER AESTHETICS · 星图卷首",
+          "x": 193,
+          "y": 118,
+          "w": 382,
+          "h": 14,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-title",
+          "tag": "H1",
+          "text": "浮光宇宙 星 海",
+          "x": 190,
+          "y": 150,
+          "w": 387,
+          "h": 92,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-sub",
+          "tag": "P",
+          "text": "以东方为坐标，向星海借光",
+          "x": 289,
+          "y": 262,
+          "w": 189,
+          "h": 17,
+          "ariaHidden": null
+        },
+        {
+          "sel": "enter-btn js-enter",
+          "tag": "A",
+          "text": "进入宇宙 ENTER THE UNIVERSE",
+          "x": 258,
+          "y": 884,
+          "w": 252,
+          "h": 79,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-hint",
+          "tag": "P",
+          "text": "拖动旋转星盘 / 滚轮放大星粒 / 点击星粒近观",
+          "x": 236,
+          "y": 971,
+          "w": 296,
+          "h": 17,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-hud",
+          "tag": "ASIDE",
+          "text": "GALAXY 001·4 ARMS·388 枚图片粒子FUGUANG OBSERVATORY / LIVE STAR CHART",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "ariaHidden": "true"
+        },
+        {
+          "sel": "gate-controls",
+          "tag": "DIV",
+          "text": "ZOOM 1.00 × 全景观测 复位 暂停",
+          "x": 519,
+          "y": 920,
+          "w": 217,
+          "h": 70,
+          "ariaHidden": null
+        },
+        {
+          "sel": "zoom-readout",
+          "tag": "DIV",
+          "text": "ZOOM 1.00 × 全景观测",
+          "x": 575,
+          "y": 920,
+          "w": 161,
+          "h": 20,
+          "ariaHidden": "true"
+        }
+      ],
+      "overflow": {
+        "innerW": 768,
+        "scrollW": 768,
+        "innerH": 1024,
+        "scrollH": 1024
+      },
+      "cta": {
+        "text": "进入宇宙 ENTER THE UNIVERSE",
+        "href": "/explore",
+        "brandHref": "/explore"
+      },
+      "canvas": {
+        "role": "img",
+        "label": "浮光宇宙交互星盘：四旋臂星图，三十六件作品化作图片星粒。拖动旋转，滚轮缩放，点击星粒近观。",
+        "tabindex": "0"
+      },
+      "logs": {
+        "console": [],
+        "pageerror": [],
+        "failed": []
+      },
+      "axe": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "nodes": [
+            {
+              "target": "#space",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            },
+            {
+              "target": "#galaxyHelp",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            },
+            {
+              "target": ".gate-controls",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ]
+    },
+    "mobile": {
+      "title": "星门入口",
+      "lang": "zh-CN",
+      "h1": "浮光宇宙 星 海",
+      "h1Count": 1,
+      "diag": {
+        "count": 276,
+        "itemCount": 36,
+        "distinctItems": 36,
+        "arms": 4,
+        "lanes": 4,
+        "structure": {
+          "arms": 4,
+          "lanesPerArm": 4,
+          "rowsPerLane": 14,
+          "core": 8,
+          "inner": 10,
+          "middle": 18,
+          "armParticles": 224,
+          "tips": 16,
+          "total": 276
+        },
+        "ready": true,
+        "zoom": 1,
+        "zoomTarget": 1,
+        "mode": "全景观测",
+        "yaw": 0.3375135999999999,
+        "pitch": 0.43,
+        "spinning": true,
+        "paused": false,
+        "reducedMotion": false,
+        "loopActive": true,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "isMobile": true
+        }
+      },
+      "fonts": {
+        "ready": "loaded",
+        "ancient": true,
+        "serif": true,
+        "sans": true,
+        "faces": [
+          {
+            "family": "Fuguang Serif",
+            "weight": "200 900",
+            "status": "loaded"
+          },
+          {
+            "family": "Fuguang Sans",
+            "weight": "100 900",
+            "status": "loaded"
+          },
+          {
+            "family": "Fuguang Ancient",
+            "weight": "400",
+            "status": "loaded"
+          }
+        ]
+      },
+      "boxes": {
+        "h1": {
+          "x": 35,
+          "y": 123,
+          "w": 319,
+          "h": 76,
+          "font": "\"Fuguang Ancient\"",
+          "fontSize": "76.05px",
+          "color": "rgb(244, 233, 218)",
+          "display": "block",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "eyebrow": {
+          "x": 42,
+          "y": 101,
+          "w": 307,
+          "h": 12,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "8.5px",
+          "color": "rgb(235, 201, 138)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "sub": {
+          "x": 114,
+          "y": 212,
+          "w": 161,
+          "h": 16,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "10.5px",
+          "color": "rgba(247, 227, 202, 0.82)",
+          "display": "block",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "enter": {
+          "x": 83,
+          "y": 731,
+          "w": 224,
+          "h": 73,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(248, 226, 183)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "hint": {
+          "x": 121,
+          "y": 809,
+          "w": 147,
+          "h": 17,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "10.5px",
+          "color": "rgba(244, 224, 205, 0.6)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "hud": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "9px",
+          "color": "rgba(244, 234, 220, 0.56)",
+          "display": "none",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "controls": {
+          "x": 231,
+          "y": 656,
+          "w": 147,
+          "h": 62,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(244, 233, 218)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 59,
+          "font": "\"Fuguang Sans\"",
+          "fontSize": "16px",
+          "color": "rgb(244, 233, 218)",
+          "display": "flex",
+          "opacity": "1",
+          "vis": "visible"
+        },
+        "meta": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "font": "\"Cascadia Mono\"",
+          "fontSize": "9px",
+          "color": "rgba(244, 234, 220, 0.52)",
+          "display": "none",
+          "opacity": "1",
+          "vis": "visible"
+        }
+      },
+      "texts": [
+        {
+          "sel": "gate-id",
+          "tag": "DIV",
+          "text": "浮光星盘 FUGUANG OBSERVATORY · 001",
+          "x": 18,
+          "y": 16,
+          "w": 174,
+          "h": 27,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-meta",
+          "tag": "P",
+          "text": "星历 2026.12.16卷首 / PROLOGUE",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-eyebrow",
+          "tag": "P",
+          "text": "ORIENTAL CYBER AESTHETICS · 星图卷首",
+          "x": 42,
+          "y": 101,
+          "w": 307,
+          "h": 12,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-title",
+          "tag": "H1",
+          "text": "浮光宇宙 星 海",
+          "x": 35,
+          "y": 123,
+          "w": 319,
+          "h": 76,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-sub",
+          "tag": "P",
+          "text": "以东方为坐标，向星海借光",
+          "x": 114,
+          "y": 212,
+          "w": 161,
+          "h": 16,
+          "ariaHidden": null
+        },
+        {
+          "sel": "enter-btn js-enter",
+          "tag": "A",
+          "text": "进入宇宙 ENTER THE UNIVERSE",
+          "x": 83,
+          "y": 731,
+          "w": 224,
+          "h": 73,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-hint",
+          "tag": "P",
+          "text": "单指拖动旋转 / 双指放大星粒",
+          "x": 121,
+          "y": 809,
+          "w": 147,
+          "h": 17,
+          "ariaHidden": null
+        },
+        {
+          "sel": "gate-hud",
+          "tag": "ASIDE",
+          "text": "GALAXY 001·4 ARMS·276 枚图片粒子FUGUANG OBSERVATORY / LIVE STAR CHART",
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "ariaHidden": "true"
+        },
+        {
+          "sel": "gate-controls",
+          "tag": "DIV",
+          "text": "ZOOM 1.00 × 全景观测",
+          "x": 231,
+          "y": 656,
+          "w": 147,
+          "h": 62,
+          "ariaHidden": null
+        },
+        {
+          "sel": "zoom-readout",
+          "tag": "DIV",
+          "text": "ZOOM 1.00 × 全景观测",
+          "x": 247,
+          "y": 656,
+          "w": 131,
+          "h": 17,
+          "ariaHidden": "true"
+        }
+      ],
+      "overflow": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844
+      },
+      "cta": {
+        "text": "进入宇宙 ENTER THE UNIVERSE",
+        "href": "/explore",
+        "brandHref": "/explore"
+      },
+      "canvas": {
+        "role": "img",
+        "label": "浮光宇宙交互星盘：四旋臂星图，三十六件作品化作图片星粒。拖动旋转，滚轮缩放，点击星粒近观。",
+        "tabindex": "0"
+      },
+      "logs": {
+        "console": [],
+        "pageerror": [],
+        "failed": []
+      },
+      "axe": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "help": "All page content should be contained by landmarks",
+          "nodes": [
+            {
+              "target": "#space",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            },
+            {
+              "target": "#galaxyHelp",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            },
+            {
+              "target": ".gate-controls",
+              "summary": "Fix any of the following:   Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "reducedMotion": {
+    "yaw": 0.3,
+    "spinning": false,
+    "reduced": true,
+    "loopActive": true,
+    "later": {
+      "yaw": 0.3,
+      "spinning": false
+    },
+    "yawDelta": 0,
+    "screenshotsIdentical": false,
+    "enterMs": 232,
+    "urlAfterEnter": "http://127.0.0.1:3100/explore"
+  },
+  "interaction": {
+    "tabOrder": [
+      "#space | 浮光宇宙交互星盘：四旋臂星图，三十六件作品化作图片星粒。拖动 | outline=solid 2px",
+      "#brandLink | 浮光宇宙 | outline=solid 2px",
+      "#enterBtn | 进入宇宙 ENTER THE UNIVERSE | outline=solid 2px",
+      "#zoomIn | 放大星盘 | outline=solid 2px",
+      "#resetView | 复位星盘视角 | outline=solid 2px",
+      "#spinToggle | 暂停星盘自动旋转 | outline=solid 2px",
+      "body | 鼠标或触摸：拖动旋转星盘，滚轮或双指缩放，点击星粒放大近观。 | outline=none 3px",
+      "#space | 浮光宇宙交互星盘：四旋臂星图，三十六件作品化作图片星粒。拖动 | outline=solid 2px",
+      "#brandLink | 浮光宇宙 | outline=solid 2px",
+      "#enterBtn | 进入宇宙 ENTER THE UNIVERSE | outline=solid 2px",
+      "#zoomIn | 放大星盘 | outline=solid 2px",
+      "#resetView | 复位星盘视角 | outline=solid 2px"
+    ],
+    "afterFocus": {
+      "yaw": 0.3622769840000002,
+      "pitch": 0.32,
+      "zoom": 1,
+      "zoomTarget": 1,
+      "hovered": "zhuque-yaoshi",
+      "tooltipVisible": true,
+      "tooltipText": "星粒 · 国风幻想 朱雀曜世 青鸾 / 国风幻想 · 手机 9:16"
+    },
+    "afterArrowRight": {
+      "yaw": 0.4822769840000002,
+      "status": "已聚焦星粒：朱雀曜世，青鸾 / 国风幻想 · 手机 9:16。方向键旋转，加减号缩放。",
+      "focused": "zhuque-yaoshi"
+    },
+    "afterPlus": {
+      "zoomTarget": 1.44,
+      "mode": "全景观测",
+      "zoomStatus": "当前缩放 1.4 倍，全景观测"
+    },
+    "afterZero": {
+      "zoomTarget": 1,
+      "mode": "全景观测"
+    },
+    "afterSpace": {
+      "spinning": false,
+      "pressed": "true",
+      "label": "继续星盘自动旋转",
+      "text": "继续"
+    },
+    "afterSpinClick": {
+      "spinning": true,
+      "pressed": "false",
+      "label": "暂停星盘自动旋转"
+    },
+    "hover": {
+      "hovered": "liubai",
+      "tipVisible": true,
+      "tip": "星粒 · 极简设计 留白 南枝 / 极简设计 · 手机 9:16",
+      "tipAria": "false"
+    },
+    "afterStarClick": {
+      "zoomTarget": 1.5,
+      "mode": "星系漫游",
+      "picked": "legacy-dengying",
+      "focused": true
+    },
+    "afterResetBtn": {
+      "zoomTarget": 1,
+      "mode": "全景观测"
+    }
+  },
+  "axe": {}
+}

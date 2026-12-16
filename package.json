@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "node scripts/generate-thumbnails.js && node scripts/generate-manifest.js && next build",
-    "start": "next start",
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100",
+    "typecheck": "tsc --noEmit",
     "generate": "node scripts/generate-thumbnails.js && node scripts/generate-manifest.js",
     "thumbnails": "node scripts/generate-thumbnails.js"
   },
@@ -20,6 +21,8 @@
     "@types/react": "^18.3.0",
     "@types/react-dom": "^18.3.0",
     "autoprefixer": "^10.4.0",
+    "axe-core": "^4.10.3",
+    "playwright-core": "^1.66.0",
     "postcss": "^8.4.0",
     "tailwindcss": "^3.4.0",
     "typescript": "^5.4.0"

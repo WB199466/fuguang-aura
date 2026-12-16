@@ -1,0 +1,2120 @@
+{
+  "at": "2026-12-16T04:52:41.008Z",
+  "desktop": {
+    "errs": [],
+    "factsTop": {
+      "title": "天阙悬舆 · 电脑壁纸 · 浮光宇宙",
+      "lang": "zh-CN",
+      "metaDesc": "天阙悬舆——云海之上，星盘开始转动。悬空宫城浮于云海，浑天仪与星环同辉。万瀑落入云间，光舟拖着尾焰穿过重楼——这是浮光宇宙的主星，也是入口。 1920×1080 国风幻想壁纸，作者：浮光编辑部。",
+      "og": {
+        "title": "天阙悬舆 · 浮光宇宙",
+        "image": "https://fuguang.art/v2/gallery/tianque-xuanyu.webp",
+        "imageW": "1920",
+        "imageH": "1080"
+      },
+      "url": "/wallpaper/tianque-xuanyu",
+      "h1": {
+        "text": "天阙悬舆",
+        "rect": {
+          "x": 802,
+          "y": 199,
+          "w": 578,
+          "h": 79,
+          "top": 199,
+          "bottom": 278
+        },
+        "font": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "size": "72px",
+        "weight": "700"
+      },
+      "headingOutline": [
+        {
+          "tag": "H1",
+          "text": "天阙悬舆",
+          "id": null
+        },
+        {
+          "tag": "H2",
+          "text": "同一片光里的其他馆藏",
+          "id": "wp-related-title"
+        }
+      ],
+      "fonts": {
+        "serif": true,
+        "sans": true,
+        "status": "Fuguang Serif:loaded|Fuguang Sans:loaded|Fuguang Ancient:unloaded",
+        "h1Family": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "body": "\"Fuguang Sans\", \"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif"
+      },
+      "header": {
+        "h": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 77,
+          "top": 0,
+          "bottom": 77
+        },
+        "pos": "sticky"
+      },
+      "crumbs": [
+        "壁纸馆 / 国风幻想 / 天阙悬舆"
+      ],
+      "current": "天阙悬舆",
+      "mainImg": {
+        "src": "http://127.0.0.1:3100/v2/gallery/tianque-xuanyu.webp",
+        "alt": "云海之上的中国风未来宫城，金色浑天仪与星环高悬",
+        "natW": 1920,
+        "natH": 1080,
+        "rect": {
+          "x": 83,
+          "y": 180,
+          "w": 632,
+          "h": 356,
+          "top": 180,
+          "bottom": 536
+        },
+        "complete": true,
+        "ratio": "1.775"
+      },
+      "figcaption": [
+        "云海之上的中国风未来宫城，金色浑天仪与星环高悬 馆藏 · 06"
+      ],
+      "viewnote": [
+        "以下为原图，按 16 : 9 真实设备比例呈现"
+      ],
+      "eyebrow": [
+        "馆藏 NO. 06 · GUOFENG FANTASY / 电脑壁纸"
+      ],
+      "sub": [
+        "云海之上，星盘开始转动"
+      ],
+      "author": [
+        "浮 浮光编辑部 特邀策展 2026.12.16"
+      ],
+      "desc": [
+        "悬空宫城浮于云海，浑天仪与星环同辉。万瀑落入云间，光舟拖着尾焰穿过重楼——这是浮光宇宙的主星，也是入口。"
+      ],
+      "tags": [
+        "#天阙",
+        "#浑天仪",
+        "#悬空城",
+        "#云海"
+      ],
+      "specs": [
+        {
+          "dt": "设备",
+          "dd": "电脑壁纸",
+          "links": [
+            "/explore?device=desktop"
+          ]
+        },
+        {
+          "dt": "比例",
+          "dd": "16:9",
+          "links": []
+        },
+        {
+          "dt": "分辨率",
+          "dd": "1920×1080",
+          "links": []
+        },
+        {
+          "dt": "格式",
+          "dd": "WEBP 原图",
+          "links": []
+        },
+        {
+          "dt": "题材",
+          "dd": "国风幻想",
+          "links": [
+            "/explore?category=guofeng"
+          ]
+        },
+        {
+          "dt": "色系",
+          "dd": "中国红 / 鎏金 / 玄墨",
+          "links": [
+            "/explore?color=red",
+            "/explore?color=gold",
+            "/explore?color=dark"
+          ]
+        },
+        {
+          "dt": "风格",
+          "dd": "国风插画 / CG 场景",
+          "links": []
+        },
+        {
+          "dt": "上架",
+          "dd": "2026.12.16",
+          "links": []
+        }
+      ],
+      "actions": {
+        "download": {
+          "href": "/v2/gallery/tianque-xuanyu.webp",
+          "download": "tianque-xuanyu-16x9.webp",
+          "aria": "下载《天阙悬舆》原图（1920×1080）",
+          "text": "下载原图 1920×1080 · tianque-xuanyu-16x9.webp ↓",
+          "rect": {
+            "x": 802,
+            "y": 731,
+            "w": 453,
+            "h": 64,
+            "top": 731,
+            "bottom": 795
+          }
+        },
+        "ret": {
+          "href": "/explore",
+          "text": "返回壁纸馆",
+          "rect": {
+            "x": 1265,
+            "y": 731,
+            "w": 115,
+            "h": 64,
+            "top": 731,
+            "bottom": 795
+          }
+        }
+      },
+      "license": [
+        "下载即表示同意：仅供个人设备壁纸使用，请勿商用、转售或二次分发；作者保留作品权利。"
+      ],
+      "exploreLinks": [
+        {
+          "text": "更多「国风幻想」壁纸 →",
+          "href": "/explore?category=guofeng",
+          "rect": {
+            "x": 802,
+            "y": 890,
+            "w": 166,
+            "h": 36,
+            "top": 890,
+            "bottom": 926
+          }
+        },
+        {
+          "text": "同风格 · 国风插画 →",
+          "href": "/explore?category=guofeng&style=guofeng&device=desktop",
+          "rect": {
+            "x": 976,
+            "y": 890,
+            "w": 147,
+            "h": 36,
+            "top": 890,
+            "bottom": 926
+          }
+        },
+        {
+          "text": "中国红色系壁纸 →",
+          "href": "/explore?color=red",
+          "rect": {
+            "x": 1131,
+            "y": 890,
+            "w": 130,
+            "h": 36,
+            "top": 890,
+            "bottom": 926
+          }
+        }
+      ],
+      "related": [
+        {
+          "href": "/wallpaper/chique-xunxing",
+          "title": "赤阙巡星",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "赤红巨月与金龙盘绕的赛博国风宫殿",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/jiguan-xingshi",
+          "title": "机关醒狮",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "雨夜老街上一只朱红与鎏金的机械醒狮腾空跃起，四周烟花红灯笼",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/zhuque-yaoshi",
+          "title": "朱雀曜世",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "由中国红火焰和金色光丝构成的朱雀展翼飞过夜空与楼阁",
+          "imgW": 420
+        }
+      ],
+      "relatedHead": [
+        "同一片光里的其他馆藏",
+        "查看全部国风幻想 →"
+      ],
+      "endnav": [
+        "← 回到壁纸馆，继续逛 36 张馆藏"
+      ],
+      "footer": [
+        "浮光宇宙 · 每一屏，都值得一眼惊艳 壁纸馆 国风幻想 自然风景 城市建筑 动漫插画 人物时尚 极简设计 科技太空 动物生活 星门入口"
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "scrollH": 1665,
+      "scrollY": 0,
+      "overflowEls": [],
+      "truncated": [],
+      "truncationAncestors": [],
+      "smallFonts": {
+        "7.0": 1,
+        "10.5": 15,
+        "9.5": 1,
+        "10.0": 2,
+        "9.0": 1,
+        "8.5": 3
+      },
+      "bgBlur": "rgb(5, 3, 5)",
+      "htmlClass": ""
+    },
+    "axe": [],
+    "tabs": [
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "skip-link",
+        "name": "跳到作品信息",
+        "href": "#work-detail",
+        "top": -17,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "brand",
+        "name": "浮光宇宙 · 返回壁纸馆",
+        "href": "/explore",
+        "top": 22,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-nav-link",
+        "name": "星门入口",
+        "href": "/",
+        "top": 20,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-nav-back",
+        "name": "← 返回壁纸馆",
+        "href": "/explore",
+        "top": 20,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "壁纸馆",
+        "href": "/explore",
+        "top": 111,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "国风幻想",
+        "href": "/explore?category=guofeng",
+        "top": 111,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "电脑壁纸",
+        "href": "/explore?device=desktop",
+        "top": 572,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "国风幻想",
+        "href": "/explore?category=guofeng",
+        "top": 638,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "中国红",
+        "href": "/explore?color=red",
+        "top": 639,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "鎏金",
+        "href": "/explore?color=gold",
+        "top": 639,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "玄墨",
+        "href": "/explore?color=dark",
+        "top": 639,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-download",
+        "name": "下载《天阙悬舆》原图（1920×1080）",
+        "href": "/v2/gallery/tianque-xuanyu.webp",
+        "top": 731,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-return",
+        "name": "返回壁纸馆",
+        "href": "/explore",
+        "top": 731,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "更多「国风幻想」壁纸 →",
+        "href": "/explore?category=guofeng",
+        "top": 864,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 26
+      }
+    ],
+    "sticky": {
+      "atTop": {
+        "scrollY": 26,
+        "headerTop": -26,
+        "headerBottom": 51,
+        "mediaTop": 131,
+        "mediaPos": "sticky"
+      },
+      "after700": {
+        "scrollY": 700,
+        "headerTop": -700,
+        "headerBottom": -623,
+        "mediaTop": -543,
+        "mediaPos": "sticky"
+      }
+    },
+    "afterScroll": {
+      "images": [
+        {
+          "src": "tianque-xuanyu.webp",
+          "ok": true,
+          "nw": 1920,
+          "nh": 1080,
+          "alt": true,
+          "rectW": 632
+        },
+        {
+          "src": "chique-xunxing.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 422
+        },
+        {
+          "src": "jiguan-xingshi.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 422
+        },
+        {
+          "src": "zhuque-yaoshi.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 422
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "scrollH": 1665
+    },
+    "tap": {
+      "total": 31,
+      "below44": 26,
+      "below24": 17,
+      "groups": {
+        "A.skip-link": {
+          "n": 1,
+          "minW": 110,
+          "minH": 40.8,
+          "sample": "跳到作品信息"
+        },
+        "A.brand": {
+          "n": 1,
+          "minW": 135.8,
+          "minH": 32,
+          "sample": "浮光宇宙 · 返回壁纸馆"
+        },
+        "A.wp-nav-link": {
+          "n": 1,
+          "minW": 52,
+          "minH": 36,
+          "sample": "星门入口"
+        },
+        "A.wp-nav-back": {
+          "n": 1,
+          "minW": 116,
+          "minH": 36.8,
+          "sample": "← 返回壁纸馆"
+        },
+        "A.-": {
+          "n": 17,
+          "minW": 33,
+          "minH": 19.8,
+          "sample": "壁纸馆"
+        },
+        "A.wp-inline-link": {
+          "n": 3,
+          "minW": 38,
+          "minH": 22.3,
+          "sample": "中国红"
+        },
+        "A.text-link": {
+          "n": 2,
+          "minW": 123.9,
+          "minH": 25,
+          "sample": "查看全部国风幻想 →"
+        }
+      },
+      "big": [
+        "A:下载《天阙悬舆》原图（1920×1080） 453x64",
+        "A:返回壁纸馆 115x64",
+        "A:手机壁纸 · 9:16 赤阙巡星 朱月之下， 424x344",
+        "A:手机壁纸 · 9:16 机关醒狮 醒狮腾跃， 424x344",
+        "A:手机壁纸 · 9:16 朱雀曜世 赤焰为羽， 424x344"
+      ]
+    },
+    "links": [
+      "#work-detail",
+      "/explore",
+      "/",
+      "/explore?category=guofeng",
+      "/explore?device=desktop",
+      "/explore?color=red",
+      "/explore?color=gold",
+      "/explore?color=dark",
+      "/v2/gallery/tianque-xuanyu.webp",
+      "/explore?category=guofeng&style=guofeng&device=desktop",
+      "/wallpaper/chique-xunxing",
+      "/wallpaper/jiguan-xingshi",
+      "/wallpaper/zhuque-yaoshi",
+      "/explore?category=landscape",
+      "/explore?category=city",
+      "/explore?category=anime",
+      "/explore?category=people",
+      "/explore?category=minimal",
+      "/explore?category=scifi",
+      "/explore?category=life"
+    ]
+  },
+  "tablet": {
+    "errs": [],
+    "factsTop": {
+      "title": "天阙悬舆 · 电脑壁纸 · 浮光宇宙",
+      "lang": "zh-CN",
+      "metaDesc": "天阙悬舆——云海之上，星盘开始转动。悬空宫城浮于云海，浑天仪与星环同辉。万瀑落入云间，光舟拖着尾焰穿过重楼——这是浮光宇宙的主星，也是入口。 1920×1080 国风幻想壁纸，作者：浮光编辑部。",
+      "og": {
+        "title": "天阙悬舆 · 浮光宇宙",
+        "image": "https://fuguang.art/v2/gallery/tianque-xuanyu.webp",
+        "imageW": "1920",
+        "imageH": "1080"
+      },
+      "url": "/wallpaper/tianque-xuanyu",
+      "h1": {
+        "text": "天阙悬舆",
+        "rect": {
+          "x": 32,
+          "y": 661,
+          "w": 704,
+          "h": 59,
+          "top": 661,
+          "bottom": 720
+        },
+        "font": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "size": "53.76px",
+        "weight": "700"
+      },
+      "headingOutline": [
+        {
+          "tag": "H1",
+          "text": "天阙悬舆",
+          "id": null
+        },
+        {
+          "tag": "H2",
+          "text": "同一片光里的其他馆藏",
+          "id": "wp-related-title"
+        }
+      ],
+      "fonts": {
+        "serif": true,
+        "sans": true,
+        "status": "Fuguang Serif:loaded|Fuguang Sans:loaded|Fuguang Ancient:unloaded",
+        "h1Family": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "body": "\"Fuguang Sans\", \"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif"
+      },
+      "header": {
+        "h": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 71,
+          "top": 0,
+          "bottom": 71
+        },
+        "pos": "sticky"
+      },
+      "crumbs": [
+        "壁纸馆 / 国风幻想 / 天阙悬舆"
+      ],
+      "current": "天阙悬舆",
+      "mainImg": {
+        "src": "http://127.0.0.1:3100/v2/gallery/tianque-xuanyu.webp",
+        "alt": "云海之上的中国风未来宫城，金色浑天仪与星环高悬",
+        "natW": 1920,
+        "natH": 1080,
+        "rect": {
+          "x": 46,
+          "y": 144,
+          "w": 677,
+          "h": 382,
+          "top": 144,
+          "bottom": 526
+        },
+        "complete": true,
+        "ratio": "1.772"
+      },
+      "figcaption": [
+        "云海之上的中国风未来宫城，金色浑天仪与星环高悬 馆藏 · 06"
+      ],
+      "viewnote": [
+        "以下为原图，按 16 : 9 真实设备比例呈现"
+      ],
+      "eyebrow": [
+        "馆藏 NO. 06 · GUOFENG FANTASY / 电脑壁纸"
+      ],
+      "sub": [
+        "云海之上，星盘开始转动"
+      ],
+      "author": [
+        "浮 浮光编辑部 特邀策展 2026.12.16"
+      ],
+      "desc": [
+        "悬空宫城浮于云海，浑天仪与星环同辉。万瀑落入云间，光舟拖着尾焰穿过重楼——这是浮光宇宙的主星，也是入口。"
+      ],
+      "tags": [
+        "#天阙",
+        "#浑天仪",
+        "#悬空城",
+        "#云海"
+      ],
+      "specs": [
+        {
+          "dt": "设备",
+          "dd": "电脑壁纸",
+          "links": [
+            "/explore?device=desktop"
+          ]
+        },
+        {
+          "dt": "比例",
+          "dd": "16:9",
+          "links": []
+        },
+        {
+          "dt": "分辨率",
+          "dd": "1920×1080",
+          "links": []
+        },
+        {
+          "dt": "格式",
+          "dd": "WEBP 原图",
+          "links": []
+        },
+        {
+          "dt": "题材",
+          "dd": "国风幻想",
+          "links": [
+            "/explore?category=guofeng"
+          ]
+        },
+        {
+          "dt": "色系",
+          "dd": "中国红 / 鎏金 / 玄墨",
+          "links": [
+            "/explore?color=red",
+            "/explore?color=gold",
+            "/explore?color=dark"
+          ]
+        },
+        {
+          "dt": "风格",
+          "dd": "国风插画 / CG 场景",
+          "links": []
+        },
+        {
+          "dt": "上架",
+          "dd": "2026.12.16",
+          "links": []
+        }
+      ],
+      "actions": {
+        "download": {
+          "href": "/v2/gallery/tianque-xuanyu.webp",
+          "download": "tianque-xuanyu-16x9.webp",
+          "aria": "下载《天阙悬舆》原图（1920×1080）",
+          "text": "下载原图 1920×1080 · tianque-xuanyu-16x9.webp ↓",
+          "rect": {
+            "x": 32,
+            "y": 1166,
+            "w": 579,
+            "h": 64,
+            "top": 1166,
+            "bottom": 1230
+          }
+        },
+        "ret": {
+          "href": "/explore",
+          "text": "返回壁纸馆",
+          "rect": {
+            "x": 621,
+            "y": 1166,
+            "w": 115,
+            "h": 64,
+            "top": 1166,
+            "bottom": 1230
+          }
+        }
+      },
+      "license": [
+        "下载即表示同意：仅供个人设备壁纸使用，请勿商用、转售或二次分发；作者保留作品权利。"
+      ],
+      "exploreLinks": [
+        {
+          "text": "更多「国风幻想」壁纸 →",
+          "href": "/explore?category=guofeng",
+          "rect": {
+            "x": 32,
+            "y": 1325,
+            "w": 166,
+            "h": 36,
+            "top": 1325,
+            "bottom": 1361
+          }
+        },
+        {
+          "text": "同风格 · 国风插画 →",
+          "href": "/explore?category=guofeng&style=guofeng&device=desktop",
+          "rect": {
+            "x": 206,
+            "y": 1325,
+            "w": 147,
+            "h": 36,
+            "top": 1325,
+            "bottom": 1361
+          }
+        },
+        {
+          "text": "中国红色系壁纸 →",
+          "href": "/explore?color=red",
+          "rect": {
+            "x": 362,
+            "y": 1325,
+            "w": 130,
+            "h": 36,
+            "top": 1325,
+            "bottom": 1361
+          }
+        }
+      ],
+      "related": [
+        {
+          "href": "/wallpaper/chique-xunxing",
+          "title": "赤阙巡星",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "赤红巨月与金龙盘绕的赛博国风宫殿",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/jiguan-xingshi",
+          "title": "机关醒狮",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "雨夜老街上一只朱红与鎏金的机械醒狮腾空跃起，四周烟花红灯笼",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/zhuque-yaoshi",
+          "title": "朱雀曜世",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "由中国红火焰和金色光丝构成的朱雀展翼飞过夜空与楼阁",
+          "imgW": 420
+        }
+      ],
+      "relatedHead": [
+        "同一片光里的其他馆藏",
+        "查看全部国风幻想 →"
+      ],
+      "endnav": [
+        "← 回到壁纸馆，继续逛 36 张馆藏"
+      ],
+      "footer": [
+        "浮光宇宙 · 每一屏，都值得一眼惊艳 壁纸馆 国风幻想 自然风景 城市建筑 动漫插画 人物时尚 极简设计 科技太空 动物生活 星门入口"
+      ],
+      "scrollW": 768,
+      "innerW": 768,
+      "scrollH": 1914,
+      "scrollY": 0,
+      "overflowEls": [],
+      "truncated": [],
+      "truncationAncestors": [],
+      "smallFonts": {
+        "7.0": 1,
+        "10.5": 15,
+        "9.5": 1,
+        "10.0": 2,
+        "9.0": 1,
+        "8.5": 3
+      },
+      "bgBlur": "rgb(5, 3, 5)",
+      "htmlClass": ""
+    },
+    "axe": [],
+    "tabs": [
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "skip-link",
+        "name": "跳到作品信息",
+        "href": "#work-detail",
+        "top": -17,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "brand",
+        "name": "浮光宇宙 · 返回壁纸馆",
+        "href": "/explore",
+        "top": 19,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-nav-link",
+        "name": "星门入口",
+        "href": "/",
+        "top": 17,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-nav-back",
+        "name": "← 返回壁纸馆",
+        "href": "/explore",
+        "top": 17,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "壁纸馆",
+        "href": "/explore",
+        "top": 94,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "国风幻想",
+        "href": "/explore?category=guofeng",
+        "top": 94,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "电脑壁纸",
+        "href": "/explore?device=desktop",
+        "top": 1004,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 3
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "国风幻想",
+        "href": "/explore?category=guofeng",
+        "top": 1029,
+        "inView": false,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 45
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "中国红",
+        "href": "/explore?color=red",
+        "top": 928,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 146
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "鎏金",
+        "href": "/explore?color=gold",
+        "top": 633,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 441
+      }
+    ],
+    "sticky": {
+      "atTop": {
+        "scrollY": 441,
+        "headerTop": -441,
+        "headerBottom": -370,
+        "mediaTop": -310,
+        "mediaPos": "static"
+      },
+      "after700": {
+        "scrollY": 700,
+        "headerTop": -700,
+        "headerBottom": -629,
+        "mediaTop": -569,
+        "mediaPos": "static"
+      }
+    },
+    "afterScroll": {
+      "images": [
+        {
+          "src": "tianque-xuanyu.webp",
+          "ok": true,
+          "nw": 1920,
+          "nh": 1080,
+          "alt": true,
+          "rectW": 677
+        },
+        {
+          "src": "chique-xunxing.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 223
+        },
+        {
+          "src": "jiguan-xingshi.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 223
+        },
+        {
+          "src": "zhuque-yaoshi.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 223
+        }
+      ],
+      "scrollW": 768,
+      "innerW": 768,
+      "scrollH": 1914
+    },
+    "tap": {
+      "total": 31,
+      "below44": 26,
+      "below24": 17,
+      "groups": {
+        "A.skip-link": {
+          "n": 1,
+          "minW": 110,
+          "minH": 40.8,
+          "sample": "跳到作品信息"
+        },
+        "A.brand": {
+          "n": 1,
+          "minW": 135.8,
+          "minH": 32,
+          "sample": "浮光宇宙 · 返回壁纸馆"
+        },
+        "A.wp-nav-link": {
+          "n": 1,
+          "minW": 52,
+          "minH": 36,
+          "sample": "星门入口"
+        },
+        "A.wp-nav-back": {
+          "n": 1,
+          "minW": 116,
+          "minH": 36.8,
+          "sample": "← 返回壁纸馆"
+        },
+        "A.-": {
+          "n": 17,
+          "minW": 33,
+          "minH": 19.8,
+          "sample": "壁纸馆"
+        },
+        "A.wp-inline-link": {
+          "n": 3,
+          "minW": 38,
+          "minH": 22.3,
+          "sample": "中国红"
+        },
+        "A.text-link": {
+          "n": 2,
+          "minW": 123.9,
+          "minH": 25,
+          "sample": "查看全部国风幻想 →"
+        }
+      },
+      "big": [
+        "A:下载《天阙悬舆》原图（1920×1080） 579x64",
+        "A:返回壁纸馆 115x64",
+        "A:手机壁纸 · 9:16 赤阙巡星 朱月之下， 225x219",
+        "A:手机壁纸 · 9:16 机关醒狮 醒狮腾跃， 225x219",
+        "A:手机壁纸 · 9:16 朱雀曜世 赤焰为羽， 225x219"
+      ]
+    },
+    "links": [
+      "#work-detail",
+      "/explore",
+      "/",
+      "/explore?category=guofeng",
+      "/explore?device=desktop",
+      "/explore?color=red",
+      "/explore?color=gold",
+      "/explore?color=dark",
+      "/v2/gallery/tianque-xuanyu.webp",
+      "/explore?category=guofeng&style=guofeng&device=desktop",
+      "/wallpaper/chique-xunxing",
+      "/wallpaper/jiguan-xingshi",
+      "/wallpaper/zhuque-yaoshi",
+      "/explore?category=landscape",
+      "/explore?category=city",
+      "/explore?category=anime",
+      "/explore?category=people",
+      "/explore?category=minimal",
+      "/explore?category=scifi",
+      "/explore?category=life"
+    ]
+  },
+  "mobile": {
+    "errs": [],
+    "factsTop": {
+      "title": "天阙悬舆 · 电脑壁纸 · 浮光宇宙",
+      "lang": "zh-CN",
+      "metaDesc": "天阙悬舆——云海之上，星盘开始转动。悬空宫城浮于云海，浑天仪与星环同辉。万瀑落入云间，光舟拖着尾焰穿过重楼——这是浮光宇宙的主星，也是入口。 1920×1080 国风幻想壁纸，作者：浮光编辑部。",
+      "og": {
+        "title": "天阙悬舆 · 浮光宇宙",
+        "image": "https://fuguang.art/v2/gallery/tianque-xuanyu.webp",
+        "imageW": "1920",
+        "imageH": "1080"
+      },
+      "url": "/wallpaper/tianque-xuanyu",
+      "h1": {
+        "text": "天阙悬舆",
+        "rect": {
+          "x": 20,
+          "y": 459,
+          "w": 350,
+          "h": 51,
+          "top": 459,
+          "bottom": 510
+        },
+        "font": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "size": "46.8px",
+        "weight": "700"
+      },
+      "headingOutline": [
+        {
+          "tag": "H1",
+          "text": "天阙悬舆",
+          "id": null
+        },
+        {
+          "tag": "H2",
+          "text": "同一片光里的其他馆藏",
+          "id": "wp-related-title"
+        }
+      ],
+      "fonts": {
+        "serif": true,
+        "sans": true,
+        "status": "Fuguang Serif:loaded|Fuguang Sans:loaded|Fuguang Ancient:unloaded",
+        "h1Family": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "body": "\"Fuguang Sans\", \"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif"
+      },
+      "header": {
+        "h": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 65,
+          "top": 0,
+          "bottom": 65
+        },
+        "pos": "sticky"
+      },
+      "crumbs": [
+        "壁纸馆 / 国风幻想 / 天阙悬舆"
+      ],
+      "current": "天阙悬舆",
+      "mainImg": {
+        "src": "http://127.0.0.1:3100/v2/gallery/tianque-xuanyu.webp",
+        "alt": "云海之上的中国风未来宫城，金色浑天仪与星环高悬",
+        "natW": 1920,
+        "natH": 1080,
+        "rect": {
+          "x": 31,
+          "y": 128,
+          "w": 328,
+          "h": 185,
+          "top": 128,
+          "bottom": 313
+        },
+        "complete": true,
+        "ratio": "1.773"
+      },
+      "figcaption": [
+        "云海之上的中国风未来宫城，金色浑天仪与星环高悬 馆藏 · 06"
+      ],
+      "viewnote": [
+        "以下为原图，按 16 : 9 真实设备比例呈现"
+      ],
+      "eyebrow": [
+        "馆藏 NO. 06 · GUOFENG FANTASY / 电脑壁纸"
+      ],
+      "sub": [
+        "云海之上，星盘开始转动"
+      ],
+      "author": [
+        "浮 浮光编辑部 特邀策展 2026.12.16"
+      ],
+      "desc": [
+        "悬空宫城浮于云海，浑天仪与星环同辉。万瀑落入云间，光舟拖着尾焰穿过重楼——这是浮光宇宙的主星，也是入口。"
+      ],
+      "tags": [
+        "#天阙",
+        "#浑天仪",
+        "#悬空城",
+        "#云海"
+      ],
+      "specs": [
+        {
+          "dt": "设备",
+          "dd": "电脑壁纸",
+          "links": [
+            "/explore?device=desktop"
+          ]
+        },
+        {
+          "dt": "比例",
+          "dd": "16:9",
+          "links": []
+        },
+        {
+          "dt": "分辨率",
+          "dd": "1920×1080",
+          "links": []
+        },
+        {
+          "dt": "格式",
+          "dd": "WEBP 原图",
+          "links": []
+        },
+        {
+          "dt": "题材",
+          "dd": "国风幻想",
+          "links": [
+            "/explore?category=guofeng"
+          ]
+        },
+        {
+          "dt": "色系",
+          "dd": "中国红 / 鎏金 / 玄墨",
+          "links": [
+            "/explore?color=red",
+            "/explore?color=gold",
+            "/explore?color=dark"
+          ]
+        },
+        {
+          "dt": "风格",
+          "dd": "国风插画 / CG 场景",
+          "links": []
+        },
+        {
+          "dt": "上架",
+          "dd": "2026.12.16",
+          "links": []
+        }
+      ],
+      "actions": {
+        "download": {
+          "href": "/v2/gallery/tianque-xuanyu.webp",
+          "download": "tianque-xuanyu-16x9.webp",
+          "aria": "下载《天阙悬舆》原图（1920×1080）",
+          "text": "下载原图 1920×1080 · tianque-xuanyu-16x9.webp ↓",
+          "rect": {
+            "x": 20,
+            "y": 939,
+            "w": 350,
+            "h": 62,
+            "top": 939,
+            "bottom": 1001
+          }
+        },
+        "ret": {
+          "href": "/explore",
+          "text": "返回壁纸馆",
+          "rect": {
+            "x": 20,
+            "y": 1011,
+            "w": 350,
+            "h": 46,
+            "top": 1011,
+            "bottom": 1057
+          }
+        }
+      },
+      "license": [
+        "下载即表示同意：仅供个人设备壁纸使用，请勿商用、转售或二次分发；作者保留作品权利。"
+      ],
+      "exploreLinks": [
+        {
+          "text": "更多「国风幻想」壁纸 →",
+          "href": "/explore?category=guofeng",
+          "rect": {
+            "x": 20,
+            "y": 1171,
+            "w": 166,
+            "h": 36,
+            "top": 1171,
+            "bottom": 1207
+          }
+        },
+        {
+          "text": "同风格 · 国风插画 →",
+          "href": "/explore?category=guofeng&style=guofeng&device=desktop",
+          "rect": {
+            "x": 194,
+            "y": 1171,
+            "w": 147,
+            "h": 36,
+            "top": 1171,
+            "bottom": 1207
+          }
+        },
+        {
+          "text": "中国红色系壁纸 →",
+          "href": "/explore?color=red",
+          "rect": {
+            "x": 20,
+            "y": 1215,
+            "w": 130,
+            "h": 36,
+            "top": 1215,
+            "bottom": 1251
+          }
+        }
+      ],
+      "related": [
+        {
+          "href": "/wallpaper/chique-xunxing",
+          "title": "赤阙巡星",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "赤红巨月与金龙盘绕的赛博国风宫殿",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/jiguan-xingshi",
+          "title": "机关醒狮",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "雨夜老街上一只朱红与鎏金的机械醒狮腾空跃起，四周烟花红灯笼",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/zhuque-yaoshi",
+          "title": "朱雀曜世",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "由中国红火焰和金色光丝构成的朱雀展翼飞过夜空与楼阁",
+          "imgW": 420
+        }
+      ],
+      "relatedHead": [
+        "同一片光里的其他馆藏",
+        "查看全部国风幻想 →"
+      ],
+      "endnav": [
+        "← 回到壁纸馆，继续逛 36 张馆藏"
+      ],
+      "footer": [
+        "浮光宇宙 · 每一屏，都值得一眼惊艳 壁纸馆 国风幻想 自然风景 城市建筑 动漫插画 人物时尚 极简设计 科技太空 动物生活 星门入口"
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "scrollH": 2361,
+      "scrollY": 0,
+      "overflowEls": [],
+      "truncated": [],
+      "truncationAncestors": [],
+      "smallFonts": {
+        "6.5": 1,
+        "10.5": 15,
+        "9.5": 1,
+        "10.0": 2,
+        "9.0": 1,
+        "8.5": 3
+      },
+      "bgBlur": "rgb(5, 3, 5)",
+      "htmlClass": ""
+    },
+    "axe": [],
+    "tabs": [
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "skip-link",
+        "name": "跳到作品信息",
+        "href": "#work-detail",
+        "top": -35,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "brand",
+        "name": "浮光宇宙 · 返回壁纸馆",
+        "href": "/explore",
+        "top": 17,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-nav-back",
+        "name": "← 返回壁纸馆",
+        "href": "/explore",
+        "top": 15,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "壁纸馆",
+        "href": "/explore",
+        "top": 81,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "国风幻想",
+        "href": "/explore?category=guofeng",
+        "top": 81,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "电脑壁纸",
+        "href": "/explore?device=desktop",
+        "top": 773,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 0
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "国风幻想",
+        "href": "/explore?category=guofeng",
+        "top": 826,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 7
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "中国红",
+        "href": "/explore?color=red",
+        "top": 822,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 11
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "鎏金",
+        "href": "/explore?color=gold",
+        "top": 822,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 11
+      },
+      {
+        "i": null,
+        "tag": "A",
+        "id": "",
+        "cls": "wp-inline-link",
+        "name": "玄墨",
+        "href": "/explore?color=dark",
+        "top": 717,
+        "inView": true,
+        "outline": "solid 2px rgb(235, 201, 138)",
+        "scrollY": 138
+      }
+    ],
+    "sticky": {
+      "atTop": {
+        "scrollY": 138,
+        "headerTop": -138,
+        "headerBottom": -73,
+        "mediaTop": -21,
+        "mediaPos": "static"
+      },
+      "after700": {
+        "scrollY": 700,
+        "headerTop": -700,
+        "headerBottom": -635,
+        "mediaTop": -583,
+        "mediaPos": "static"
+      }
+    },
+    "afterScroll": {
+      "images": [
+        {
+          "src": "tianque-xuanyu.webp",
+          "ok": true,
+          "nw": 1920,
+          "nh": 1080,
+          "alt": true,
+          "rectW": 328
+        },
+        {
+          "src": "chique-xunxing.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 128
+        },
+        {
+          "src": "jiguan-xingshi.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 128
+        },
+        {
+          "src": "zhuque-yaoshi.webp",
+          "ok": true,
+          "nw": 420,
+          "nh": 747,
+          "alt": true,
+          "rectW": 128
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "scrollH": 2361
+    },
+    "tap": {
+      "total": 30,
+      "below44": 25,
+      "below24": 17,
+      "groups": {
+        "A.skip-link": {
+          "n": 1,
+          "minW": 110,
+          "minH": 40.8,
+          "sample": "跳到作品信息"
+        },
+        "A.brand": {
+          "n": 1,
+          "minW": 117.6,
+          "minH": 29.5,
+          "sample": "浮光宇宙 · 返回壁纸馆"
+        },
+        "A.wp-nav-back": {
+          "n": 1,
+          "minW": 98.8,
+          "minH": 33.3,
+          "sample": "← 返回壁纸馆"
+        },
+        "A.-": {
+          "n": 17,
+          "minW": 33,
+          "minH": 18,
+          "sample": "壁纸馆"
+        },
+        "A.wp-inline-link": {
+          "n": 3,
+          "minW": 37,
+          "minH": 21.4,
+          "sample": "中国红"
+        },
+        "A.text-link": {
+          "n": 2,
+          "minW": 123.9,
+          "minH": 25,
+          "sample": "查看全部国风幻想 →"
+        }
+      },
+      "big": [
+        "A:下载《天阙悬舆》原图（1920×1080） 350x62",
+        "A:返回壁纸馆 350x46",
+        "A:手机壁纸 · 9:16 赤阙巡星 朱月之下， 350x230",
+        "A:手机壁纸 · 9:16 机关醒狮 醒狮腾跃， 350x230",
+        "A:手机壁纸 · 9:16 朱雀曜世 赤焰为羽， 350x230"
+      ]
+    },
+    "links": [
+      "#work-detail",
+      "/explore",
+      "/",
+      "/explore?category=guofeng",
+      "/explore?device=desktop",
+      "/explore?color=red",
+      "/explore?color=gold",
+      "/explore?color=dark",
+      "/v2/gallery/tianque-xuanyu.webp",
+      "/explore?category=guofeng&style=guofeng&device=desktop",
+      "/wallpaper/chique-xunxing",
+      "/wallpaper/jiguan-xingshi",
+      "/wallpaper/zhuque-yaoshi",
+      "/explore?category=landscape",
+      "/explore?category=city",
+      "/explore?category=anime",
+      "/explore?category=people",
+      "/explore?category=minimal",
+      "/explore?category=scifi",
+      "/explore?category=life"
+    ]
+  },
+  "phoneMobile": {
+    "errs": [],
+    "facts": {
+      "title": "玄猫望月 · 手机壁纸 · 浮光宇宙",
+      "lang": "zh-CN",
+      "metaDesc": "玄猫望月——屋脊之上，月色归它管。玄黑长毛猫端坐青瓦屋脊，琥珀色眼睛望向前方。身后的朱红满月，把整条屋檐都染成温柔的颜色。 1080×1920 动物生活壁纸，作者：夜游。",
+      "og": {
+        "title": "玄猫望月 · 浮光宇宙",
+        "image": "https://fuguang.art/v2/gallery/xuanmao-wangyue.webp",
+        "imageW": "1080",
+        "imageH": "1920"
+      },
+      "url": "/wallpaper/xuanmao-wangyue",
+      "h1": {
+        "text": "玄猫望月",
+        "rect": {
+          "x": 20,
+          "y": 847,
+          "w": 350,
+          "h": 51,
+          "top": 847,
+          "bottom": 899
+        },
+        "font": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "size": "46.8px",
+        "weight": "700"
+      },
+      "headingOutline": [
+        {
+          "tag": "H1",
+          "text": "玄猫望月",
+          "id": null
+        },
+        {
+          "tag": "H2",
+          "text": "同一片光里的其他馆藏",
+          "id": "wp-related-title"
+        }
+      ],
+      "fonts": {
+        "serif": true,
+        "sans": true,
+        "status": "Fuguang Serif:loaded|Fuguang Sans:loaded|Fuguang Ancient:unloaded",
+        "h1Family": "\"Fuguang Serif\", \"Noto Serif SC\", \"Songti SC\", STSong, SimSun, serif",
+        "body": "\"Fuguang Sans\", \"Noto Sans SC\", \"Microsoft YaHei\", \"PingFang SC\", sans-serif"
+      },
+      "header": {
+        "h": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 65,
+          "top": 0,
+          "bottom": 65
+        },
+        "pos": "sticky"
+      },
+      "crumbs": [
+        "壁纸馆 / 动物生活 / 玄猫望月"
+      ],
+      "current": "玄猫望月",
+      "mainImg": {
+        "src": "http://127.0.0.1:3100/v2/gallery/xuanmao-wangyue.webp",
+        "alt": "玄黑长毛猫蹲坐中式青瓦屋脊，身后是一轮巨大的红色满月",
+        "natW": 1080,
+        "natH": 1920,
+        "rect": {
+          "x": 33,
+          "y": 128,
+          "w": 324,
+          "h": 574,
+          "top": 128,
+          "bottom": 702
+        },
+        "complete": true,
+        "ratio": "0.564"
+      },
+      "figcaption": [
+        "玄黑长毛猫蹲坐中式青瓦屋脊，身后是一轮巨大的红色满月 馆藏 · 16"
+      ],
+      "viewnote": [
+        "以下为原图，按 9 : 16 真实设备比例呈现"
+      ],
+      "eyebrow": [
+        "馆藏 NO. 16 · ANIMALS & LIFE / 手机壁纸"
+      ],
+      "sub": [
+        "屋脊之上，月色归它管"
+      ],
+      "author": [
+        "夜 夜游 CG 插画师 2026.12.14"
+      ],
+      "desc": [
+        "玄黑长毛猫端坐青瓦屋脊，琥珀色眼睛望向前方。身后的朱红满月，把整条屋檐都染成温柔的颜色。"
+      ],
+      "tags": [
+        "#玄猫",
+        "#朱月",
+        "#古建屋脊",
+        "#夜色"
+      ],
+      "specs": [
+        {
+          "dt": "设备",
+          "dd": "手机壁纸",
+          "links": [
+            "/explore?device=phone"
+          ]
+        },
+        {
+          "dt": "比例",
+          "dd": "9:16",
+          "links": []
+        },
+        {
+          "dt": "分辨率",
+          "dd": "1080×1920",
+          "links": []
+        },
+        {
+          "dt": "格式",
+          "dd": "WEBP 原图",
+          "links": []
+        },
+        {
+          "dt": "题材",
+          "dd": "动物生活",
+          "links": [
+            "/explore?category=life"
+          ]
+        },
+        {
+          "dt": "色系",
+          "dd": "中国红 / 玄墨 / 鎏金",
+          "links": [
+            "/explore?color=red",
+            "/explore?color=dark",
+            "/explore?color=gold"
+          ]
+        },
+        {
+          "dt": "风格",
+          "dd": "CG 场景 / 国风插画",
+          "links": []
+        },
+        {
+          "dt": "上架",
+          "dd": "2026.12.14",
+          "links": []
+        }
+      ],
+      "actions": {
+        "download": {
+          "href": "/v2/gallery/xuanmao-wangyue.webp",
+          "download": "xuanmao-wangyue-9x16.webp",
+          "aria": "下载《玄猫望月》原图（1080×1920）",
+          "text": "下载原图 1080×1920 · xuanmao-wangyue-9x16.webp ↓",
+          "rect": {
+            "x": 20,
+            "y": 1328,
+            "w": 350,
+            "h": 62,
+            "top": 1328,
+            "bottom": 1390
+          }
+        },
+        "ret": {
+          "href": "/explore",
+          "text": "返回壁纸馆",
+          "rect": {
+            "x": 20,
+            "y": 1400,
+            "w": 350,
+            "h": 46,
+            "top": 1400,
+            "bottom": 1446
+          }
+        }
+      },
+      "license": [
+        "下载即表示同意：仅供个人设备壁纸使用，请勿商用、转售或二次分发；作者保留作品权利。"
+      ],
+      "exploreLinks": [
+        {
+          "text": "更多「动物生活」壁纸 →",
+          "href": "/explore?category=life",
+          "rect": {
+            "x": 20,
+            "y": 1560,
+            "w": 166,
+            "h": 36,
+            "top": 1560,
+            "bottom": 1596
+          }
+        },
+        {
+          "text": "同风格 · CG 场景 →",
+          "href": "/explore?category=life&style=cg&device=phone",
+          "rect": {
+            "x": 194,
+            "y": 1560,
+            "w": 142,
+            "h": 36,
+            "top": 1560,
+            "bottom": 1596
+          }
+        },
+        {
+          "text": "中国红色系壁纸 →",
+          "href": "/explore?color=red",
+          "rect": {
+            "x": 20,
+            "y": 1604,
+            "w": 130,
+            "h": 36,
+            "top": 1604,
+            "bottom": 1640
+          }
+        }
+      ],
+      "related": [
+        {
+          "href": "/wallpaper/renjian-yanhuo",
+          "title": "人间烟火",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "暖红灯影里一碗冒着热气的红油手工面条，上面撒着葱花和炸蒜",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/xuehe",
+          "title": "雪鹤",
+          "dev": "电脑壁纸 · 16:9",
+          "imgAlt": "覆雪的芦苇与松枝间，一只丹顶鹤展开双翼，远处有红色朝阳",
+          "imgW": 420
+        },
+        {
+          "href": "/wallpaper/chique-xunxing",
+          "title": "赤阙巡星",
+          "dev": "手机壁纸 · 9:16",
+          "imgAlt": "赤红巨月与金龙盘绕的赛博国风宫殿",
+          "imgW": 420
+        }
+      ],
+      "relatedHead": [
+        "同一片光里的其他馆藏",
+        "查看全部动物生活 →"
+      ],
+      "endnav": [
+        "← 回到壁纸馆，继续逛 36 张馆藏"
+      ],
+      "footer": [
+        "浮光宇宙 · 每一屏，都值得一眼惊艳 壁纸馆 国风幻想 自然风景 城市建筑 动漫插画 人物时尚 极简设计 科技太空 动物生活 星门入口"
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "scrollH": 2630,
+      "scrollY": 0,
+      "overflowEls": [],
+      "truncated": [],
+      "truncationAncestors": [],
+      "smallFonts": {
+        "6.5": 1,
+        "10.5": 15,
+        "9.5": 1,
+        "10.0": 2,
+        "9.0": 1,
+        "8.5": 3
+      },
+      "bgBlur": "rgb(5, 3, 5)",
+      "htmlClass": ""
+    },
+    "axe": []
+  },
+  "links": [
+    {
+      "text": "壁纸馆",
+      "href": "/explore",
+      "state": {
+        "device": "all",
+        "category": "all",
+        "color": "all",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "36",
+        "shown": "12",
+        "active": "0"
+      },
+      "cards": 12,
+      "empty": true
+    },
+    {
+      "text": "国风幻想",
+      "href": "/explore?category=guofeng",
+      "state": {
+        "device": "all",
+        "category": "guofeng",
+        "color": "all",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "8",
+        "shown": "8",
+        "active": "1"
+      },
+      "cards": 8,
+      "empty": true
+    },
+    {
+      "text": "电脑壁纸",
+      "href": "/explore?device=desktop",
+      "state": {
+        "device": "desktop",
+        "category": "all",
+        "color": "all",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "16",
+        "shown": "12",
+        "active": "1"
+      },
+      "cards": 12,
+      "empty": true
+    },
+    {
+      "text": "国风幻想",
+      "href": "/explore?category=guofeng",
+      "state": {
+        "device": "all",
+        "category": "guofeng",
+        "color": "all",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "8",
+        "shown": "8",
+        "active": "1"
+      },
+      "cards": 8,
+      "empty": true
+    },
+    {
+      "text": "中国红",
+      "href": "/explore?color=red",
+      "state": {
+        "device": "all",
+        "category": "all",
+        "color": "red",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "19",
+        "shown": "12",
+        "active": "1"
+      },
+      "cards": 12,
+      "empty": true
+    },
+    {
+      "text": "鎏金",
+      "href": "/explore?color=gold",
+      "state": {
+        "device": "all",
+        "category": "all",
+        "color": "gold",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "21",
+        "shown": "12",
+        "active": "1"
+      },
+      "cards": 12,
+      "empty": true
+    },
+    {
+      "text": "玄墨",
+      "href": "/explore?color=dark",
+      "state": {
+        "device": "all",
+        "category": "all",
+        "color": "dark",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "22",
+        "shown": "12",
+        "active": "1"
+      },
+      "cards": 12,
+      "empty": true
+    },
+    {
+      "text": "更多「国风幻想」壁纸 →",
+      "href": "/explore?category=guofeng",
+      "state": {
+        "device": "all",
+        "category": "guofeng",
+        "color": "all",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "8",
+        "shown": "8",
+        "active": "1"
+      },
+      "cards": 8,
+      "empty": true
+    },
+    {
+      "text": "同风格 · 国风插画 →",
+      "href": "/explore?category=guofeng&style=guofeng&device=desktop",
+      "state": {
+        "device": "desktop",
+        "category": "guofeng",
+        "color": "all",
+        "style": "guofeng",
+        "q": "",
+        "sort": "hot",
+        "total": "1",
+        "shown": "1",
+        "active": "1"
+      },
+      "cards": 1,
+      "empty": true
+    },
+    {
+      "text": "中国红色系壁纸 →",
+      "href": "/explore?color=red",
+      "state": {
+        "device": "all",
+        "category": "all",
+        "color": "red",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "19",
+        "shown": "12",
+        "active": "1"
+      },
+      "cards": 12,
+      "empty": true
+    },
+    {
+      "text": "查看全部国风幻想 →",
+      "href": "/explore?category=guofeng",
+      "state": {
+        "device": "all",
+        "category": "guofeng",
+        "color": "all",
+        "style": "all",
+        "q": "",
+        "sort": "hot",
+        "total": "8",
+        "shown": "8",
+        "active": "1"
+      },
+      "cards": 8,
+      "empty": true
+    }
+  ],
+  "fourOhFour": {
+    "status": 404,
+    "facts": {
+      "statusText": "未找到这张壁纸 · 浮光宇宙",
+      "h1": [
+        "这一页，飘到星海之外了"
+      ],
+      "h2": [],
+      "body": "404 · LOST IN THE STARS 这一页，飘到星海之外了 你要找的页面不存在，或者已经被收进了另一幅星图。 回到壁纸库 →",
+      "links": [
+        {
+          "text": "回到壁纸库 →",
+          "href": "/explore"
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "htmlClass": "",
+      "bg": "rgb(5, 3, 5)"
+    },
+    "axe": []
+  },
+  "reduced": {
+    "matches": true,
+    "animations": 0,
+    "scrollBehavior": "auto",
+    "downloadTransition": "0s",
+    "relatedTransition": "0s"
+  }
+}

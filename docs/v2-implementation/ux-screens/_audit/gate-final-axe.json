@@ -1,0 +1,110 @@
+{
+  "desktop": {
+    "h1": [
+      "浮光宇宙\n星\n海"
+    ],
+    "over": 0,
+    "scrollH": 900,
+    "enter": [
+      562,
+      748,
+      315,
+      95
+    ],
+    "controls": [
+      1163,
+      799,
+      217,
+      70
+    ],
+    "hint": [
+      567,
+      851,
+      306,
+      18
+    ],
+    "spinLabel": "暂停/继续星盘自动旋转",
+    "spinPressed": "false",
+    "landmarks": [
+      "SECTION[交互星盘]",
+      "HEADER",
+      "MAIN",
+      "ASIDE",
+      "SECTION[星盘控制]"
+    ],
+    "violations": [],
+    "errs": []
+  },
+  "tablet": {
+    "h1": [
+      "浮光宇宙\n星\n海"
+    ],
+    "over": 0,
+    "scrollH": 1024,
+    "enter": [
+      258,
+      884,
+      252,
+      79
+    ],
+    "controls": [
+      519,
+      804,
+      217,
+      70
+    ],
+    "hint": [
+      236,
+      971,
+      296,
+      17
+    ],
+    "spinLabel": "暂停/继续星盘自动旋转",
+    "spinPressed": "false",
+    "landmarks": [
+      "SECTION[交互星盘]",
+      "HEADER",
+      "MAIN",
+      "ASIDE",
+      "SECTION[星盘控制]"
+    ],
+    "violations": [],
+    "errs": []
+  },
+  "mobile": {
+    "h1": [
+      "浮光宇宙\n星\n海"
+    ],
+    "over": 0,
+    "scrollH": 844,
+    "enter": [
+      83,
+      731,
+      224,
+      73
+    ],
+    "controls": [
+      231,
+      656,
+      147,
+      62
+    ],
+    "hint": [
+      121,
+      809,
+      147,
+      17
+    ],
+    "spinLabel": "暂停/继续星盘自动旋转",
+    "spinPressed": "false",
+    "landmarks": [
+      "SECTION[交互星盘]",
+      "HEADER",
+      "MAIN",
+      "ASIDE",
+      "SECTION[星盘控制]"
+    ],
+    "violations": [],
+    "errs": []
+  }
+}

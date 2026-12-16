@@ -1,0 +1,185 @@
+{
+  "at": "2026-12-16T05:01:26.805Z",
+  "base": "http://127.0.0.1:3100",
+  "mobileExploreTapsInitial": {
+    "total": 112,
+    "below44": 67,
+    "below24": 22,
+    "groups": {
+      "a.skip-link": {
+        "n": 1,
+        "minW": 97,
+        "minH": 40.8
+      },
+      "a.brand": {
+        "n": 2,
+        "minW": 117.6,
+        "minH": 29.5
+      },
+      "button.menu-toggle": {
+        "n": 1,
+        "minW": 38,
+        "minH": 36
+      },
+      "input.": {
+        "n": 2,
+        "minW": 213.5,
+        "minH": 38
+      },
+      "button.hero-search-btn": {
+        "n": 1,
+        "minW": 81.5,
+        "minH": 40
+      },
+      "button.": {
+        "n": 7,
+        "minW": 24,
+        "minH": 21.2
+      },
+      "button.text-link": {
+        "n": 1,
+        "minW": 239.8,
+        "minH": 25
+      },
+      "button.device-tab": {
+        "n": 3,
+        "minW": 103.3,
+        "minH": 32.1
+      },
+      "select.": {
+        "n": 1,
+        "minW": 90,
+        "minH": 36
+      },
+      "button.chip": {
+        "n": 27,
+        "minW": 53,
+        "minH": 29.3
+      },
+      "a.text-link": {
+        "n": 2,
+        "minW": 136.8,
+        "minH": 25
+      },
+      "button.collection-btn": {
+        "n": 3,
+        "minW": 314,
+        "minH": 36
+      },
+      "a.": {
+        "n": 16,
+        "minW": 37.5,
+        "minH": 16.1
+      }
+    },
+    "small24": [
+      "||24x21.2|极光",
+      "||24x21.2|玄猫",
+      "||24x21.2|国风",
+      "||24x21.2|留白",
+      "||48x21.2|天空列车",
+      "||50x21.9|今日精选",
+      "||50x21.9|全部壁纸",
+      "||37.5x21.9|人气榜",
+      "||50x21.9|专题策展",
+      "||77.1x21.9|手机壁纸 9:16",
+      "||77.1x21.9|电脑壁纸 16:9",
+      "||50x21.9|国风幻想",
+      "||50x21.9|自然风景",
+      "||50x21.9|动漫插画",
+      "||50x21.9|极简设计",
+      "||50x21.9|城市建筑",
+      "||50x21.9|动物生活",
+      "||50x21.9|关于我们",
+      "||50x21.9|返回星门",
+      "||50x21.9|投稿壁纸",
+      "||50x21.9|搜索壁纸",
+      "||350x16.1|回到顶部 ↑"
+    ]
+  },
+  "mobileExploreAxe": [],
+  "mobileGateTaps": {
+    "total": 6,
+    "below44": 3,
+    "below24": 0,
+    "groups": {
+      "button.ctrl-btn": {
+        "n": 3,
+        "minW": 32,
+        "minH": 32
+      }
+    },
+    "small24": []
+  },
+  "exploreReduced": {
+    "matches": true,
+    "ticker": {
+      "animationName": "none",
+      "animationDuration": "0s",
+      "transitionDuration": "1e-05s"
+    },
+    "orbit": {
+      "animationName": "none",
+      "animationDuration": "1e-05s",
+      "transitionDuration": "1e-05s"
+    },
+    "chip": {
+      "animationName": "none",
+      "animationDuration": "1e-05s",
+      "transitionDuration": "1e-05s"
+    },
+    "running": 0,
+    "scrollBehavior": "auto"
+  },
+  "headings": [
+    "H1 每一屏，都值得 一眼惊艳。",
+    "H2 先看这几张，一眼入坑。",
+    "H3 天阙悬舆",
+    "H3 朱砂妆",
+    "H3 玄猫望月",
+    "H2 八大品类，装下所有换屏心情。",
+    "H2 整座壁纸库，随你挑。",
+    "H3 星环之海",
+    "H3 云海晨曦",
+    "H3 玄猫望月",
+    "H3 朱砂妆",
+    "H3 天阙悬舆",
+    "H3 极光入梦",
+    "H3 山城夜航",
+    "H3 天空列车",
+    "H3 深空来信",
+    "H3 樱色列车",
+    "H3 雪鹤",
+    "H3 赤阙巡星",
+    "H3 这一格，暂时没有壁纸。",
+    "H2 此刻， 大家在点亮什么？",
+    "H2 不想一张张翻？从一个专题开始。",
+    "H3 一抹中国红",
+    "H3 山河入屏",
+    "H3 赛博夜色",
+    "H2 一面全品类的墙， 一扇随时可换的窗。",
+    "H3 全品类，不偏科",
+    "H3 只做两种刚需规格",
+    "H3 多维筛选，快速抵达",
+    "H3 编辑精选，持续更新",
+    "H3 逛壁纸",
+    "H3 热门分类",
+    "H3 关于浮光",
+    "H2 把你的一屏好风景，挂上这面墙。"
+  ],
+  "loadMoreFocus": {
+    "afterFirst": {
+      "shown": 24,
+      "active": "loadMore",
+      "loadMoreHidden": false,
+      "status": "显示 24 / 36 张"
+    },
+    "afterSecond": {
+      "shown": 36,
+      "active": "BODY",
+      "loadMoreHidden": true,
+      "endHidden": false,
+      "status": "显示 36 / 36 张"
+    }
+  }
+}

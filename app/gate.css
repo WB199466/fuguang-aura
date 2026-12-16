@@ -1,0 +1,677 @@
+/* =========================================================
+   浮光宇宙 · 星门入口（/）
+   图片粒子银河 + 品牌题字 + 透明毛笔「进入宇宙」
+   所有规则都收在 .fg-gate 作用域内，不污染 /explore 等其他路由。
+   （视觉基线：v0.2 demo gate.css；body.gate → .fg-gate 根节点）
+   ========================================================= */
+
+html:has(.fg-gate),
+body:has(.fg-gate) {
+  overflow: hidden;
+  background: #050305;
+}
+body:has(.fg-gate) {
+  overscroll-behavior: none;
+}
+
+.fg-gate {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  height: 100svh;
+  min-height: 540px;
+  overflow: hidden;
+  background: #050305;
+  isolation: isolate;
+  color: var(--ivory);
+}
+
+/* ---- full-bleed stage ---- */
+.fg-gate .space {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  touch-action: none;
+  cursor: grab;
+  outline: none;
+}
+.fg-gate .space.is-dragging { cursor: grabbing; }
+.fg-gate .space.is-hovering-particle { cursor: zoom-in; }
+.fg-gate .space:focus-visible { outline: 2px solid var(--gold-300); outline-offset: -7px; }
+
+.fg-gate .grain {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.055;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+.fg-gate .gate-vignette {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(5, 3, 5, 0.58) 0%, rgba(5, 3, 5, 0) 19%, rgba(5, 3, 5, 0) 72%, rgba(5, 3, 5, 0.78) 100%),
+    radial-gradient(ellipse 125% 92% at 50% 52%, rgba(5, 3, 5, 0) 52%, rgba(5, 3, 5, 0.52) 100%);
+}
+
+.fg-gate .gate-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: clamp(18px, 2.8vh, 30px) var(--gutter);
+  pointer-events: none;
+}
+.fg-gate .gate-id { display: flex; align-items: center; gap: 12px; }
+.fg-gate .gate-id .fg-mark { color: var(--gold-300); }
+.fg-gate .gate-id-text { display: flex; flex-direction: column; gap: 4px; }
+.fg-gate .gate-id-cn {
+  font: 600 13px/1.2 var(--serif);
+  letter-spacing: 0.24em;
+  color: var(--gold-200);
+}
+.fg-gate .gate-id-en {
+  font: 500 8.5px/1.2 var(--mono);
+  letter-spacing: 0.2em;
+  color: rgba(244, 233, 218, 0.44);
+}
+.fg-gate .gate-meta {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: rgba(244, 233, 218, 0.52);
+  font: 500 9px/1.4 var(--mono);
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+.fg-gate .gate-meta .meta-rule {
+  display: block;
+  width: 26px;
+  height: 1px;
+  background: var(--line-strong);
+}
+.fg-gate .gate-meta strong { font-weight: 500; color: var(--gold-300); }
+
+/* ---- title block ---- */
+.fg-gate .gate-main {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  height: 100svh;
+  min-height: inherit;
+  padding: clamp(86px, 11.5vh, 122px) var(--gutter) clamp(20px, 3.5vh, 36px);
+  pointer-events: none;
+}
+.fg-gate .gate-main:focus { outline: none; }
+.fg-gate .gate-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.fg-gate .gate-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: clamp(10px, 1.8vh, 18px);
+  color: var(--gold-300);
+  font: 500 10px/1.4 var(--mono);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 8px rgba(5, 3, 5, 0.95), 0 0 20px rgba(5, 3, 5, 0.85);
+}
+.fg-gate .gate-eyebrow::before,
+.fg-gate .gate-eyebrow::after {
+  content: "";
+  width: clamp(24px, 3.4vw, 48px);
+  height: 1px;
+  background: linear-gradient(90deg, rgba(211, 162, 93, 0), var(--gold-400));
+}
+.fg-gate .gate-eyebrow::after { transform: scaleX(-1); }
+
+.fg-gate .gate-title {
+  position: relative;
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(76px, 12vw, 186px);
+  line-height: 1;
+  letter-spacing: 0.06em;
+  padding-left: 0.06em;
+  white-space: nowrap;
+}
+.fg-gate .gate-brand {
+  position: relative;
+  display: inline-block;
+  /* .gate-main 不拦截画布拖动，站名链接单独放行点击 */
+  pointer-events: auto;
+  cursor: pointer;
+  color: transparent;
+  background: linear-gradient(180deg, #fff9ea 0%, #ffe9c6 36%, #f0c489 64%, #cc985b 86%, #a17140 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 9px 28px rgba(154, 22, 18, 0.42)) drop-shadow(0 0 22px rgba(235, 201, 138, 0.12));
+  transition: filter 0.35s var(--ease-out);
+}
+.fg-gate .gate-brand:hover {
+  filter: drop-shadow(0 9px 34px rgba(242, 69, 44, 0.5)) drop-shadow(0 0 32px rgba(235, 201, 138, 0.34));
+}
+
+.fg-gate .gate-seal {
+  position: absolute;
+  right: -58px;
+  bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 48px;
+  border: 1.5px solid rgba(255, 170, 138, 0.72);
+  color: #ffe9d3;
+  background: linear-gradient(145deg, #c5261d, #8f1218);
+  box-shadow: 0 0 26px rgba(214, 40, 30, 0.36), inset 0 0 0 1px rgba(60, 4, 8, 0.2);
+  font: 400 18px/1.12 var(--ancient);
+  letter-spacing: 0;
+  transform: rotate(4deg);
+  text-shadow: 0 1px 0 rgba(72, 6, 10, 0.45);
+}
+
+.fg-gate .gate-sub {
+  margin-top: clamp(14px, 2vh, 20px);
+  color: rgba(247, 227, 203, 0.82);
+  font: 500 clamp(11px, 1.05vw, 14px) / 1.5 var(--sans);
+  letter-spacing: 0.4em;
+  padding-left: 0.4em;
+  text-shadow: 0 1px 6px rgba(5, 3, 5, 0.98), 0 0 16px rgba(5, 3, 5, 0.95), 0 0 28px rgba(5, 3, 5, 0.82);
+}
+
+/* ---- button + hint ---- */
+.fg-gate .gate-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+.fg-gate .enter-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 10px 22px 18px;
+  pointer-events: auto;
+  color: var(--gold-200);
+  border: 0;
+  background: transparent;
+  transition: transform 0.3s var(--ease-out), filter 0.3s var(--ease-out);
+}
+.fg-gate .enter-btn::after {
+  content: "";
+  position: absolute;
+  left: 15%;
+  right: 15%;
+  bottom: 7px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(235, 201, 138, 0), rgba(250, 224, 179, 0.82) 22%, rgba(255, 236, 204, 0.92) 50%, rgba(250, 224, 179, 0.82) 78%, rgba(235, 201, 138, 0));
+  opacity: 0.72;
+  pointer-events: none;
+  transition: transform 0.3s var(--ease-out), opacity 0.3s ease;
+}
+.fg-gate .enter-btn:hover {
+  transform: translateY(-3px);
+  filter: drop-shadow(0 0 18px rgba(255, 180, 110, 0.28));
+}
+.fg-gate .enter-btn:hover::after { transform: scaleX(1.06); opacity: 1; }
+.fg-gate .enter-btn:active { transform: translateY(-1px); filter: brightness(0.96); }
+.fg-gate .enter-btn:focus-visible { outline: 2px solid var(--gold-200); outline-offset: 6px; }
+
+.fg-gate .enter-text { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.fg-gate .enter-text strong {
+  color: #ffeccd;
+  font: 400 clamp(34px, 3.3vw, 48px) / 1.15 var(--display);
+  letter-spacing: 0.1em;
+  padding-left: 0.1em;
+  text-shadow: 0 2px 6px rgba(5, 3, 5, 0.98), 0 0 16px rgba(5, 3, 5, 0.95), 0 0 34px rgba(5, 3, 5, 0.82);
+}
+.fg-gate .enter-text small {
+  font: 500 8px/1.3 var(--mono);
+  letter-spacing: 0.26em;
+  color: rgba(255, 228, 200, 0.66);
+}
+.fg-gate .enter-arrow {
+  display: grid;
+  place-items: center;
+  width: auto;
+  height: auto;
+  flex: none;
+  border: 0;
+  color: var(--gold-200);
+  transition: transform 0.3s var(--ease-out);
+}
+.fg-gate .enter-arrow svg { width: 30px; height: 18px; }
+.fg-gate .enter-btn:hover .enter-arrow { transform: translateX(6px); }
+
+.fg-gate .gate-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  color: rgba(244, 225, 206, 0.6);
+  font: 400 11px/1.6 var(--sans);
+  letter-spacing: 0.13em;
+}
+.fg-gate .hint-mouse {
+  position: relative;
+  display: inline-block;
+  width: 11px;
+  height: 17px;
+  border: 1px solid rgba(235, 201, 138, 0.65);
+  border-radius: 6px;
+}
+.fg-gate .hint-mouse::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  width: 1.5px;
+  height: 3.5px;
+  margin-left: -0.75px;
+  border-radius: 1px;
+  background: var(--gold-300);
+  animation: fg-hint-wheel 2.1s ease-in-out infinite;
+}
+@keyframes fg-hint-wheel {
+  0%, 100% { transform: translateY(0); opacity: 0.35; }
+  45% { transform: translateY(4px); opacity: 1; }
+}
+.fg-gate .hint-sep { color: var(--gold-400); opacity: 0.7; }
+.fg-gate .hint-touch { display: none; }
+
+/* ---- left HUD ---- */
+.fg-gate .gate-hud {
+  position: fixed;
+  left: var(--gutter);
+  bottom: clamp(22px, 3.4vh, 34px);
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: rgba(244, 233, 218, 0.56);
+  font: 500 9px/1.5 var(--mono);
+  letter-spacing: 0.13em;
+  pointer-events: none;
+}
+.fg-gate .gate-hud .hud-primary { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.fg-gate .hud-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--red-400);
+  box-shadow: 0 0 0 4px rgba(214, 40, 30, 0.15), 0 0 12px rgba(241, 72, 54, 0.7);
+}
+.fg-gate .gate-hud b { color: var(--gold-200); font-weight: 500; }
+.fg-gate .hud-dim { color: rgba(244, 233, 218, 0.36); }
+
+/* ---- controls ---- */
+.fg-gate .gate-controls {
+  position: fixed;
+  right: var(--gutter);
+  bottom: clamp(22px, 3.4vh, 34px);
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+.fg-gate .zoom-readout {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  color: rgba(244, 233, 218, 0.48);
+  font: 500 9px/1 var(--mono);
+  letter-spacing: 0.13em;
+}
+.fg-gate .zoom-readout b { color: var(--gold-200); font: 500 20px/1 var(--mono); letter-spacing: 0; }
+.fg-gate .zoom-readout .zoom-unit { color: var(--gold-400); font-size: 11px; }
+.fg-gate .zoom-mode {
+  margin-left: 6px;
+  padding-left: 10px;
+  border-left: 1px solid var(--line);
+  color: rgba(244, 233, 218, 0.58);
+  font: 400 10px/1 var(--sans);
+  letter-spacing: 0.14em;
+}
+.fg-gate .ctrl-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  background: rgba(8, 4, 6, 0.56);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.3);
+}
+.fg-gate .ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  color: rgba(244, 233, 218, 0.82);
+  font: 500 11px/1 var(--sans);
+  letter-spacing: 0.06em;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.fg-gate .ctrl-btn:hover { color: var(--gold-200); background: rgba(214, 40, 30, 0.22); border-color: rgba(235, 201, 138, 0.3); }
+.fg-gate .ctrl-btn:active { background: rgba(214, 40, 30, 0.36); }
+.fg-gate .ctrl-btn:focus-visible { outline-offset: 2px; }
+.fg-gate .ctrl-btn:disabled { opacity: 0.32; cursor: not-allowed; }
+.fg-gate .ctrl-btn:disabled:hover { background: none; border-color: transparent; color: rgba(244, 233, 218, 0.82); }
+.fg-gate .ctrl-btn svg { width: 14px; height: 14px; flex: none; }
+.fg-gate .ctrl-btn--wide { padding: 0 10px; }
+.fg-gate .ctrl-sep { width: 1px; height: 18px; margin: 0 3px; background: var(--line); }
+.fg-gate .spin-icon {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  flex: none;
+  border: 1.2px solid rgba(235, 201, 138, 0.5);
+  border-top-color: var(--gold-200);
+  border-radius: 50%;
+  animation: fg-spin 2.8s linear infinite;
+}
+.fg-gate .ctrl-btn[aria-pressed="true"] .spin-icon {
+  position: relative;
+  animation-play-state: paused;
+  border-color: rgba(244, 233, 218, 0.42);
+}
+.fg-gate .ctrl-btn[aria-pressed="true"] .spin-icon::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: -2px;
+  width: 1.2px;
+  height: 12px;
+  background: var(--red-300);
+  transform: rotate(45deg);
+}
+@keyframes fg-spin { to { transform: rotate(360deg); } }
+
+/* ---- particle tooltip ---- */
+.fg-gate .particle-tip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  min-width: 168px;
+  max-width: min(236px, calc(100vw - 24px));
+  padding: 11px 14px 12px;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(-999px, -999px, 0);
+  border: 1px solid rgba(235, 201, 138, 0.38);
+  background: rgba(10, 5, 7, 0.84);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.44);
+  /* 即时显隐：不做透明度淡入。低帧率/高负载时 0.16s 过渡会推迟提示可读，也让 550ms 快照
+     读到中间态 opacity（QA GATE-11 偶发失败）；.is-visible 一加上即 opacity:1。 */
+}
+.fg-gate .particle-tip.is-visible { opacity: 1; visibility: visible; }
+.fg-gate .particle-tip::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: -1px;
+  width: 18px;
+  height: 18px;
+  border-top: 1px solid var(--gold-300);
+  border-left: 1px solid var(--gold-300);
+}
+.fg-gate .pt-kind { display: block; margin-bottom: 3px; color: var(--gold-300); font: 500 8.5px/1.4 var(--mono); letter-spacing: 0.16em; }
+.fg-gate .pt-title { display: block; color: #fff2e1; font: 700 16px/1.3 var(--serif); letter-spacing: 0.08em; }
+.fg-gate .pt-meta { display: block; margin-top: 4px; color: rgba(244, 233, 218, 0.54); font: 400 10px/1.4 var(--sans); letter-spacing: 0.04em; }
+
+/* ---- loading curtain ---- */
+.fg-gate .loader {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background:
+    radial-gradient(ellipse at 50% 52%, rgba(86, 17, 17, 0.55), transparent 55%),
+    #050305;
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+  /* 视觉幕布只负责遮罩，不拦截指针：字体/贴图收尾期间星盘与按钮已可操作 */
+  pointer-events: none;
+}
+.fg-gate .loader.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+.fg-gate .loader-seal {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(235, 201, 138, 0.6);
+  color: #ffe9cc;
+  background: linear-gradient(145deg, #c5261d, #8f1218);
+  font: 700 20px/1 var(--serif);
+  box-shadow: 0 0 28px rgba(214, 40, 30, 0.32);
+}
+.fg-gate .loader p { color: var(--gold-300); font: 500 10px/1.4 var(--mono); letter-spacing: 0.3em; padding-left: 0.3em; }
+.fg-gate .loader-track { width: 136px; height: 1px; background: rgba(235, 201, 138, 0.16); overflow: hidden; }
+.fg-gate .loader-track span { display: block; width: 40%; height: 100%; background: linear-gradient(90deg, transparent, var(--gold-200), transparent); animation: fg-loader-sweep 1.25s ease-in-out infinite; }
+@keyframes fg-loader-sweep {
+  0% { transform: translateX(-120%); }
+  100% { transform: translateX(360%); }
+}
+
+/* ---- entering the universe ---- */
+.fg-gate .warp {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.fg-gate.is-warping .warp { opacity: 1; visibility: visible; }
+.fg-gate .warp-flash {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(circle at 50% 55%, rgba(255, 236, 205, 1) 0%, rgba(247, 121, 71, 0.96) 16%, rgba(122, 21, 20, 0.94) 44%, rgba(27, 5, 9, 0.97) 70%, #050305 100%);
+}
+.fg-gate.is-warping .warp-flash { animation: fg-warp-flash 0.8s cubic-bezier(0.36, 0, 0.66, 1) forwards; }
+.fg-gate .warp-ring,
+.fg-gate .warp-ring--two {
+  position: absolute;
+  left: 50%;
+  top: 55%;
+  width: 44vmin;
+  height: 44vmin;
+  margin: -22vmin;
+  border: 1px solid rgba(255, 230, 190, 0.9);
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 0 0 70px rgba(255, 136, 90, 0.72), inset 0 0 50px rgba(255, 160, 108, 0.45);
+}
+.fg-gate .warp-ring--two { width: 27vmin; height: 27vmin; margin: -13.5vmin; border-color: rgba(255, 160, 120, 0.55); }
+.fg-gate.is-warping .warp-ring { animation: fg-warp-ring 0.8s cubic-bezier(0.5, 0, 0.8, 0.45) forwards; }
+.fg-gate.is-warping .warp-ring--two { animation: fg-warp-ring-two 0.8s cubic-bezier(0.5, 0, 0.8, 0.45) 0.08s forwards; }
+.fg-gate .warp-copy {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #fff1da;
+  font: 700 clamp(30px, 4.8vw, 60px) / 1.2 var(--serif);
+  letter-spacing: 0.32em;
+  padding-left: 0.32em;
+  text-shadow: 0 2px 30px rgba(60, 6, 10, 0.7);
+  opacity: 0;
+}
+.fg-gate .warp-copy span { display: block; margin-top: 10px; font: 500 9px/1.4 var(--mono); letter-spacing: 0.3em; opacity: 0.8; }
+.fg-gate.is-warping .warp-copy { animation: fg-warp-copy 0.8s ease forwards; }
+@keyframes fg-warp-flash {
+  0% { opacity: 0; }
+  35% { opacity: 0.62; }
+  100% { opacity: 1; }
+}
+@keyframes fg-warp-ring {
+  0% { transform: scale(0.18); opacity: 0; }
+  20% { opacity: 0.95; }
+  100% { transform: scale(5.5); opacity: 0; }
+}
+@keyframes fg-warp-ring-two {
+  0% { transform: scale(0.3); opacity: 0; }
+  20% { opacity: 0.8; }
+  100% { transform: scale(6.6); opacity: 0; }
+}
+@keyframes fg-warp-copy {
+  0% { opacity: 0; transform: translateY(10px); }
+  32%, 68% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-8px); }
+}
+
+/* ---- no-script fallback ---- */
+.fg-gate .noscript-note {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: 80;
+  width: min(360px, 86vw);
+  padding: 24px;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--line-strong);
+  background: rgba(10, 5, 7, 0.92);
+  color: var(--ivory);
+  font-size: 14px;
+  text-align: center;
+}
+.fg-gate .noscript-note a { color: var(--gold-200); text-decoration: underline; text-underline-offset: 4px; }
+
+/* ---- canvas failure notice ---- */
+.fg-gate .gate-fatal {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: 30;
+  width: min(360px, 86vw);
+  padding: 18px 22px;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--line-strong);
+  background: rgba(10, 5, 7, 0.9);
+  color: var(--ivory);
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* ---- medium screens ---- */
+@media (max-width: 1100px) {
+  .fg-gate .gate-hud { display: none; }
+}
+@media (max-width: 860px) {
+  .fg-gate .gate-meta .meta-rule,
+  .fg-gate .gate-meta .meta-extra { display: none; }
+  .fg-gate .gate-seal { right: -46px; width: 38px; height: 42px; font-size: 15px; bottom: 8px; }
+  .fg-gate .gate-hint { font-size: 10.5px; }
+}
+
+/* ---- tablet portrait (761–840px): lift the controls above the centre CTA ----
+   768×1024 下桌面式 fixed 右下控制条会压住居中的 .gate-hint（「点击星粒近观」尾部）。
+   此区间把控制条整体上移到「进入宇宙」右上方的空白带（与手机版把控制条放在 CTA 上方的处理一致），
+   底部仍保留右侧 9px 横向间隙 + 10px 垂直间隙，hint 整行完整可读；≥841px 起桌面布局本身已有 ≥20px 间距。 */
+@media (min-width: 761px) and (max-width: 840px) {
+  .fg-gate .gate-controls { bottom: 150px; }
+}
+
+/* ---- phones / small portrait ---- */
+@media (max-width: 760px) {
+  .fg-gate .gate-header { padding: 16px 18px; }
+  .fg-gate .gate-meta { display: none; }
+  .fg-gate .gate-id { gap: 9px; }
+  .fg-gate .gate-id .fg-mark { width: 25px; height: 25px; }
+  .fg-gate .gate-id-cn { font-size: 12px; }
+  .fg-gate .gate-id-en { font-size: 7.5px; letter-spacing: 0.16em; }
+  .fg-gate .gate-main { padding-top: clamp(84px, 12vh, 110px); padding-left: 16px; padding-right: 16px; padding-bottom: 18px; }
+  .fg-gate .gate-eyebrow { gap: 10px; margin-bottom: 10px; font-size: 8.5px; letter-spacing: 0.24em; }
+  .fg-gate .gate-title { font-size: clamp(62px, 19.5vw, 112px); letter-spacing: 0.04em; padding-left: 0.04em; }
+  .fg-gate .gate-seal { right: -33px; bottom: 5px; width: 29px; height: 33px; font-size: 12px; border-width: 1px; }
+  .fg-gate .gate-sub { margin-top: 13px; font-size: 10.5px; letter-spacing: 0.26em; padding-left: 0.26em; }
+  .fg-gate .gate-bottom { gap: 5px; }
+  .fg-gate .enter-btn { padding: 7px 14px 15px; gap: 12px; }
+  .fg-gate .enter-text strong { font-size: 34px; }
+  .fg-gate .enter-text small { font-size: 7.5px; letter-spacing: 0.18em; }
+  .fg-gate .enter-arrow svg { width: 24px; height: 15px; }
+  .fg-gate .gate-hint { font-size: 10.5px; letter-spacing: 0.08em; gap: 6px 9px; }
+  .fg-gate .hint-fine { display: none; }
+  .fg-gate .hint-touch { display: inline; }
+  .fg-gate .gate-controls { right: 12px; bottom: 126px; gap: 5px; }
+  .fg-gate .zoom-readout { gap: 4px; font-size: 8px; letter-spacing: 0.1em; }
+  .fg-gate .zoom-readout b { font-size: 17px; }
+  .fg-gate .zoom-readout .zoom-unit { font-size: 10px; }
+  .fg-gate .zoom-mode { font-size: 9px; letter-spacing: 0.08em; margin-left: 4px; padding-left: 7px; }
+  .fg-gate .ctrl-row { padding: 3px; gap: 1px; }
+  .fg-gate .ctrl-btn { min-width: 32px; height: 32px; padding: 0 6px; }
+  .fg-gate .ctrl-btn--wide { padding: 0 7px; }
+  .fg-gate .ctrl-btn .ctrl-label { display: none; }
+}
+
+@media (max-width: 370px) {
+  .fg-gate .gate-title { font-size: 62px; }
+  .fg-gate .gate-seal { right: -29px; width: 25px; height: 29px; font-size: 10px; }
+  .fg-gate .gate-eyebrow { letter-spacing: 0.15em; gap: 7px; font-size: 8px; }
+}
+
+/* ---- short landscape / very low heights ---- */
+@media (max-height: 580px) and (orientation: landscape) {
+  .fg-gate { min-height: 360px; }
+  .fg-gate .gate-header { padding-top: 12px; padding-bottom: 10px; }
+  .fg-gate .gate-main { padding-top: 66px; padding-bottom: 12px; }
+  .fg-gate .gate-eyebrow,
+  .fg-gate .gate-sub { display: none; }
+  .fg-gate .gate-title { font-size: clamp(42px, 8.4vh, 68px); }
+  .fg-gate .gate-seal { width: 25px; height: 29px; font-size: 9px; right: -28px; bottom: 3px; border-width: 1px; }
+  .fg-gate .gate-bottom { gap: 0; }
+  .fg-gate .enter-btn { padding: 3px 13px 12px; gap: 10px; }
+  .fg-gate .enter-text strong { font-size: 25px; }
+  .fg-gate .enter-text small { font-size: 7px; }
+  .fg-gate .enter-arrow svg { width: 22px; height: 14px; }
+  .fg-gate .gate-hint,
+  .fg-gate .gate-hud { display: none; }
+  .fg-gate .gate-controls { bottom: 10px; gap: 4px; }
+  .fg-gate .ctrl-btn .ctrl-label { display: none; }
+  .fg-gate .zoom-mode { display: none; }
+}

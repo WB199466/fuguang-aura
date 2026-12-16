@@ -1,0 +1,630 @@
+{
+  "at": "2026-12-16T04:49:49.368Z",
+  "steps": {
+    "headerAtTop": {
+      "scrollY": 0,
+      "headerTop": 0,
+      "headerBottom": 77,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header",
+      "galleryTop": 3210,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "headerAfterScroll800": {
+      "scrollY": 800,
+      "headerTop": -800,
+      "headerBottom": -723,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 2410,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "headerAfterOverflowFixProbe": {
+      "scrollY": 820,
+      "headerTop": 0,
+      "headerBottom": 77,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 2390,
+      "hash": "",
+      "overflowX": "visible"
+    },
+    "anchorFromNav": {
+      "scrollY": 3052,
+      "headerTop": -3052,
+      "headerBottom": -2975,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 158,
+      "hash": "#gallery",
+      "overflowX": "hidden"
+    },
+    "firstTab": {
+      "tag": "A",
+      "cls": "skip-link",
+      "text": "跳到壁纸库",
+      "rect": {
+        "x": 12,
+        "y": 12,
+        "w": 97,
+        "h": 41
+      },
+      "visibility": "visible",
+      "pos": "fixed",
+      "outline": "solid 2px rgb(235, 201, 138)"
+    },
+    "afterSkipEnter": {
+      "active": "BODY#.",
+      "hash": "#gallery",
+      "scrollY": 3049,
+      "galleryTop": 161,
+      "outline": "none"
+    },
+    "afterSkipTab": {
+      "tag": "BUTTON",
+      "id": "",
+      "cls": "device-tab is-active",
+      "name": "全部壁纸，共 36 张",
+      "top": 430
+    },
+    "heroSearch": {
+      "device": "all",
+      "category": "all",
+      "color": "all",
+      "style": "all",
+      "q": "极光",
+      "sort": "hot",
+      "total": "1",
+      "shown": "1",
+      "active": "1",
+      "cards": 1,
+      "url": "/explore?q=%E6%9E%81%E5%85%89",
+      "scrollY": 3052,
+      "headerTop": -3052,
+      "headerBottom": -2975,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 158,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "heroSearchTitles": [
+      "极光入梦"
+    ],
+    "quickKeyword": {
+      "device": "all",
+      "category": "all",
+      "color": "all",
+      "style": "all",
+      "q": "玄猫",
+      "sort": "hot",
+      "total": "1",
+      "shown": "1",
+      "active": "1",
+      "cards": 1,
+      "url": "/explore?q=%E7%8E%84%E7%8C%AB",
+      "scrollY": 3052,
+      "headerTop": -3052,
+      "headerBottom": -2975,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 158,
+      "hash": "",
+      "overflowX": "hidden",
+      "titles": [
+        "玄猫望月"
+      ]
+    },
+    "quickDevice": {
+      "device": "phone",
+      "category": "all",
+      "color": "all",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "20",
+      "shown": "12",
+      "active": "1",
+      "cards": 12,
+      "url": "/explore?device=phone",
+      "scrollY": 3052,
+      "headerTop": -3052,
+      "headerBottom": -2975,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 158,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "categoryCards": [
+      {
+        "id": "guofeng",
+        "label": "进入国风幻想分类，共 8 张壁纸",
+        "count": "08 张",
+        "name": "国风幻想"
+      },
+      {
+        "id": "landscape",
+        "label": "进入自然风景分类，共 9 张壁纸",
+        "count": "09 张",
+        "name": "自然风景"
+      },
+      {
+        "id": "city",
+        "label": "进入城市建筑分类，共 3 张壁纸",
+        "count": "03 张",
+        "name": "城市建筑"
+      },
+      {
+        "id": "anime",
+        "label": "进入动漫插画分类，共 4 张壁纸",
+        "count": "04 张",
+        "name": "动漫插画"
+      },
+      {
+        "id": "people",
+        "label": "进入人物时尚分类，共 4 张壁纸",
+        "count": "04 张",
+        "name": "人物时尚"
+      },
+      {
+        "id": "minimal",
+        "label": "进入极简设计分类，共 2 张壁纸",
+        "count": "02 张",
+        "name": "极简设计"
+      },
+      {
+        "id": "scifi",
+        "label": "进入科技太空分类，共 3 张壁纸",
+        "count": "03 张",
+        "name": "科技太空"
+      },
+      {
+        "id": "life",
+        "label": "进入动物生活分类，共 3 张壁纸",
+        "count": "03 张",
+        "name": "动物生活"
+      }
+    ],
+    "categoryGuofeng": {
+      "device": "all",
+      "category": "guofeng",
+      "color": "all",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "8",
+      "shown": "8",
+      "active": "1",
+      "cards": 8,
+      "url": "/explore?category=guofeng",
+      "scrollY": 3052,
+      "headerTop": -3052,
+      "headerBottom": -2975,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 158,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "categoryTitles": [
+      "天阙悬舆",
+      "赤阙巡星",
+      "机关醒狮",
+      "朱雀曜世",
+      "赤霞引",
+      "星汉飞天",
+      "花间辞",
+      "霓虹江南"
+    ],
+    "collectionCards": [
+      {
+        "btn": "打开专题：一抹中国红",
+        "text": "打开这个专题 19 张 →",
+        "title": "一抹中国红"
+      },
+      {
+        "btn": "打开专题：山河入屏",
+        "text": "打开这个专题 9 张 →",
+        "title": "山河入屏"
+      },
+      {
+        "btn": "打开专题：赛博夜色",
+        "text": "打开这个专题 9 张 →",
+        "title": "赛博夜色"
+      }
+    ],
+    "collection_red": {
+      "device": "all",
+      "category": "all",
+      "color": "red",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "19",
+      "shown": "12",
+      "active": "1",
+      "cards": 12,
+      "url": "/explore?color=red",
+      "scrollY": 3194,
+      "headerTop": -3194,
+      "headerBottom": -3117,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 16,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "collection_landscape": {
+      "device": "all",
+      "category": "landscape",
+      "color": "all",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "9",
+      "shown": "9",
+      "active": "1",
+      "cards": 9,
+      "url": "/explore?category=landscape",
+      "scrollY": 3071,
+      "headerTop": -3071,
+      "headerBottom": -2994,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 139,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "collection_night": {
+      "device": "all",
+      "category": "all",
+      "color": "cyan",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "9",
+      "shown": "9",
+      "active": "1",
+      "cards": 9,
+      "url": "/explore?color=cyan",
+      "scrollY": 3094,
+      "headerTop": -3094,
+      "headerBottom": -3017,
+      "headerH": 77,
+      "pos": "sticky",
+      "isScrolled": "site-header is-scrolled",
+      "galleryTop": 116,
+      "hash": "",
+      "overflowX": "hidden"
+    },
+    "rankInitial": {
+      "items": [
+        {
+          "title": "星环之海",
+          "likes": "2684",
+          "sub": "科技太空 · 电脑壁纸 · 16:9",
+          "aria": "人气第 1 名：星环之海，2684 人喜欢"
+        },
+        {
+          "title": "云海晨曦",
+          "likes": "2436",
+          "sub": "自然风景 · 电脑壁纸 · 16:9",
+          "aria": "人气第 2 名：云海晨曦，2436 人喜欢"
+        },
+        {
+          "title": "玄猫望月",
+          "likes": "2268",
+          "sub": "动物生活 · 手机壁纸 · 9:16",
+          "aria": "人气第 3 名：玄猫望月，2268 人喜欢"
+        },
+        {
+          "title": "朱砂妆",
+          "likes": "2182",
+          "sub": "人物时尚 · 手机壁纸 · 9:16",
+          "aria": "人气第 4 名：朱砂妆，2182 人喜欢"
+        },
+        {
+          "title": "天阙悬舆",
+          "likes": "2096",
+          "sub": "国风幻想 · 电脑壁纸 · 16:9",
+          "aria": "人气第 5 名：天阙悬舆，2096 人喜欢"
+        },
+        {
+          "title": "极光入梦",
+          "likes": "1986",
+          "sub": "自然风景 · 手机壁纸 · 9:16",
+          "aria": "人气第 6 名：极光入梦，1986 人喜欢"
+        }
+      ],
+      "tabs": [
+        {
+          "text": "全部",
+          "pressed": "true",
+          "label": null
+        },
+        {
+          "text": "手机",
+          "pressed": "false",
+          "label": null
+        },
+        {
+          "text": "电脑",
+          "pressed": "false",
+          "label": null
+        }
+      ]
+    },
+    "rankDesktop": [
+      {
+        "title": "星环之海",
+        "likes": "2684",
+        "sub": "科技太空 · 电脑壁纸 · 16:9"
+      },
+      {
+        "title": "云海晨曦",
+        "likes": "2436",
+        "sub": "自然风景 · 电脑壁纸 · 16:9"
+      },
+      {
+        "title": "天阙悬舆",
+        "likes": "2096",
+        "sub": "国风幻想 · 电脑壁纸 · 16:9"
+      },
+      {
+        "title": "山城夜航",
+        "likes": "1968",
+        "sub": "城市建筑 · 电脑壁纸 · 16:9"
+      },
+      {
+        "title": "天空列车",
+        "likes": "1938",
+        "sub": "动漫插画 · 电脑壁纸 · 16:9"
+      },
+      {
+        "title": "深空来信",
+        "likes": "1904",
+        "sub": "科技太空 · 电脑壁纸 · 16:9"
+      }
+    ],
+    "tabOrder": [
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "skip-link",
+        "name": "跳到壁纸库",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "brand",
+        "name": "浮光宇宙 · 首页",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "今日精选",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "壁纸分类",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "全部壁纸",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "人气榜",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "",
+        "name": "专题",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "headerSearch",
+        "cls": "header-search",
+        "name": "搜索壁纸",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "A",
+        "id": "",
+        "cls": "gate-link",
+        "name": "回到星盘入口",
+        "outline": "solid 2"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "cls": "submit-btn",
+        "name": "投稿",
+        "outline": "solid 2"
+      }
+    ],
+    "deepLink": {
+      "device": "phone",
+      "category": "guofeng",
+      "color": "red",
+      "style": "all",
+      "q": "",
+      "sort": "hot",
+      "total": "6",
+      "shown": "6",
+      "active": "1",
+      "cards": 6,
+      "url": "/explore?category=guofeng&device=phone&color=red",
+      "pressed": [
+        "手机 · 9:16 20",
+        "国风幻想 08",
+        "中国红 19"
+      ]
+    },
+    "beforeEmptyReset": {
+      "active": "BUTTON#",
+      "activeVisible": true
+    },
+    "afterEmptyResetFocus": {
+      "active": "BODY#",
+      "activeVisible": true
+    },
+    "beforeClearFocus": "clearFilters",
+    "afterClearFocus": {
+      "id": "",
+      "tag": "BODY",
+      "hiddenBtn": true
+    },
+    "desktopErrors": [],
+    "reducedMotion": {
+      "matches": true,
+      "ticker": {
+        "animationName": "none",
+        "animationDuration": "0s",
+        "animationIterationCount": "1",
+        "animationPlayState": "running"
+      },
+      "orbit": {
+        "animationName": "none",
+        "animationDuration": "1e-05s"
+      },
+      "chipTransition": {
+        "transitionDuration": "1e-05s",
+        "transitionDelay": "0s, 0s, 0s"
+      },
+      "dialogAnim": null,
+      "scrollBehavior": "auto",
+      "runningAnimations": []
+    },
+    "reducedScrollAfterQuick": {
+      "scrollY": 3052,
+      "galleryTop": 158
+    },
+    "mobileHeaderScrolled": {
+      "scrollY": 600,
+      "top": -600,
+      "bottom": -529,
+      "pos": "sticky"
+    },
+    "mobileDlgScrollInfo": {
+      "scrollH": 1066,
+      "clientH": 793,
+      "overflowY": "auto",
+      "closeTopBefore": 36,
+      "closeVisibleBefore": true
+    },
+    "mobileDlgAfterScroll": {
+      "scrollTop": 273,
+      "scrollH": 1066,
+      "clientH": 793,
+      "#wdDownload": {
+        "top": 617,
+        "bottom": 673,
+        "visible": true,
+        "h": 56,
+        "w": 332
+      },
+      "#wdLike": {
+        "top": 682,
+        "bottom": 722,
+        "visible": true,
+        "h": 40,
+        "w": 332
+      },
+      ".wd-permalink": {
+        "top": 775,
+        "bottom": 798,
+        "visible": true,
+        "h": 22,
+        "w": 102
+      },
+      "#wdClose": {
+        "top": -237,
+        "bottom": -203,
+        "visible": false,
+        "h": 34,
+        "w": 34
+      },
+      ".wd-license": {
+        "top": 731,
+        "bottom": 767,
+        "visible": true,
+        "h": 36,
+        "w": 332
+      },
+      ".wd-specs": {
+        "top": 506,
+        "bottom": 603,
+        "visible": true,
+        "h": 97,
+        "w": 332
+      }
+    },
+    "mobileDlgClosedByButton": {
+      "open": false,
+      "locked": false,
+      "active": "xinghuan-zhihai"
+    },
+    "mobileSubmitEscFocus": {
+      "tag": "BODY",
+      "id": "",
+      "cls": "",
+      "menuHidden": true,
+      "menuToggleDisplay": "flex"
+    },
+    "mobileSubmitClosedByBtn": {
+      "open": false,
+      "activeTag": "BODY",
+      "activeId": "",
+      "activeCls": ""
+    },
+    "mobileMenuScroll": {
+      "scrollY": 500,
+      "menuTop": -430,
+      "menuBottom": 55,
+      "hidden": false
+    },
+    "mobileQuickKeyword": {
+      "device": "all",
+      "category": "all",
+      "color": "all",
+      "style": "all",
+      "q": "玄猫",
+      "sort": "hot",
+      "total": "1",
+      "shown": "1",
+      "active": "1",
+      "cards": 1,
+      "url": "/explore?q=%E7%8E%84%E7%8C%AB",
+      "scrollY": 3149
+    }
+  }
+}

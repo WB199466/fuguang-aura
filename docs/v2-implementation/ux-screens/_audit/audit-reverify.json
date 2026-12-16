@@ -1,0 +1,421 @@
+{
+  "at": "2026-12-16T04:58:48.700Z",
+  "base": "http://127.0.0.1:3100",
+  "buildId": "aiap1VkmSIjX9U6VmR6Un",
+  "desktop": {
+    "sticky": {
+      "top": {
+        "scrollY": 0,
+        "headerTop": 0,
+        "headerBottom": 77,
+        "headerH": 77,
+        "className": "site-header",
+        "galleryTop": 3210,
+        "hash": ""
+      },
+      "after": {
+        "scrollY": 800,
+        "headerTop": 0,
+        "headerBottom": 77,
+        "headerH": 77,
+        "className": "site-header is-scrolled",
+        "galleryTop": 2410,
+        "hash": ""
+      }
+    },
+    "anchor": {
+      "scrollY": 3114,
+      "headerTop": 0,
+      "headerBottom": 77,
+      "headerH": 77,
+      "className": "site-header is-scrolled",
+      "galleryTop": 96,
+      "hash": "#gallery",
+      "galleryH2Top": 228,
+      "galleryH2Bottom": 295
+    },
+    "axeInitial": [],
+    "ranking": [
+      {
+        "text": "01 星环之海 科技太空 · 电脑壁纸 · 16:9 2,684",
+        "a": "人气第 1 名：星环之海，2,684 人喜欢"
+      },
+      {
+        "text": "02 云海晨曦 自然风景 · 电脑壁纸 · 16:9 2,436",
+        "a": "人气第 2 名：云海晨曦，2,436 人喜欢"
+      },
+      {
+        "text": "03 玄猫望月 动物生活 · 手机壁纸 · 9:16 2,268",
+        "a": "人气第 3 名：玄猫望月，2,268 人喜欢"
+      }
+    ],
+    "emptyShown": {
+      "emptyVisible": true,
+      "activeBefore": "BUTTON",
+      "status": "没有找到匹配的壁纸"
+    },
+    "afterEmptyReset": {
+      "active": "searchInput",
+      "scrollY": 3114,
+      "galleryTop": 96,
+      "total": "device=all;category=all;color=all;style=all;q=;sort=hot;total=36;shown=12;active=0"
+    },
+    "beforeClear": {
+      "active": "BUTTON",
+      "clearVisible": true
+    },
+    "afterClear": {
+      "active": "searchInput",
+      "total": "device=all;category=all;color=all;style=all;q=;sort=hot;total=36;shown=12;active=0",
+      "clearHidden": true
+    },
+    "dialogDesktop": {
+      "closeRect": {
+        "x": 1257,
+        "y": 110,
+        "w": 36,
+        "h": 36
+      },
+      "dialogRect": {
+        "x": 130,
+        "y": 93,
+        "w": 1180,
+        "h": 714
+      },
+      "shellOverflow": "visible",
+      "closeParent": "workDialog",
+      "closeInShell": false,
+      "active": "wdClose",
+      "axeReady": true
+    },
+    "dialogDesktopAxe": [],
+    "afterDialogEsc": {
+      "open": false,
+      "active": "xinghuan-zhihai"
+    },
+    "errs": []
+  },
+  "mobile": {
+    "likeRects": [
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      },
+      {
+        "w": 50.9,
+        "h": 44
+      }
+    ],
+    "likeMin": {
+      "n": 12,
+      "minW": 50.9,
+      "minH": 44,
+      "below44": 0
+    },
+    "axeMobile": [],
+    "axeMobileGallery": [],
+    "dialogBefore": {
+      "scrollH": 1066,
+      "clientH": 793,
+      "close": {
+        "top": 36,
+        "bottom": 70,
+        "w": 34,
+        "h": 34,
+        "vis": true
+      },
+      "dialog": {
+        "x": 10,
+        "y": 25,
+        "w": 370,
+        "h": 793
+      },
+      "active": "wdClose"
+    },
+    "dialogAfterScroll": {
+      "scrollTop": 273,
+      "close": {
+        "top": 36,
+        "bottom": 70,
+        "w": 34,
+        "h": 34,
+        "vis": true
+      },
+      "downloadVis": true,
+      "active": "wdClose"
+    },
+    "dialogAxe": [],
+    "dialogClosedFromBottom": {
+      "open": false,
+      "active": "xinghuan-zhihai"
+    },
+    "submitOpen": {
+      "active": "submitName",
+      "menuHidden": true
+    },
+    "submitAfterEsc": {
+      "open": false,
+      "active": "menuToggle",
+      "menuHidden": true
+    },
+    "submitAfterCloseBtn": {
+      "open": false,
+      "active": "menuToggle"
+    },
+    "errs": []
+  },
+  "gateTablet": {
+    "768": {
+      "hint": {
+        "x": 236,
+        "y": 971,
+        "w": 296,
+        "h": 17,
+        "top": 971,
+        "bottom": 988,
+        "right": 532
+      },
+      "ctl": {
+        "x": 519,
+        "y": 804,
+        "w": 217,
+        "h": 70,
+        "top": 804,
+        "bottom": 874,
+        "right": 736
+      },
+      "enter": {
+        "x": 258,
+        "y": 884,
+        "w": 252,
+        "h": 79,
+        "top": 884,
+        "bottom": 963,
+        "right": 510
+      },
+      "overlapHintCtl": 0,
+      "overlapEnterCtl": 0,
+      "hintLines": 17,
+      "innerH": 1024,
+      "scrollW": 768,
+      "innerW": 768
+    },
+    "800": {
+      "hint": {
+        "x": 252,
+        "y": 971,
+        "w": 296,
+        "h": 17,
+        "top": 971,
+        "bottom": 988,
+        "right": 548
+      },
+      "ctl": {
+        "x": 550,
+        "y": 804,
+        "w": 217,
+        "h": 70,
+        "top": 804,
+        "bottom": 874,
+        "right": 766
+      },
+      "enter": {
+        "x": 274,
+        "y": 884,
+        "w": 252,
+        "h": 79,
+        "top": 884,
+        "bottom": 963,
+        "right": 526
+      },
+      "overlapHintCtl": 0,
+      "overlapEnterCtl": 0,
+      "hintLines": 17,
+      "innerH": 1024,
+      "scrollW": 800,
+      "innerW": 800
+    },
+    "840": {
+      "hint": {
+        "x": 272,
+        "y": 971,
+        "w": 296,
+        "h": 17,
+        "top": 971,
+        "bottom": 988,
+        "right": 568
+      },
+      "ctl": {
+        "x": 588,
+        "y": 804,
+        "w": 217,
+        "h": 70,
+        "top": 804,
+        "bottom": 874,
+        "right": 805
+      },
+      "enter": {
+        "x": 294,
+        "y": 884,
+        "w": 252,
+        "h": 79,
+        "top": 884,
+        "bottom": 963,
+        "right": 546
+      },
+      "overlapHintCtl": 0,
+      "overlapEnterCtl": 0,
+      "hintLines": 17,
+      "innerH": 1024,
+      "scrollW": 840,
+      "innerW": 840
+    },
+    "841": {
+      "hint": {
+        "x": 273,
+        "y": 971,
+        "w": 296,
+        "h": 17,
+        "top": 971,
+        "bottom": 988,
+        "right": 568
+      },
+      "ctl": {
+        "x": 589,
+        "y": 920,
+        "w": 217,
+        "h": 70,
+        "top": 920,
+        "bottom": 990,
+        "right": 806
+      },
+      "enter": {
+        "x": 295,
+        "y": 884,
+        "w": 252,
+        "h": 79,
+        "top": 884,
+        "bottom": 963,
+        "right": 546
+      },
+      "overlapHintCtl": 0,
+      "overlapEnterCtl": 0,
+      "hintLines": 17,
+      "innerH": 1024,
+      "scrollW": 841,
+      "innerW": 841
+    },
+    "1024": {
+      "hint": {
+        "x": 359,
+        "y": 971,
+        "w": 306,
+        "h": 18,
+        "top": 971,
+        "bottom": 988,
+        "right": 665
+      },
+      "ctl": {
+        "x": 764,
+        "y": 920,
+        "w": 217,
+        "h": 70,
+        "top": 920,
+        "bottom": 990,
+        "right": 981
+      },
+      "enter": {
+        "x": 386,
+        "y": 883,
+        "w": 252,
+        "h": 79,
+        "top": 883,
+        "bottom": 963,
+        "right": 638
+      },
+      "overlapHintCtl": 0,
+      "overlapEnterCtl": 0,
+      "hintLines": 18,
+      "innerH": 1024,
+      "scrollW": 1024,
+      "innerW": 1024
+    }
+  },
+  "wallpaper": {
+    "dTop": {
+      "top": {
+        "scrollY": 0,
+        "headerTop": 0,
+        "headerH": 77,
+        "mediaTop": 157
+      },
+      "after700": {
+        "scrollY": 700,
+        "headerTop": 0,
+        "headerH": 77,
+        "mediaTop": -232
+      }
+    },
+    "dAxe": [],
+    "dErr": [],
+    "mTop": {
+      "scrollY": 0,
+      "scrollW": 390,
+      "innerW": 390,
+      "headerTop": 0,
+      "headerH": 65,
+      "h1": "天阙悬舆",
+      "mainImg": [
+        1920,
+        1080
+      ]
+    },
+    "mAxe": []
+  },
+  "reducedGate": {
+    "matches": true,
+    "yawBefore": "",
+    "yawAfter": "",
+    "spinning": "true"
+  }
+}
