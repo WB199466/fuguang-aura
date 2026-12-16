@@ -1,21 +1,21 @@
-# 浮光宇宙 · Fuguang Universe V2（v0.3 本地验收版）
+# 浮光宇宙 · Fuguang Universe V2（v0.3 · 已上线）
 
 > 赛博国风全品类高清壁纸站 —— 在东方与星海之间，收集每一束光。
 
-本仓库此前的 V1.12 主站（Next.js 14 老站）已在本分支重构为 **浮光宇宙 V2 本地验收版**：
-星门银河入口 + 全品类壁纸首页 + 独立壁纸详情页 + 本地持久化 API。
+本仓库此前的 V1.12 主站（Next.js 14 老站）已在本分支重构为 **浮光宇宙 V2**：
+星门银河入口 + 全品类壁纸首页 + 独立壁纸详情页 + 云端持久化 API。
 **2026-12-16 v0.3 已在 v2 基础上并入老板验收反馈的四点体验优化**（Hero 双屏轮播/真实时钟/桌面图标、Ticker 点击跳转、手机 2K + 电脑 2K/4K 档位、星门+首页 H1 换站酷庆科黄油体），详见 [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md)。
-**当前只在本地验收，尚未部署、未推送远程。** 视觉基线、设计稿与静态 Demo 在
+**2026-12-16 已正式上线：<https://fuguang.art/>**。上线切换、Vercel Blob、验证记录见 [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md)。视觉基线、设计稿与静态 Demo 在
 `D:\DeepSeek工作空间\BZYQ\fuguang-universe`（与仓库互相独立）。
 
-- 分支：`redesign/v2`
-- GitHub：<https://github.com/WB199466/fuguang-aura>（不改 `main`，不回写旧站）
-- 本地访问：<http://127.0.0.1:3100/>（截至 2026-12-16 15:47 运行的验收快照为 v0.3）
-- 技术栈：Next.js 14.2（App Router）· React 18.3 · TypeScript 5 · CSS 自定义属性 · 无 UI 框架 · sharp 仅用于素材处理
+- 分支：`redesign/v2`（与 `main` 同步；push 到 `main` 触发 Vercel 生产部署）
+- GitHub：<https://github.com/WB199466/fuguang-aura>
+- 线上：<https://fuguang.art/>；本地验收：<http://127.0.0.1:3100/>
+- 技术栈：Next.js 16.5.2（App Router）· React 18.3 · TypeScript 5 · Vercel Blob（线上）/ 本地 JSON 回退 · CSS 自定义属性 · 无 UI 框架 · sharp 仅用于素材处理
 
 ## 快速开始
 
-环境：Node.js ≥ 18.17（实测 v24.14.1）、npm；Windows 本地验收使用 Chrome/Edge。
+环境：Node.js ≥ 20.9（Next 16 要求，实测 v24.14.1）、npm；Windows 本地验收使用 Chrome/Edge。
 
 ```powershell
 cd D:\BZTEST-网站项目\site
@@ -34,7 +34,11 @@ npm run start          # http://127.0.0.1:3100/
 - 清空本地测试数据（先停服务）：`node scripts/reset-local-data.mjs`。只删运行期数据，
   不动 `data/fuguang/` 的 36 张种子作品。
 - `FUGUANG_DATA_DIR` 可指定另一份数据目录；`NEXT_PUBLIC_SITE_URL` 控制 metadataBase；
-  HTTPS 上线时须设 `FUGUANG_COOKIE_SECURE=1`。示例见 `.env.example`。
+  HTTPS 时可用 `FUGUANG_COOKIE_SECURE=1` 打开 Secure（Vercel 环境已由 `VERCEL=1` 自动启用）。示例见 `.env.example`。
+- **线上动态数据**：Vercel Blob（Private store `fuguang-aura-blob`，iad1）里的 `fuguang/state/<VERCEL_ENV>.json`，
+  production / preview 命名空间相互隔离（可用 `FUGUANG_STATE_NAMESPACE` 覆盖）。Vercel 自动注入
+  `BLOB_READ_WRITE_TOKEN` 时启用；没有 token 自动回退本地文件 store。写入使用 ETag `ifMatch`
+  乐观锁 + 重试；`lib/fuguang/store-runtime.ts` 负责切换，种子作品仍来自只读 JSON。
 
 ## 页面与功能
 
@@ -71,13 +75,13 @@ site/
 ├─ lib/fuguang/
 │  ├─ data.ts / types.ts / resolutions.ts  # 种子读取、类型与清晰度档位规格
 │  ├─ gate-engine.ts / gate-*.ts           # 银河 2D Canvas 引擎与诊断
-│  ├─ store.ts / validation.ts             # 本地 JSON store、校验
+│  ├─ store.ts / store-runtime.ts / validation.ts  # 本地 JSON store、Vercel Blob 运行时、校验
 │  └─ client/                              # fetch、筛选模型、焦点、UI 工具
 ├─ data/fuguang/{works,site}.json          # 36 作品 + 站点数据
-├─ public/v2/{gallery,thumbs,resolutions,fonts}/  # 主图、缩略图、2K/4K 变体、开源字体
+├─ public/v2/{gallery,thumbs,gate-thumbs,resolutions,fonts}/  # 主图、缩略图、星门小图、2K/4K、字体
 ├─ scripts/                                # 导入/清数据/缩略图/分辨率变体/可选字体子集化
 ├─ tests/qa/                               # 团队 QA：8 套 E2E / API / a11y（含 v03.suite.mjs）
-├─ docs/v2-implementation/                 # 契约、报告、验收与证据
+├─ docs/v2-implementation/                 # 契约、报告、验收、上线记录与证据
 ├─ Start-Local.cmd / .env.example
 └─ next.config.js                          # 安全响应头与静态资源缓存
 ```
@@ -91,7 +95,7 @@ npm run build
 node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测试后停掉
 ```
 
-**v0.3 最新一手验证（2026-12-16）**：`npm run typecheck` 0 错，`npm run build` 成功（构建 `7ErINiBXkiNnW7CVzYTxh`）；`node tests/qa/run-all.mjs --no-build` → **84 / 84 PASS，0 fail，0 skip**（api 23、gate 15、explore 17、v03 8、wallpaper 5、responsive 9、a11y 7）。结果 `tests/artifacts/qa-results.json`，日志 `tests/artifacts/v03-full-qa2.log`。v0.3 说明见 [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md) 与 [ACCEPTANCE.md](docs/v2-implementation/ACCEPTANCE.md)。
+**v0.3 最新一手验证（2026-12-16）**：`npm run typecheck` 0 错；`node tests/qa/run-all.mjs --no-build` 在 v0.3 构建上 **84 / 84 PASS**；升级 Next 16.5.2 + Blob 后再次 84 / 84 PASS；上线修复后最终复跑记录与构建号见 [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md) §7。QA 日志 `tests/artifacts/`。v0.3 说明见 [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md) 与 [ACCEPTANCE.md](docs/v2-implementation/ACCEPTANCE.md)。
 
 > QA runner 会构建 `.next` 并在 3199 启独立服务。**跑测试时不要同时手工 build 或重启别的
 > 同目录服务**。已有 3100 服务不会被 kill，但 build 会替换 `.next`，旧 3100 进程需重启才能
@@ -106,19 +110,20 @@ node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测�
 - [review-ux.md](docs/v2-implementation/review-ux.md) — 独立 UX/可访问性/视觉验收
 - [review-security.md](docs/v2-implementation/review-security.md) — 独立安全审查与上线前清单
 - [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md) — **v0.3 四点验收优化、档位契约与验证**
+- [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md) — **上线记录（当前状态）、Vercel Blob、验证与后续**
 
 ## 已知边界（必须先看）
 
-1. **本地验收版，不可直接公网暴露。** 安全审查 `review-security.md` 的 C-01：`next@14.2.35`
-   在 Windows 主机上存在未授权 RCE（GHSA-p293-qw3h-jr36 / CVE-2026-75604，CVSS 9.0）。
-   上线前必须升级 Next（≥15.5.24 或 ≥16.3.3；audit 建议 16.5.2，并评估 Next 15+ 异步
-   `params/searchParams` 改造）后复验；H-01/H-02 等已在本地修复，上线前仍须做 HTTPS/
-   反向代理/Secure cookie/持久盘/备份/监控，详见安全报告 §9–§10。
-2. 数据存储为**单机文件 store**：面向本地验收与单进程 `next start`；不支持多实例共享、
-   真实账号体系、数据库事务与对象存储。`likes`/`downloads`/`submissions` 仅本机。
-3. 喜欢按访客 cookie（`fg_vid`，HttpOnly、SameSite=Lax、本地 http 不带 Secure）；清除
-   cookie / 换浏览器即视为新访客。没有登录/管理后台；投稿只落本地，不发邮件。
-4. 未部署、未 push；`main` 分支旧 V1.12 未改。上线部署、域名/DNS、监控与升级另行排期。
-5. `scripts/subset-fonts.py` 是后续可选的字体子集化优化（把当前约 51MB 完整字体缩到
-   页面实际用字）；默认**未执行**，不影响验收。执行前先备份 `public/v2/fonts`，执行后
-   须重建并回归（脚本与说明以文件头注释为准）。
+1. **已上线，线上走 Vercel + Private Blob。** Next 已升级到 16.5.2，旧 `next@14.2.35` 的 C-01
+   已随升级消解（`npm audit` 0）；部署在 Vercel（HTTPS、Secure/HttpOnly/SameSite=Lax cookie）。
+   仍建议后续补 CSP/HSTS、监控告警、2FA 与备份，详见 [上线记录](docs/v2-implementation/DEPLOYMENT-2026-12-16.md)。
+2. 动态数据在 Vercel Blob 的 `fuguang/state/<VERCEL_ENV>.json`（单份 JSON + ETag 乐观锁重试）；
+   本地无 token 时回退单机文件 store。没有真实账号体系、数据库事务、管理后台或邮件通知；
+   高并发写达到重试上限会 503。
+3. 喜欢按访客 cookie（`fg_vid`，HttpOnly、SameSite=Lax，线上带 Secure；清除或换浏览器视为新访客）；
+   没有登录/管理后台；投稿只保存联系信息与链接，不存图，不发邮件。
+4. **内容为演示数据**：20 张本季新作是 AI 生成的设计样张，作者署名、日期、likes/downloads
+   初始值是演示数据；正式商用前须替换成有授权的真实内容与真实统计。
+5. `scripts/subset-fonts.py` 是后续可选的字体子集化优化（把约 51MB 完整字体缩到实际用字）；
+   默认**未执行**。当前线上在慢链路首载仍偏慢（见上线记录 §3），建议下一轮优先处理；执行前先备份
+   `public/v2/fonts`，执行后须重建并回归（脚本与说明以文件头注释为准）。
