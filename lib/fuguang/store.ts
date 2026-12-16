@@ -94,10 +94,11 @@ function hasOwn(obj: object, key: string): boolean {
 }
 
 function readJsonFile(filename: string): unknown | undefined {
-  const file = path.join(getDataDir(), filename)
+  // 本地回退 store 的路径是运行期数据目录；告诉 Turbopack 不要按这些动态路径追踪整项目文件。
+  const file = path.join(/* turbopackIgnore: true */ getDataDir(), filename)
   let raw: string
   try {
-    raw = readFileSync(file, 'utf8')
+    raw = readFileSync(/* turbopackIgnore: true */ file, 'utf8')
   } catch (err) {
     if (errnoCode(err) === 'ENOENT') return undefined
     throw err
@@ -665,7 +666,7 @@ export function resetLocalData(): string[] {
   const known = new Set([LIKES_FILE, DOWNLOADS_FILE, SUBMISSIONS_FILE, RATE_LIMIT_FILE])
   let entries: string[]
   try {
-    entries = readdirSync(dir)
+    entries = readdirSync(/* turbopackIgnore: true */ dir)
   } catch (err) {
     if (errnoCode(err) === 'ENOENT') return []
     throw err
@@ -676,7 +677,7 @@ export function resetLocalData(): string[] {
     const isTmp = name.startsWith('.') && name.endsWith('.tmp')
     if (!isKnown && !isTmp) continue
     try {
-      unlinkSync(path.join(dir, name))
+      unlinkSync(/* turbopackIgnore: true */ path.join(/* turbopackIgnore: true */ dir, name))
       removed.push(name)
     } catch (err) {
       if (errnoCode(err) !== 'ENOENT') throw err
@@ -685,19 +686,19 @@ export function resetLocalData(): string[] {
   // 限流桶目录：只删本模块产生的 `<32hex>.json` 与 `.<...>.tmp`，再尝试删空目录。
   const bucketDir = path.join(dir, RATE_LIMIT_DIR)
   try {
-    for (const name of readdirSync(bucketDir)) {
+    for (const name of readdirSync(/* turbopackIgnore: true */ bucketDir)) {
       const isBucket = RATE_LIMIT_BUCKET_RE.test(name)
       const isTmp = name.startsWith('.') && name.endsWith('.tmp')
       if (!isBucket && !isTmp) continue
       try {
-        unlinkSync(path.join(bucketDir, name))
+        unlinkSync(/* turbopackIgnore: true */ path.join(/* turbopackIgnore: true */ bucketDir, name))
         removed.push(`${RATE_LIMIT_DIR}/${name}`)
       } catch (err) {
         if (errnoCode(err) !== 'ENOENT') throw err
       }
     }
     try {
-      if (readdirSync(bucketDir).length === 0) rmdirSync(bucketDir)
+      if (readdirSync(/* turbopackIgnore: true */ bucketDir).length === 0) rmdirSync(/* turbopackIgnore: true */ bucketDir)
     } catch {
       /* 目录非空或不存在：保留/忽略 */
     }
@@ -706,7 +707,7 @@ export function resetLocalData(): string[] {
     if (code !== 'ENOENT' && code !== 'ENOTDIR') throw err
   }
   try {
-    if (readdirSync(dir).length === 0) rmdirSync(dir)
+    if (readdirSync(/* turbopackIgnore: true */ dir).length === 0) rmdirSync(/* turbopackIgnore: true */ dir)
   } catch {
     /* 目录非空或被占用：保留即可 */
   }
