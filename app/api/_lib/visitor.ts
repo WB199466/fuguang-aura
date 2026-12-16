@@ -44,8 +44,8 @@ export function attachVisitorCookie(response: NextResponse, visitorId: string): 
     sameSite: 'lax',
     path: '/',
     maxAge: VISITOR_COOKIE_MAX_AGE,
-    // 显式 opt-in：本地 http 默认不带 Secure；HTTPS 上线环境设 FUGUANG_COOKIE_SECURE=1。
-    secure: process.env.FUGUANG_COOKIE_SECURE === '1',
+    // 显式 opt-in 或 Vercel 线上环境；本地 http 默认不带 Secure（否则浏览器会丢弃）。
+    secure: process.env.FUGUANG_COOKIE_SECURE === '1' || process.env.VERCEL === '1',
   })
   return response
 }
