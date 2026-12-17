@@ -2,7 +2,7 @@
 
 > 起点：[上线记录](DEPLOYMENT-2026-12-16.md) §3 的「首载慢」——慢链路 `document.fonts.ready` ≈53 秒，
 > 主因之一是 4 套完整字体合计 **51.4 MiB**。
-> **状态：本地改完并验证；未 commit、未 push，线上仍是 2026-12-16 的 v0.3。**
+> **状态：本地已 commit（`2497daf`）并验证；未 push，线上仍是 2026-12-16 的 v0.3。**
 
 ## 1. 改动一览
 
@@ -46,7 +46,7 @@
 
 - `npm run typecheck`：0 错误；`npm run build`：成功，BUILD_ID `wdTLSRX28fvKQ_u7xFTNW`。
 - 本机 headless Chrome / Playwright：三页 `document.fonts.ready` 分别约 65 / 115 / 54 ms
-  （同机改造前的一次测值 158 / 144 / 66 ms；本机没有复现线上 53 秒的跨境慢链路，只作参考）。
+  （同机子集后、加 preload 前的测值 158 / 144 / 66 ms；本机没有复现线上 53 秒的跨境慢链路，只作参考）。
   字体请求均为 200 且只有 `.woff2`；console error / warning 0。
   `document.fonts.check` 对当页用到的字体为 true。
 - **全量 QA：84 / 84 PASS，0 fail，0 skip**（`tests/artifacts/qa-results.json`，`tests/artifacts/runner.log`）。
@@ -81,6 +81,6 @@ node tests/qa/run-all.mjs --no-build          # 全量 QA
 
 ## 6. 未做 / 待办
 
-- **未 commit、未 push、未部署**。push 到 `main` 会触发 Vercel 生产部署，等老板点头。
+- 已本地 commit `2497daf`；**未 push、未部署**。push 到 `main` 会触发 Vercel 生产部署，等老板点头。
 - 上线后要复测线上首载（上次慢链路的 53 秒 fonts.ready 预期大幅下降；但跨境 TTFB 仍是变量）。
 - 上线记录 §6 的其它遗留（CSP/HSTS、监控告警、备份、高并发写 503、演示数据）不在本轮范围。
