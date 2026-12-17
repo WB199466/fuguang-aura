@@ -7,6 +7,7 @@
 **2026-12-16 v0.3 已在 v2 基础上并入老板验收反馈的四点体验优化**（Hero 双屏轮播/真实时钟/桌面图标、Ticker 点击跳转、手机 2K + 电脑 2K/4K 档位、星门+首页 H1 换站酷庆科黄油体），详见 [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md)。
 **2026-12-16 已正式上线：<https://fuguang.art/>**。上线切换、Vercel Blob、验证记录见 [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md)。视觉基线、设计稿与静态 Demo 在
 `D:\DeepSeek工作空间\BZYQ\fuguang-universe`（与仓库互相独立）。
+**2026-12-17 本地完成字体子集化**：4 套字体 51.4 MiB → 1.64 MiB（−96.8%），未 push；见 [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md)。
 
 - 分支：`redesign/v2`（与 `main` 同步；push 到 `main` 触发 Vercel 生产部署）
 - GitHub：<https://github.com/WB199466/fuguang-aura>
@@ -56,7 +57,7 @@ npm run start          # http://127.0.0.1:3100/
   类型在 `lib/fuguang/types.ts`，读取在 `lib/fuguang/data.ts`。
 - 展示原图在 `public/v2/gallery/`（36 个 WebP），卡片缩略图在 `public/v2/thumbs/`
   （36 个 WebP）；**v0.3 分辨率变体在 `public/v2/resolutions/`：52 个 WebP（20 手机 2K + 16 电脑 2K + 16 电脑 4K，22.7 MB），从 1080P 基准 Lanczos 放大 + 轻锐化，不是原生重绘 4K。** 生成脚本 `scripts/generate-resolution-variants.mjs`，规格与测试校验在 `lib/fuguang/resolutions.ts`。
-- 字体在 `public/v2/fonts/`：Noto Serif SC、Noto Sans SC、Ma Shan Zheng（印章）、**ZCOOL QingKe HuangYou = `Fuguang Display`（v0.3；均为 OFL，随附许可）**。内容与统计口径（36/20/16/8）对齐设计基线。
+- 字体在 `public/v2/fonts/`：Noto Serif SC、Noto Sans SC、Ma Shan Zheng（印章）、**ZCOOL QingKe HuangYou = `Fuguang Display`（v0.3；均为 OFL，随附许可）**。内容与统计口径（36/20/16/8）对齐设计基线。**2026-12-17 起为按全站用字子集化的 WOFF2（共 1.64 MiB），完整源字体在 `assets/fonts-src/`**；改可见文案后要重跑 `scripts/subset-fonts.py`。
 - **内容声明**：本季新作为本项目出图的设计演示样张；作者署名、日期、点赞、下载等
   均为演示数据。正式上线前须替换为经作者授权的真实作品与真实数据。
 
@@ -79,6 +80,7 @@ site/
 │  └─ client/                              # fetch、筛选模型、焦点、UI 工具
 ├─ data/fuguang/{works,site}.json          # 36 作品 + 站点数据
 ├─ public/v2/{gallery,thumbs,gate-thumbs,resolutions,fonts}/  # 主图、缩略图、星门小图、2K/4K、字体
+├─ assets/fonts-src/                        # 4 套完整源字体（不对外服务，子集脚本从这里读）
 ├─ scripts/                                # 导入/清数据/缩略图/分辨率变体/可选字体子集化
 ├─ tests/qa/                               # 团队 QA：8 套 E2E / API / a11y（含 v03.suite.mjs）
 ├─ docs/v2-implementation/                 # 契约、报告、验收、上线记录与证据
@@ -97,6 +99,10 @@ node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测�
 
 **v0.3 最新一手验证（2026-12-16）**：`npm run typecheck` 0 错；`node tests/qa/run-all.mjs --no-build` 在 v0.3 构建上 **84 / 84 PASS**；升级 Next 16.5.2 + Blob 后再次 84 / 84 PASS；上线修复后最终复跑记录与构建号见 [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md) §7。QA 日志 `tests/artifacts/`。v0.3 说明见 [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md) 与 [ACCEPTANCE.md](docs/v2-implementation/ACCEPTANCE.md)。
 
+**2026-12-17 字体子集化验证（本地，未 push）**：QA harness 已加 Mac 分支（Chrome 路径 / lsof / SIGTERM），
+全量 QA **84 / 84 PASS**；`npm run typecheck` + `npm run build` 通过；4 套 woff2 合计 1.64 MiB，
+子集 CJK 缺字 0。详见 [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md)。
+
 > QA runner 会构建 `.next` 并在 3199 启独立服务。**跑测试时不要同时手工 build 或重启别的
 > 同目录服务**。已有 3100 服务不会被 kill，但 build 会替换 `.next`，旧 3100 进程需重启才能
 > 加载新构建。
@@ -111,6 +117,7 @@ node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测�
 - [review-security.md](docs/v2-implementation/review-security.md) — 独立安全审查与上线前清单
 - [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md) — **v0.3 四点验收优化、档位契约与验证**
 - [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md) — **上线记录（当前状态）、Vercel Blob、验证与后续**
+- [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md) — **字体子集化（本地已验证，未 push）**
 
 ## 已知边界（必须先看）
 
@@ -124,6 +131,7 @@ node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测�
    没有登录/管理后台；投稿只保存联系信息与链接，不存图，不发邮件。
 4. **内容为演示数据**：20 张本季新作是 AI 生成的设计样张，作者署名、日期、likes/downloads
    初始值是演示数据；正式商用前须替换成有授权的真实内容与真实统计。
-5. `scripts/subset-fonts.py` 是后续可选的字体子集化优化（把约 51MB 完整字体缩到实际用字）；
-   默认**未执行**。当前线上在慢链路首载仍偏慢（见上线记录 §3），建议下一轮优先处理；执行前先备份
-   `public/v2/fonts`，执行后须重建并回归（脚本与说明以文件头注释为准）。
+5. 字体子集化已在 2026-12-17 本地完成（51.4 MiB → 1.64 MiB），验证见
+   [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md)；线上仍是
+   12-16 的 v0.3（未 push）。**以后改可见文案要重跑 `python3 scripts/subset-fonts.py`**（换字体 URL 版本再发，
+   `/v2/*` 是 immutable 缓存），然后重建 + QA。

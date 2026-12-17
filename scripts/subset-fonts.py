@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Subset the three bundled fonts to the glyphs the site actually uses.
+"""Subset the bundled fonts to the glyphs the site actually uses.
 
 Keeps the full Latin/punctuation ranges, adds every character found in the
-user-facing source tree, then writes WOFF2 files next to the originals.
-Run this again whenever visible copy changes.
+user-facing source tree, then writes WOFF2 files to public/v2/fonts.
+Full source fonts live in assets/fonts-src/ (not served) so this can be re-run
+whenever visible copy changes.
 
     python scripts/subset-fonts.py
     python scripts/subset-fonts.py --check   # report coverage without writing
@@ -20,10 +21,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "public" / "v2" / "fonts"
+SRC_FONT_DIR = ROOT / "assets" / "fonts-src"
 
 FONT_FILES = [
     ("NotoSerifSC-VF.ttf", "NotoSerifSC-VF.woff2"),
     ("NotoSansSC-VF.ttf", "NotoSansSC-VF.woff2"),
+    ("zcool-qingke-huangyou.ttf", "zcool-qingke-huangyou.woff2"),
     ("ma-shan-zheng.woff2", "ma-shan-zheng.woff2"),
 ]
 
@@ -104,7 +107,7 @@ def main() -> int:
         text_file = Path(fh.name)
     try:
         for src_name, dst_name in FONT_FILES:
-            src = FONT_DIR / src_name
+            src = SRC_FONT_DIR / src_name
             dst = FONT_DIR / dst_name
             if not src.exists():
                 print(f"MISSING source: {src}", file=sys.stderr)

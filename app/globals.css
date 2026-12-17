@@ -4,14 +4,14 @@
    ========================================================= */
 @font-face {
   font-family: "Fuguang Serif";
-  src: url("/v2/fonts/NotoSerifSC-VF.ttf") format("truetype");
+  src: url("/v2/fonts/NotoSerifSC-VF.woff2") format("woff2");
   font-weight: 200 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Fuguang Sans";
-  src: url("/v2/fonts/NotoSansSC-VF.ttf") format("truetype");
+  src: url("/v2/fonts/NotoSansSC-VF.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -27,7 +27,7 @@
 /* 星门题字 / 进入按钮 / 首页主标题：站酷庆科黄油体（OFL，随项目分发） */
 @font-face {
   font-family: "Fuguang Display";
-  src: url("/v2/fonts/zcool-qingke-huangyou.ttf") format("truetype");
+  src: url("/v2/fonts/zcool-qingke-huangyou.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;

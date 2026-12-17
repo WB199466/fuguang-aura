@@ -10,8 +10,29 @@ export const QA_DIR = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 export const REPO_ROOT = path.resolve(QA_DIR, '..', '..')
 export const ARTIFACTS_DIR = path.join(REPO_ROOT, 'tests', 'artifacts')
 export const SHOTS_DIR = path.join(ARTIFACTS_DIR, 'screenshots')
-export const CHROME_PATH =
-  process.env.QA_CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe'
+const WIN = process.platform === 'win32'
+
+function defaultChromePath() {
+  const candidates = WIN
+    ? ['C:/Program Files/Google/Chrome/Application/chrome.exe']
+    : process.platform === 'darwin'
+      ? ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/Applications/Chromium.app/Contents/MacOS/Chromium']
+      : ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser']
+  return candidates.find(p => fs.existsSync(p)) || candidates[0]
+}
+
+export const CHROME_PATH = process.env.QA_CHROME || defaultChromePath()
+
+/** Kill one local process tree. Windows uses taskkill; POSIX uses a signal (next start is single-process). */
+function killPid(pid) {
+  if (WIN) {
+    spawnSync('taskkill', ['/PID', String(pid), '/T', '/F'], { windowsHide: true, timeout: 15000 })
+  } else {
+    try {
+      process.kill(pid, 'SIGKILL')
+    } catch {}
+  }
+}
 
 export function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true })
@@ -73,19 +94,28 @@ export function portInUse(port) {
 }
 
 /** Kill whatever listens on `port`. Only used for the QA runner's own isolated port (3199). */
+function listenerPids(port) {
+  if (WIN) {
+    const pids = []
+    const r = spawnSync('netstat', ['-ano', '-p', 'tcp'], { encoding: 'utf8', windowsHide: true, timeout: 15000 })
+    for (const line of String(r.stdout || '').split(/\r?\n/)) {
+      const m = line.trim().match(/^TCP\s+(\S+):(\d+)\s+\S+\s+LISTENING\s+(\d+)$/i)
+      if (m && Number(m[2]) === Number(port) && Number(m[3]) > 0) pids.push(Number(m[3]))
+    }
+    return [...new Set(pids)]
+  }
+  const r = spawnSync('lsof', ['-ti', `tcp:${port}`, '-sTCP:LISTEN'], { encoding: 'utf8', timeout: 15000 })
+  return [...new Set(String(r.stdout || '').split(/\s+/).map(Number).filter(n => n > 0))]
+}
+
 export async function freePort(port) {
   if (!(await portInUse(port))) return []
   const killed = []
   try {
-    const r = spawnSync('netstat', ['-ano', '-p', 'tcp'], { encoding: 'utf8', windowsHide: true, timeout: 15000 })
-    for (const line of String(r.stdout || '').split(/\r?\n/)) {
-      const m = line.trim().match(/^TCP\s+(\S+):(\d+)\s+\S+\s+LISTENING\s+(\d+)$/i)
-      if (m && Number(m[2]) === Number(port)) {
-        const pid = Number(m[3])
-        if (pid > 0 && !killed.includes(pid)) {
-          killed.push(pid)
-          spawnSync('taskkill', ['/PID', String(pid), '/T', '/F'], { windowsHide: true, timeout: 15000 })
-        }
+    for (const pid of listenerPids(port)) {
+      if (!killed.includes(pid)) {
+        killed.push(pid)
+        killPid(pid)
       }
     }
   } catch {}
@@ -152,11 +182,16 @@ export function runBuild(logFile) {
   const env = { ...process.env, NEXT_TELEMETRY_DISABLED: '1' }
   delete env.FUGUANG_DATA_DIR
   const t0 = Date.now()
-  const r = spawnSync(
-    process.env.ComSpec || 'cmd.exe',
-    ['/d', '/s', '/c', 'npm run build'],
-    { cwd: REPO_ROOT, stdio: ['ignore', fd, fd], env, windowsHide: true, timeout: 420000 },
-  )
+  const [cmd, args] = WIN
+    ? [process.env.ComSpec || 'cmd.exe', ['/d', '/s', '/c', 'npm run build']]
+    : ['/bin/sh', ['-c', 'npm run build']]
+  const r = spawnSync(cmd, args, {
+    cwd: REPO_ROOT,
+    stdio: ['ignore', fd, fd],
+    env,
+    windowsHide: true,
+    timeout: 420000,
+  })
   fs.closeSync(fd)
   return { ok: r.status === 0, status: r.status, durationMs: Date.now() - t0, logFile }
 }
@@ -203,9 +238,20 @@ export async function startServer({ port, dataDir, logFile, reuseExisting = fals
       fs.closeSync(outFd)
     } catch {}
     if (!exited) {
-      try {
-        spawnSync('taskkill', ['/PID', String(child.pid), '/T', '/F'], { windowsHide: true, timeout: 15000 })
-      } catch {}
+      if (WIN) {
+        killPid(child.pid)
+      } else {
+        try {
+          child.kill('SIGTERM')
+        } catch {}
+        const deadline = Date.now() + 3000
+        while (!exited && Date.now() < deadline) await sleep(100)
+        if (!exited) {
+          try {
+            child.kill('SIGKILL')
+          } catch {}
+        }
+      }
     }
     await waitUntil(async () => !(await portInUse(port)), { timeout: 15000, interval: 250, label: `port ${port} release` }).catch(() => {})
   }

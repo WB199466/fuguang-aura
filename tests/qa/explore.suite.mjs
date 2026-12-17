@@ -1140,6 +1140,8 @@ export async function runExploreSuite(ctx) {
         )
         assertDialogWork(d, w0, seq, '卡片打开', lk(w0))
         assertEqual(d.submitOpen, false, '同时只应开一个 dialog')
+        // 滚动锁在 React effect 里加；dialog.open 变 true 与加锁之间可能有 1–2ms 间隔。
+        d = await poll(() => dialogState(page), (v) => v.htmlClass.includes('fg-scroll-locked'), 2000, '打开后 html 加 fg-scroll-locked 滚动锁')
         assert(d.htmlClass.includes('fg-scroll-locked'), `打开后 html 应有 fg-scroll-locked：${d.htmlClass}`)
         assertEqual(d.htmlOverflow, 'hidden', '打开后 html overflow 应为 hidden（锁定背景滚动）')
         assertEqual(d.scrollY, scrollBefore, '打开详情不应改变背景滚动位置')
@@ -1202,7 +1204,14 @@ export async function runExploreSuite(ctx) {
 
         // Esc 关闭 + 焦点归还触发卡片链接 + 滚动位置保持
         await page.keyboard.press('Escape')
-        d = await poll(() => dialogState(page), (v) => !v.open && !v.dialogOpen, 5000, 'Esc 关闭详情弹层')
+        // 原生 close 事件排队后 handleNativeClose 才同步解锁（实测比 dialog.open=false 晚约 2ms），
+        // 所以这里等到滚动锁真正移除，而不是在 open 刚变 false 的那一帧断言。
+        d = await poll(
+          () => dialogState(page),
+          (v) => !v.open && !v.dialogOpen && !v.htmlClass.includes('fg-scroll-locked'),
+          5000,
+          'Esc 关闭详情弹层并移除 fg-scroll-locked 滚动锁',
+        )
         assert(!d.htmlClass.includes('fg-scroll-locked'), '关闭后应移除 fg-scroll-locked 滚动锁')
         f = await poll(
           () => focusState(page),
@@ -1679,7 +1688,12 @@ export async function runExploreSuite(ctx) {
         const n0 = before.length
         const openSubmit = async (label) => {
           await page.locator('.site-header .submit-btn').click()
-          const st = await poll(() => dialogState(page), (v) => v.submitOpen, 5000, `${label}: 打开投稿弹层`)
+          const st = await poll(
+            () => dialogState(page),
+            (v) => v.submitOpen && v.htmlClass.includes('fg-scroll-locked'),
+            5000,
+            `${label}: 打开投稿弹层并加滚动锁`,
+          )
           assertEqual(st.open, false, '投稿弹层打开时详情弹层不应同时打开')
           assert(st.htmlClass.includes('fg-scroll-locked'), '投稿弹层打开应锁定背景滚动')
           return st
