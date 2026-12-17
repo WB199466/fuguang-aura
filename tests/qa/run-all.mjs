@@ -101,7 +101,7 @@ async function main() {
     log(`[build] ${b.ok ? 'OK' : 'FAILED'} in ${b.durationMs}ms`)
     if (!b.ok) {
       log(`[build] tail:\n${fs.readFileSync(BUILD_LOG, 'utf8').slice(-3000)}`)
-      if (want('api') || want('gate') || want('explore') || want('v03') || want('wallpaper') || want('responsive') || want('a11y')) {
+      if (want('api') || want('gate') || want('explore') || want('v03') || want('wallpaper') || want('responsive') || want('a11y') || want('seo')) {
         throw new Error('next build failed; browser/API tests cannot run. See tests/artifacts/build.log')
       }
     }
@@ -147,7 +147,7 @@ async function main() {
     }
 
     // 3) UI phase (fresh data dir, own server)
-    const uiSuites = ['gate', 'explore', 'v03', 'wallpaper', 'responsive', 'a11y'].filter(want)
+    const uiSuites = ['gate', 'explore', 'v03', 'wallpaper', 'responsive', 'a11y', 'seo'].filter(want)
     if (uiSuites.length) {
       log('\n--- phase: ui ---')
       let srv
@@ -211,6 +211,14 @@ async function main() {
           suites.push(await runA11ySuite(ctx))
           writeResults(suites)
           assertBuildUnchanged(BUILD_GUARD, 'after a11y')
+        }
+        if (want('seo')) {
+          log('\n--- suite: seo ---')
+          assertBuildUnchanged(BUILD_GUARD, 'before seo')
+          const { runSeoSuite } = await import('./seo.suite.mjs')
+          suites.push(await runSeoSuite(ctx))
+          writeResults(suites)
+          assertBuildUnchanged(BUILD_GUARD, 'after seo')
         }
       } finally {
         await srv.stop()

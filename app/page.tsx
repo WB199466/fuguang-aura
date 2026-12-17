@@ -7,6 +7,7 @@ import './gate.css'
 export const metadata: Metadata = {
   title: '星门入口',
   description: '浮光宇宙 · 星门入口：以东方为坐标，向星海借光。拖动四旋臂图片星盘，近观三十六件东方赛博壁纸作品，然后进入宇宙。',
+  alternates: { canonical: '/' },
 }
 
 /**

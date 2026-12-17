@@ -7,6 +7,8 @@ export const metadata: Metadata = {
   title: '探索壁纸',
   description:
     '浮光宇宙壁纸馆：36 张东方赛博壁纸，手机 9:16 与电脑 16:9 双规格。按题材、色系、风格与关键词筛选，遇见刚好想要的那一张。',
+  // 筛选条件走的都是查询串：统一 canonical 到 /explore，避免同一批作品被重复收录。
+  alternates: { canonical: '/explore' },
 }
 
 interface ExplorePageProps {

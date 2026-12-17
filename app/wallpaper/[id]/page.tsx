@@ -13,6 +13,8 @@ import { topResolution, workResolutions } from '@/lib/fuguang/resolutions'
 import { pad2, sealChar } from '@/lib/fuguang/client/ui'
 import { MarkIcon } from '@/components/fuguang/explore/Icons'
 import { ResolutionDownload } from '@/components/fuguang/explore/ResolutionDownload'
+import { JsonLd } from '@/components/fuguang/JsonLd'
+import { parseResolution, wallpaperBreadcrumbJsonLd, wallpaperJsonLd } from '@/lib/fuguang/seo'
 import '../../explore.css'
 
 interface WallpaperPageProps {
@@ -27,12 +29,6 @@ const DEVICE_LABEL: Record<Work['device'], string> = {
 function workNumber(slug: string): string {
   const index = works.findIndex((work) => work.slug === slug)
   return pad2(index >= 0 ? index + 1 : 0)
-}
-
-function resSize(res: string): { width?: number; height?: number } {
-  const match = res.match(/^(\d+)\s*[×x]\s*(\d+)$/)
-  if (!match) return {}
-  return { width: Number(match[1]), height: Number(match[2]) }
 }
 
 /** 以作品为锚点，给出同题材优先的 3 张相关馆藏。 */
@@ -59,13 +55,31 @@ export async function generateMetadata({ params }: WallpaperPageProps): Promise<
     return { title: '未找到这张壁纸', robots: { index: false, follow: false } }
   }
   const category = categoryMap[work.category]
+  const image = {
+    url: work.image,
+    width: parseResolution(work.res).width,
+    height: parseResolution(work.res).height,
+    alt: work.alt,
+  }
+  const title = `${work.title} · 浮光宇宙`
+  const description = `${work.title}——${work.sub}。${work.desc} ${work.res} ${category?.name ?? ''}壁纸，作者：${work.author}。`
   return {
     title: `${work.title} · ${DEVICE_LABEL[work.device]}`,
-    description: `${work.title}——${work.sub}。${work.desc} ${work.res} ${category?.name ?? ''}壁纸，作者：${work.author}。`,
+    description,
+    alternates: { canonical: `/wallpaper/${work.slug}` },
     openGraph: {
-      title: `${work.title} · 浮光宇宙`,
+      title,
       description: work.sub,
-      images: [{ url: work.image, width: resSize(work.res).width, height: resSize(work.res).height, alt: work.alt }],
+      type: 'website',
+      locale: 'zh_CN',
+      siteName: '浮光宇宙',
+      images: [image],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description: work.sub,
+      images: [image],
     },
   }
 }
@@ -85,7 +99,7 @@ export default async function WallpaperPage({ params }: WallpaperPageProps) {
   const category = categoryMap[work.category]
   const deviceLabel = DEVICE_LABEL[work.device]
   const no = workNumber(work.slug)
-  const size = resSize(work.res)
+  const size = parseResolution(work.res)
   const resolutions = workResolutions(work)
   const topRes = topResolution(work)
   const palette = work.colors.map((id) => colorMap[id]).filter(Boolean)
@@ -100,6 +114,8 @@ export default async function WallpaperPage({ params }: WallpaperPageProps) {
 
   return (
     <div className="fg-explore wallpaper-page">
+      <JsonLd data={wallpaperJsonLd(work)} />
+      <JsonLd data={wallpaperBreadcrumbJsonLd(work, category.name)} />
       <a className="skip-link" href="#work-detail">
         跳到作品信息
       </a>

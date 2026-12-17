@@ -8,6 +8,7 @@
 **2026-12-16 已正式上线：<https://fuguang.art/>**。上线切换、Vercel Blob、验证记录见 [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md)。视觉基线、设计稿与静态 Demo 在
 `D:\DeepSeek工作空间\BZYQ\fuguang-universe`（与仓库互相独立）。
 **2026-12-17 本地完成字体子集化**：4 套字体 51.4 MiB → 1.64 MiB（−96.8%），未 push；见 [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md)。
+**2026-12-17 本地完成 SEO 基线**：robots.txt / sitemap.xml（38 URL）/ canonical / JSON-LD / 默认 OG 图，未 push；见 [SEO-2026-12-17.md](docs/v2-implementation/SEO-2026-12-17.md)。
 
 - 分支：`redesign/v2`（与 `main` 同步；push 到 `main` 触发 Vercel 生产部署）
 - GitHub：<https://github.com/WB199466/fuguang-aura>
@@ -70,19 +71,19 @@ site/
 │  ├─ explore/ page.tsx / explore.css      # 首页
 │  ├─ wallpaper/[id]/page.tsx              # 作品详情（SSR）+ ResolutionDownload 清晰度选择
 │  ├─ api/                                 # 7 条 API（nodejs runtime）
-│  ├─ globals.css / layout.tsx / not-found.tsx
+│  ├─ globals.css / layout.tsx / not-found.tsx / robots.ts / sitemap.ts
 ├─ components/fuguang/gate/                # 星门 React 客户端
 ├─ components/fuguang/explore/             # 首页、弹层、筛选、榜单、专题
 ├─ lib/fuguang/
-│  ├─ data.ts / types.ts / resolutions.ts  # 种子读取、类型与清晰度档位规格
+│  ├─ data.ts / types.ts / resolutions.ts / seo.ts  # 种子读取、类型、档位规格、SEO 常量/JSON-LD
 │  ├─ gate-engine.ts / gate-*.ts           # 银河 2D Canvas 引擎与诊断
 │  ├─ store.ts / store-runtime.ts / validation.ts  # 本地 JSON store、Vercel Blob 运行时、校验
 │  └─ client/                              # fetch、筛选模型、焦点、UI 工具
 ├─ data/fuguang/{works,site}.json          # 36 作品 + 站点数据
-├─ public/v2/{gallery,thumbs,gate-thumbs,resolutions,fonts}/  # 主图、缩略图、星门小图、2K/4K、字体
+├─ public/v2/{gallery,thumbs,gate-thumbs,resolutions,fonts,og}/  # 主图、缩略图、星门小图、2K/4K、字体、默认 OG 图
 ├─ assets/fonts-src/                        # 4 套完整源字体（不对外服务，子集脚本从这里读）
-├─ scripts/                                # 导入/清数据/缩略图/分辨率变体/可选字体子集化
-├─ tests/qa/                               # 团队 QA：8 套 E2E / API / a11y（含 v03.suite.mjs）
+├─ scripts/                                # 导入/清数据/缩略图/分辨率变体/字体子集化/默认 OG 图
+├─ tests/qa/                               # 团队 QA：9 套 E2E / API / a11y / SEO（含 v03.suite.mjs、seo.suite.mjs）
 ├─ docs/v2-implementation/                 # 契约、报告、验收、上线记录与证据
 ├─ Start-Local.cmd / .env.example
 └─ next.config.js                          # 安全响应头与静态资源缓存
@@ -103,6 +104,9 @@ node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测�
 全量 QA **84 / 84 PASS**；`npm run typecheck` + `npm run build` 通过；4 套 woff2 合计 1.64 MiB，
 子集 CJK 缺字 0。详见 [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md)。
 
+**2026-12-17 SEO 基线验证（本地，未 push）**：全量 QA **93 / 93 PASS**（84 + 新增 SEO 9 条）；
+SEO-01~09 覆盖 robots / sitemap / canonical / OG / JSON-LD / 404 noindex。详见 [SEO-2026-12-17.md](docs/v2-implementation/SEO-2026-12-17.md)。
+
 > QA runner 会构建 `.next` 并在 3199 启独立服务。**跑测试时不要同时手工 build 或重启别的
 > 同目录服务**。已有 3100 服务不会被 kill，但 build 会替换 `.next`，旧 3100 进程需重启才能
 > 加载新构建。
@@ -118,6 +122,7 @@ node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测�
 - [v0.3-optimizations.md](docs/v2-implementation/v0.3-optimizations.md) — **v0.3 四点验收优化、档位契约与验证**
 - [DEPLOYMENT-2026-12-16.md](docs/v2-implementation/DEPLOYMENT-2026-12-16.md) — **上线记录（当前状态）、Vercel Blob、验证与后续**
 - [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md) — **字体子集化（本地已验证，未 push）**
+- [SEO-2026-12-17.md](docs/v2-implementation/SEO-2026-12-17.md) — **SEO 基线：robots / sitemap / canonical / JSON-LD / OG（本地已验证，未 push）**
 
 ## 已知边界（必须先看）
 
@@ -135,3 +140,5 @@ node tests/qa/run-all.mjs --build   # 会自行清理/重建 3199 服务，测�
    [FONT-OPTIMIZATION-2026-12-17.md](docs/v2-implementation/FONT-OPTIMIZATION-2026-12-17.md)；线上仍是
    12-16 的 v0.3（未 push）。**以后改可见文案要重跑 `python3 scripts/subset-fonts.py`**（换字体 URL 版本再发，
    `/v2/*` 是 immutable 缓存），然后重建 + QA。
+6. SEO 基线（robots / sitemap / canonical / JSON-LD / OG，2026-12-17 本地完成）同属未 push 改动；
+   线上仍是 12-16 的 v0.3。`NEXT_PUBLIC_SITE_URL` 在 build 时决定 canonical / sitemap / JSON-LD 的 origin。

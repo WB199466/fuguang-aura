@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from 'next'
+import { JsonLd } from '@/components/fuguang/JsonLd'
+import { DEFAULT_OG_IMAGE, SITE_URL, websiteJsonLd } from '@/lib/fuguang/seo'
 import './globals.css'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://fuguang.art'
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: '浮光宇宙 · 赛博国风壁纸分享',
     template: '%s · 浮光宇宙',
@@ -19,11 +19,13 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'zh_CN',
     siteName: '浮光宇宙',
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
     title: '浮光宇宙 · 赛博国风壁纸分享',
     description: '八大全品类壁纸，手机 9:16 与电脑 16:9 双规格。',
+    images: [DEFAULT_OG_IMAGE],
   },
   icons: { icon: '/favicon.ico' },
 }
@@ -42,7 +44,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preload" href="/v2/fonts/NotoSerifSC-VF.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/v2/fonts/NotoSansSC-VF.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <JsonLd data={websiteJsonLd()} />
+      </body>
     </html>
   )
 }
