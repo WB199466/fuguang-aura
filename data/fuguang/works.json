@@ -1195,5 +1195,1169 @@
     "thumb": "/v2/thumbs/legacy-chixia.webp",
     "legacy": true,
     "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-01-kunlun-chixia",
+    "title": "昆仑赤霞",
+    "sub": "赤霞万里，仙山有阙",
+    "category": "guofeng",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 970,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "赤霞万里，仙山有阙。云海之上的昆仑仙山，赤红宫阙与飞檐直入云霄；万丈红霞中一轮赤日破云，金光照顶，仙鹤群盘旋（AI 文生图原创）",
+    "tags": [
+      "国风幻想",
+      "CG场景",
+      "昆仑",
+      "仙宫",
+      "云海",
+      "红霞",
+      "朝日",
+      "仙鹤",
+      "史诗",
+      "中国红"
+    ],
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "styles": [
+      "cg"
+    ],
+    "alt": "云海之上的昆仑仙山，赤红宫阙与飞檐直入云霄；万丈红霞中一轮赤日破云，金光照顶，仙鹤群盘旋",
+    "image": "/v2/gallery/2026-12-18-r7-01-kunlun-chixia.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-01-kunlun-chixia.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-02-honglian-duhai",
+    "title": "红莲渡海",
+    "sub": "一叶红莲，渡尽沧海",
+    "category": "guofeng",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 980,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "一叶红莲，渡尽沧海。墨蓝云海之上，一朵赤红巨莲如火焰舒展，白衣仙人立于莲心，衣袂翻飞，远处仙山楼阁隐现（AI 文生图原创）",
+    "tags": [
+      "国风幻想",
+      "国风插画",
+      "红莲",
+      "白衣仙人",
+      "云海",
+      "仙山",
+      "东方意境",
+      "红蓝对比"
+    ],
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "styles": [
+      "guofeng"
+    ],
+    "alt": "墨蓝云海之上，一朵赤红巨莲如火焰舒展，白衣仙人立于莲心，衣袂翻飞，远处仙山楼阁隐现",
+    "image": "/v2/gallery/2026-12-18-r7-02-honglian-duhai.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-02-honglian-duhai.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-03-hongchou-wuxue",
+    "title": "红绸舞雪",
+    "sub": "红绸一舞，雪落无声",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 990,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "红绸一舞，雪落无声。漫天飞雪中，红衣女子旋身起舞，长红绸如火焰划破雪幕；金饰微光，红裙层叠翻飞（AI 文生图原创）",
+    "tags": [
+      "人物时尚",
+      "人像",
+      "红衣",
+      "红绸",
+      "飞雪",
+      "舞姿",
+      "回眸",
+      "中国红"
+    ],
+    "colors": [
+      "red",
+      "white"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "漫天飞雪中，红衣女子旋身起舞，长红绸如火焰划破雪幕；金饰微光，红裙层叠翻飞",
+    "image": "/v2/gallery/2026-12-18-r7-03-hongchou-wuxue.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-03-hongchou-wuxue.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-04-danxia-yuri",
+    "title": "丹霞浴日",
+    "sub": "赤岭千层，旭日初升",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1000,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "赤岭千层，旭日初升。清晨张掖丹霞，赤红、橙金、赭石的山岭在朝霞中燃烧，红日跃出地平线，晨雾绕谷（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "写实摄影",
+      "丹霞",
+      "张掖",
+      "朝霞",
+      "红日",
+      "晨雾",
+      "壮阔"
+    ],
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "清晨张掖丹霞，赤红、橙金、赭石的山岭在朝霞中燃烧，红日跃出地平线，晨雾绕谷",
+    "image": "/v2/gallery/2026-12-18-r7-04-danxia-yuri.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-04-danxia-yuri.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-05-xueluo-gongqiang",
+    "title": "雪落宫墙",
+    "sub": "一场雪，红了宫墙",
+    "category": "city",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1010,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "一场雪，红了宫墙。雪后的故宫角楼，朱红宫墙与金色琉璃瓦覆着白雪，飞檐层叠，一盏宫灯亮着暖光（AI 文生图原创）",
+    "tags": [
+      "城市建筑",
+      "写实摄影",
+      "故宫",
+      "角楼",
+      "雪景",
+      "宫墙",
+      "红墙金瓦",
+      "冬雪"
+    ],
+    "colors": [
+      "red",
+      "white",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "雪后的故宫角楼，朱红宫墙与金色琉璃瓦覆着白雪，飞檐层叠，一盏宫灯亮着暖光",
+    "image": "/v2/gallery/2026-12-18-r7-05-xueluo-gongqiang.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-05-xueluo-gongqiang.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-06-chixing-yinqing",
+    "title": "赤星引擎",
+    "sub": "赤星云下，引擎初燃",
+    "category": "scifi",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1020,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "赤星云下，引擎初燃。深空赤红星云与环形恒星之间，银白星舰驶向星云深处，尾焰喷薄，远处红星球高悬（AI 文生图原创）",
+    "tags": [
+      "科技太空",
+      "CG场景",
+      "星舰",
+      "赤红星云",
+      "恒星",
+      "星际",
+      "尾焰",
+      "史诗"
+    ],
+    "colors": [
+      "red",
+      "dark"
+    ],
+    "styles": [
+      "cg"
+    ],
+    "alt": "深空赤红星云与环形恒星之间，银白星舰驶向星云深处，尾焰喷薄，远处红星球高悬",
+    "image": "/v2/gallery/2026-12-18-r7-06-chixing-yinqing.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-06-chixing-yinqing.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-07-hongfeng-zhantai",
+    "title": "红枫站台",
+    "sub": "穿过红枫的末班车",
+    "category": "anime",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1030,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "穿过红枫的末班车。秋日黄昏，老式电车穿过漫山红枫，小站台上围红围巾的少女抬头望车，铁轨镀金、红叶纷飞（AI 文生图原创）",
+    "tags": [
+      "动漫插画",
+      "二次元",
+      "红枫",
+      "电车",
+      "站台",
+      "少女",
+      "黄昏",
+      "日系"
+    ],
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "styles": [
+      "anime"
+    ],
+    "alt": "秋日黄昏，老式电车穿过漫山红枫，小站台上围红围巾的少女抬头望车，铁轨镀金、红叶纷飞",
+    "image": "/v2/gallery/2026-12-18-r7-07-hongfeng-zhantai.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-07-hongfeng-zhantai.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-08-zhuri-liubai",
+    "title": "朱日留白",
+    "sub": "一抹朱红，留白天地",
+    "category": "minimal",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1040,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "一抹朱红，留白天地。大面积米白留白之上，一痕玄黑远山与平湖，山巅升起巨大朱红圆日，极简几何，东方海报感（AI 文生图原创）",
+    "tags": [
+      "极简设计",
+      "极简图形",
+      "朱红圆日",
+      "远山",
+      "留白",
+      "倒影",
+      "几何",
+      "东方美学"
+    ],
+    "colors": [
+      "red",
+      "white"
+    ],
+    "styles": [
+      "minimal"
+    ],
+    "alt": "大面积米白留白之上，一痕玄黑远山与平湖，山巅升起巨大朱红圆日，极简几何，东方海报感",
+    "image": "/v2/gallery/2026-12-18-r7-08-zhuri-liubai.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-08-zhuri-liubai.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-09-zhuhuan-guixia",
+    "title": "朱鹮归霞",
+    "sub": "霞落时，朱鹮归林",
+    "category": "life",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1050,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "霞落时，朱鹮归林。晚霞染红湿地，一群朱鹮展翅飞过芦苇荡，粉红羽翼被夕阳照透，水面映着金红余晖（AI 文生图原创）",
+    "tags": [
+      "动物生活",
+      "写实摄影",
+      "朱鹮",
+      "晚霞",
+      "湿地",
+      "芦苇",
+      "飞鸟",
+      "金红"
+    ],
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "晚霞染红湿地，一群朱鹮展翅飞过芦苇荡，粉红羽翼被夕阳照透，水面映着金红余晖",
+    "image": "/v2/gallery/2026-12-18-r7-09-zhuhuan-guixia.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-09-zhuhuan-guixia.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-10-chibi-guzhou",
+    "title": "赤壁孤舟",
+    "sub": "赤壁之下，一叶孤舟",
+    "category": "guofeng",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1060,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "赤壁之下，一叶孤舟。赤色千仞绝壁矗立江边，江面烟波浩渺，一叶孤舟行于壁下，舟上一盏孤灯，漫天红霞（AI 文生图原创）",
+    "tags": [
+      "国风幻想",
+      "国风插画",
+      "赤壁",
+      "孤舟",
+      "江水",
+      "红霞",
+      "孤灯",
+      "山水"
+    ],
+    "colors": [
+      "red",
+      "dark",
+      "gold"
+    ],
+    "styles": [
+      "guofeng"
+    ],
+    "alt": "赤色千仞绝壁矗立江边，江面烟波浩渺，一叶孤舟行于壁下，舟上一盏孤灯，漫天红霞",
+    "image": "/v2/gallery/2026-12-18-r7-10-chibi-guzhou.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-10-chibi-guzhou.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-11-hongfeng-gudao",
+    "title": "红枫古道",
+    "sub": "霜染红枫，古道无人",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1070,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "霜染红枫，古道无人。清晨薄雾中的古老石板路，红枫夹道、红叶铺地，阳光穿过枫林洒下金红光柱（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "写实摄影",
+      "红枫",
+      "古道",
+      "石板路",
+      "晨雾",
+      "秋色",
+      "光柱"
+    ],
+    "colors": [
+      "red",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "清晨薄雾中的古老石板路，红枫夹道、红叶铺地，阳光穿过枫林洒下金红光柱",
+    "image": "/v2/gallery/2026-12-18-r7-11-hongfeng-gudao.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-11-hongfeng-gudao.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r7-12-changan-hongye",
+    "title": "长安红夜",
+    "sub": "灯火长安，一夜千年",
+    "category": "city",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1080,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.18",
+    "desc": "灯火长安，一夜千年。盛唐长安元宵灯夜，大雁塔与层叠楼阁灯火通明，红灯笼高挂、烟花绽放，街上游人如织（AI 文生图原创）",
+    "tags": [
+      "城市建筑",
+      "CG场景",
+      "长安",
+      "元宵",
+      "灯会",
+      "大雁塔",
+      "烟花",
+      "盛唐"
+    ],
+    "colors": [
+      "red",
+      "gold",
+      "dark"
+    ],
+    "styles": [
+      "cg"
+    ],
+    "alt": "盛唐长安元宵灯夜，大雁塔与层叠楼阁灯火通明，红灯笼高挂、烟花绽放，街上游人如织",
+    "image": "/v2/gallery/2026-12-18-r7-12-changan-hongye.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r7-12-changan-hongye.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-01-black-camisole-glance",
+    "title": "黑裙回眸",
+    "sub": "午后窗光，一眼回望",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 945,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "午后窗光，一眼回望。午后窗边，黑发女子穿黑色吊带侧身回眸，暖光落在肩头与米色墙面之间（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "黑发",
+      "黑色吊带",
+      "侧身回眸",
+      "窗边",
+      "暖光",
+      "人像写真",
+      "家居感",
+      "时尚"
+    ],
+    "colors": [
+      "dark",
+      "white"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "午后窗边，黑发女子穿黑色吊带侧身回眸，暖光落在肩头与米色墙面之间",
+    "image": "/v2/gallery/2026-12-18-r8-01-black-camisole-glance.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-01-black-camisole-glance.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-02-studio-grey-cool",
+    "title": "白棚酷影",
+    "sub": "灰黑极简，站成风景",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 950,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "灰黑极简，站成风景。白色影棚里，灰色短上衣配深色喇叭牛仔裤与毛绒小包，抱臂站立的酷感全身照（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "人像写真",
+      "短款上衣",
+      "喇叭牛仔裤",
+      "白棚",
+      "抱臂",
+      "全身照",
+      "酷感",
+      "时尚大片"
+    ],
+    "colors": [
+      "dark",
+      "white"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "白色影棚里，灰色短上衣配深色喇叭牛仔裤与毛绒小包，抱臂站立的酷感全身照",
+    "image": "/v2/gallery/2026-12-18-r8-02-studio-grey-cool.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-02-studio-grey-cool.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-03-bread-morning",
+    "title": "面包时刻",
+    "sub": "清晨的刚出炉",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 955,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "清晨的刚出炉。清晨窗边，年轻女生把刚出炉的面包举到脸旁，近距离自拍，眼神清亮（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "自拍",
+      "年轻女性",
+      "手持面包",
+      "近景",
+      "窗光",
+      "清晨",
+      "清新",
+      "生活感"
+    ],
+    "colors": [
+      "white",
+      "gold"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "清晨窗边，年轻女生把刚出炉的面包举到脸旁，近距离自拍，眼神清亮",
+    "image": "/v2/gallery/2026-12-18-r8-03-bread-morning.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-03-bread-morning.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-04-car-stretch",
+    "title": "车内伸展",
+    "sub": "午后车内，懒腰一刻",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 960,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "午后车内，懒腰一刻。日间车内后排，米色短上衣的女子仰头伸臂，低角度拍下松弛瞬间（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "车内",
+      "后排",
+      "伸展",
+      "低角度",
+      "米色上衣",
+      "日光",
+      "松弛",
+      "日常"
+    ],
+    "colors": [
+      "white",
+      "dark",
+      "green"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "日间车内后排，米色短上衣的女子仰头伸臂，低角度拍下松弛瞬间",
+    "image": "/v2/gallery/2026-12-18-r8-04-car-stretch.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-04-car-stretch.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-05-campus-meadow",
+    "title": "初夏草场",
+    "sub": "白衬衫与格纹裙",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 965,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "白衬衫与格纹裙。草场上，白衬衫与蓝格裙的少女侧身而坐，手轻触领口，是初夏校园感（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "JK制服",
+      "格纹裙",
+      "草地",
+      "坐姿",
+      "校园",
+      "青春",
+      "逆光",
+      "夏日"
+    ],
+    "colors": [
+      "white",
+      "blue",
+      "green"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "草场上，白衬衫与蓝格裙的少女侧身而坐，手轻触领口，是初夏校园感",
+    "image": "/v2/gallery/2026-12-18-r8-05-campus-meadow.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-05-campus-meadow.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-06-bun-sideglow",
+    "title": "高髻微光",
+    "sub": "丸子头的利落侧脸",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 970,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "丸子头的利落侧脸。暖墙与侧光之间，高丸子头、白背心的清冷人像，发丝被光勾出轮廓（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "高丸子头",
+      "白色短上衣",
+      "侧光",
+      "暖墙",
+      "清冷",
+      "肖像",
+      "简约",
+      "时尚"
+    ],
+    "colors": [
+      "white",
+      "dark"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "暖墙与侧光之间，高丸子头、白背心的清冷人像，发丝被光勾出轮廓",
+    "image": "/v2/gallery/2026-12-18-r8-06-bun-sideglow.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-06-bun-sideglow.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-07-night-leopard",
+    "title": "夜街豹纹",
+    "sub": "霓虹下的一指回望",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 975,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "霓虹下的一指回望。夜色街头，豹纹上衣配黑色短裤的女生指向镜头，霓虹与车身反光交织（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "豹纹上衣",
+      "夜间街拍",
+      "指向镜头",
+      "霓虹",
+      "辣妹",
+      "都市",
+      "酷感",
+      "夜色"
+    ],
+    "colors": [
+      "dark",
+      "gold"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "夜色街头，豹纹上衣配黑色短裤的女生指向镜头，霓虹与车身反光交织",
+    "image": "/v2/gallery/2026-12-18-r8-07-night-leopard.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-07-night-leopard.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-08-snow-moon",
+    "title": "雪夜望月",
+    "sub": "白裙迎月，雪落无声",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 980,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "白裙迎月，雪落无声。雪夜月下，白裙女子张开双臂面对海面，月光与细雪落在发梢（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "雪夜",
+      "白裙",
+      "月光",
+      "海边",
+      "星空",
+      "浪漫",
+      "空灵",
+      "夜景人像"
+    ],
+    "colors": [
+      "white",
+      "blue"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "雪夜月下，白裙女子张开双臂面对海面，月光与细雪落在发梢",
+    "image": "/v2/gallery/2026-12-18-r8-08-snow-moon.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-08-snow-moon.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-09-hands-heart",
+    "title": "指尖心事",
+    "sub": "遮住半张脸的目光",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 985,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "遮住半张脸的目光。黑色长袖的女子在窗边坐着，双手遮住鼻口，只用眼睛看着镜头（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "黑色长袖",
+      "双手遮脸",
+      "坐姿",
+      "车座",
+      "眼神",
+      "故事感",
+      "暗调",
+      "人像"
+    ],
+    "colors": [
+      "dark",
+      "blue"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "黑色长袖的女子在窗边坐着，双手遮住鼻口，只用眼睛看着镜头",
+    "image": "/v2/gallery/2026-12-18-r8-09-hands-heart.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-09-hands-heart.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-10-red-plaid-light",
+    "title": "红格微光",
+    "sub": "仰头接住一束光",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 990,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "仰头接住一束光。阳光窗边，浅发女生穿红格露腰上衣仰头闭眼，让光落在脸上（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "红格上衣",
+      "露腰",
+      "浅金发",
+      "仰头",
+      "阳光",
+      "辣妹",
+      "窗边",
+      "暖光"
+    ],
+    "colors": [
+      "red",
+      "white",
+      "gold"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "阳光窗边，浅发女生穿红格露腰上衣仰头闭眼，让光落在脸上",
+    "image": "/v2/gallery/2026-12-18-r8-10-red-plaid-light.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-10-red-plaid-light.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-11-black-hair-pour",
+    "title": "黑发如瀑",
+    "sub": "安静看你的那一眼",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 995,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "安静看你的那一眼。黑长发、黑上衣的极近清透肖像，柔和光影里眼神平静直视镜头（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "黑长直",
+      "黑色上衣",
+      "近景",
+      "眼神",
+      "清透",
+      "温柔",
+      "肖像",
+      "简约"
+    ],
+    "colors": [
+      "dark",
+      "white"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "黑长发、黑上衣的极近清透肖像，柔和光影里眼神平静直视镜头",
+    "image": "/v2/gallery/2026-12-18-r8-11-black-hair-pour.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-11-black-hair-pour.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-12-floral-hairpin-night",
+    "title": "簪花夜宴",
+    "sub": "鬓边红花，灯下微醺",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1000,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "鬓边红花，灯下微醺。复古室内，粉色印花吊带裙女子鬓边簪着红花，红唇回眸（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "粉色吊带裙",
+      "红花簪",
+      "复古室内",
+      "烛光",
+      "回眸",
+      "港风",
+      "明艳",
+      "夜宴"
+    ],
+    "colors": [
+      "red",
+      "dark"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "复古室内，粉色印花吊带裙女子鬓边簪着红花，红唇回眸",
+    "image": "/v2/gallery/2026-12-18-r8-12-floral-hairpin-night.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-12-floral-hairpin-night.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-13-window-back",
+    "title": "窗边背影",
+    "sub": "长发落进窗光里",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1005,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "长发落进窗光里。窗边逆光的背影：黑色长袖上衣与牛仔裤，长卷发垂落（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "背影",
+      "长发",
+      "黑色上衣",
+      "牛仔裤",
+      "窗边",
+      "安静",
+      "逆光",
+      "居家"
+    ],
+    "colors": [
+      "dark",
+      "blue"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "窗边逆光的背影：黑色长袖上衣与牛仔裤，长卷发垂落",
+    "image": "/v2/gallery/2026-12-18-r8-13-window-back.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-13-window-back.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-14-street-back",
+    "title": "街角背影",
+    "sub": "白日的背面也有故事",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1010,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "白日的背面也有故事。街道路边，灰色短上衣与牛仔裤的背影，长发自然披散（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "背影",
+      "灰色上衣",
+      "牛仔裤",
+      "街头",
+      "自然",
+      "日常",
+      "长发",
+      "随拍"
+    ],
+    "colors": [
+      "dark",
+      "blue",
+      "green"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "街道路边，灰色短上衣与牛仔裤的背影，长发自然披散",
+    "image": "/v2/gallery/2026-12-18-r8-14-street-back.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-14-street-back.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-15-blazer-profile",
+    "title": "西装侧影",
+    "sub": "黑色西装的克制冷艳",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1015,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "黑色西装的克制冷艳。黑西装与珍珠项链，侧脸特写，暖调背景衬出克制的都市感（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "黑色西装",
+      "珍珠项链",
+      "侧脸",
+      "都市",
+      "高级感",
+      "冷艳",
+      "肖像",
+      "办公室"
+    ],
+    "colors": [
+      "dark",
+      "gold",
+      "white"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "黑西装与珍珠项链，侧脸特写，暖调背景衬出克制的都市感",
+    "image": "/v2/gallery/2026-12-18-r8-15-blazer-profile.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-15-blazer-profile.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-16-short-hair-cool",
+    "title": "短发清光",
+    "sub": "利落短发，清冷一瞥",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1020,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "利落短发，清冷一瞥。灰色背心、利落短发与银色耳饰，清冷侧颜特写（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "短发",
+      "灰色背心",
+      "侧颜",
+      "银色耳环",
+      "清冷",
+      "极简",
+      "光影",
+      "人像"
+    ],
+    "colors": [
+      "dark",
+      "white"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "灰色背心、利落短发与银色耳饰，清冷侧颜特写",
+    "image": "/v2/gallery/2026-12-18-r8-16-short-hair-cool.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-16-short-hair-cool.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-17-snow-mountain-wings",
+    "title": "雪岭羽衣",
+    "sub": "张开双臂拥抱雪山",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1025,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "张开双臂拥抱雪山。雪山蓝天前，白色毛绒外套配粉色紧身裤，张开双臂迎风（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "雪山",
+      "蓝天",
+      "白色毛绒外套",
+      "粉色裤",
+      "张开双臂",
+      "旅行",
+      "自由",
+      "元气"
+    ],
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "雪山蓝天前，白色毛绒外套配粉色紧身裤，张开双臂迎风",
+    "image": "/v2/gallery/2026-12-18-r8-17-snow-mountain-wings.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-17-snow-mountain-wings.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-18-cream-knit-winter",
+    "title": "毛衣暖冬",
+    "sub": "奶油色毛衣的松弛午后",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1030,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "奶油色毛衣的松弛午后。窗边椅子上，奶白色针织衫配黑色丝袜与堆堆袜，慵懒坐姿（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "奶白毛衣",
+      "黑色丝袜",
+      "堆堆袜",
+      "窗边",
+      "坐姿",
+      "温柔",
+      "冬日",
+      "居家"
+    ],
+    "colors": [
+      "white",
+      "dark"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "窗边椅子上，奶白色针织衫配黑色丝袜与堆堆袜，慵懒坐姿",
+    "image": "/v2/gallery/2026-12-18-r8-18-cream-knit-winter.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-18-cream-knit-winter.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-19-library-book",
+    "title": "书页抬头",
+    "sub": "书页间的抬头一刻",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1035,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "书页间的抬头一刻。图书馆书架之间，白 Polo 衫女生捧着打开的书抬头看向镜头（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "图书馆",
+      "白色Polo衫",
+      "捧书",
+      "回眸",
+      "学院风",
+      "知性",
+      "自然光",
+      "静好"
+    ],
+    "colors": [
+      "white",
+      "blue",
+      "dark"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "图书馆书架之间，白 Polo 衫女生捧着打开的书抬头看向镜头",
+    "image": "/v2/gallery/2026-12-18-r8-19-library-book.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-19-library-book.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-18-r8-20-black-gown-stairs",
+    "title": "黑裙阶梯",
+    "sub": "拾级而上的黑色优雅",
+    "category": "people",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1040,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.18",
+    "desc": "拾级而上的黑色优雅。黑色无袖长裙、盘发与细高跟，女子在石阶上回望，安静优雅（AI 参考二创：图生图重绘，非真实照片、非本人，不得作为真人肖像使用）",
+    "tags": [
+      "黑色礼服",
+      "楼梯",
+      "盘发",
+      "回眸",
+      "晚宴",
+      "高级",
+      "优雅",
+      "都市"
+    ],
+    "colors": [
+      "dark",
+      "white"
+    ],
+    "styles": [
+      "portrait"
+    ],
+    "alt": "黑色无袖长裙、盘发与细高跟，女子在石阶上回望，安静优雅",
+    "image": "/v2/gallery/2026-12-18-r8-20-black-gown-stairs.webp",
+    "thumb": "/v2/thumbs/2026-12-18-r8-20-black-gown-stairs.webp",
+    "legacy": false,
+    "featured": false
   }
 ]

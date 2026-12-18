@@ -52,6 +52,12 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
       .join(' ')
       .toLowerCase()
   const expected = pred => works.filter(pred).sort((a, b) => b.likes - a.likes).map(w => w.slug)
+  // v0.3 参数化：馆藏数量随 works.json 增长（36→48），不再写死旧基线。
+  const ALL = works.length
+  const PHONE = works.filter(w => w.device === 'phone').length
+  const DESKTOP = works.filter(w => w.device === 'desktop').length
+  const LAST_PAGE = Math.ceil(ALL / 12)
+  const MAX_LIMIT = 96 // 与 lib/fuguang/validation.ts MAX_LIMIT 对齐（R9：馆藏 68，上限 96）
   // FUGUANG_DATA_DIR is the store root itself (files: likes.json, downloads.json, submissions.json, rate-limit.json).
   const dataFile = name => path.join(dataDir, name)
   const readDataFile = name => {
@@ -76,12 +82,12 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
 
   // ---- API-02 default list ----
   let defaultItems = []
-  await s.check('API-02', 'GET /api/works 默认：36 条总数 / page=1 / limit=12 / 12 items / hasMore=true', async () => {
+  await s.check('API-02', `GET /api/works 默认：${ALL} 条总数 / page=1 / limit=12 / 12 items / hasMore=true`, async () => {
     const r = await req(base, '/api/works')
     assertEqual(r.status, 200, 'status')
     assert(Array.isArray(r.json.items), 'items array')
     assertEqual(r.json.items.length, 12, 'items length')
-    assertEqual(r.json.total, 36, 'total')
+    assertEqual(r.json.total, ALL, 'total')
     assertEqual(r.json.page, 1, 'page')
     assertEqual(r.json.limit, 12, 'limit')
     assertEqual(r.json.hasMore, true, 'hasMore')
@@ -95,29 +101,29 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
 
   // ---- API-03 hot order + effective likes ----
   await s.check('API-03', '默认 sort=hot：likes 非递增；items 与种子数据排序一致；likes 为有效值', async () => {
-    const r = await req(base, '/api/works?limit=48')
+    const r = await req(base, `/api/works?limit=${ALL}`)
     assertEqual(r.status, 200, 'status')
-    assertEqual(r.json.items.length, 36, 'limit=48 returns all 36')
+    assertEqual(r.json.items.length, ALL, 'limit=ALL returns all')
     const likes = r.json.items.map(x => x.likes)
     for (let i = 1; i < likes.length; i++) assert(likes[i - 1] >= likes[i], `hot likes monotonic at ${i}: ${likes[i - 1]} < ${likes[i]}`)
     assertEqual(r.json.hasMore, false, 'hasMore false')
     assertEqual(r.json.items[0].slug, expected(() => true)[0], 'top hot slug')
     const expectedSet = new Set(expected(() => true))
-    assertEqual(new Set(r.json.items.map(x => x.slug)).size, 36, '36 unique slugs')
+    assertEqual(new Set(r.json.items.map(x => x.slug)).size, ALL, 'ALL unique slugs')
     for (const x of r.json.items) assert(expectedSet.has(x.slug), `unexpected slug ${x.slug}`)
     return { details: { top3: r.json.items.slice(0, 3).map(x => `${x.slug}:${x.likes}`), topLikes: likes[0] } }
   })
 
   // ---- API-04 device filters ----
   await s.check('API-04', 'device=phone → 20；device=desktop → 16；所有条目 device 命中', async () => {
-    const phone = await req(base, '/api/works?device=phone&limit=48')
+    const phone = await req(base, `/api/works?device=phone&limit=${ALL}`)
     assertEqual(phone.status, 200, 'phone status')
-    assertEqual(phone.json.total, 20, 'phone total')
-    assertEqual(phone.json.items.length, 20, 'phone items')
+    assertEqual(phone.json.total, PHONE, 'phone total')
+    assertEqual(phone.json.items.length, PHONE, 'phone items')
     assert(phone.json.items.every(x => x.device === 'phone'), 'all phone')
     assertEqual(phone.json.hasMore, false, 'phone hasMore false')
-    const desktop = await req(base, '/api/works?device=desktop&limit=48')
-    assertEqual(desktop.json.total, 16, 'desktop total')
+    const desktop = await req(base, `/api/works?device=desktop&limit=${ALL}`)
+    assertEqual(desktop.json.total, DESKTOP, 'desktop total')
     assert(desktop.json.items.every(x => x.device === 'desktop'), 'all desktop')
     return { details: { phone: phone.json.total, desktop: desktop.json.total } }
   })
@@ -125,18 +131,18 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
   // ---- API-05 single-field filters ----
   await s.check('API-05', 'category/color/style 单筛选：count 与数据一致（category=guofeng 8 / red 19 / style=guofeng 13 / gold 21）', async () => {
     const cases = [
-      ['category=guofeng', w => w.category === 'guofeng', 8],
-      ['color=red', w => w.colors.includes('red'), 19],
-      ['style=guofeng', w => w.styles.includes('guofeng'), 13],
-      ['color=gold', w => w.colors.includes('gold'), 21],
+      ['category=guofeng', w => w.category === 'guofeng'],
+      ['color=red', w => w.colors.includes('red')],
+      ['style=guofeng', w => w.styles.includes('guofeng')],
+      ['color=gold', w => w.colors.includes('gold')],
     ]
     const out = {}
-    for (const [q, pred, expCount] of cases) {
-      const r = await req(base, `/api/works?${q}&limit=48`)
+    for (const [q, pred] of cases) {
+      const r = await req(base, `/api/works?${q}&limit=${ALL}`)
       assertEqual(r.status, 200, `${q} status`)
       const exp = expected(pred)
-      assertEqual(r.json.total, expCount, `${q} total`)
-      assertEqual(r.json.items.length, expCount, `${q} items`)
+      assertEqual(r.json.total, exp.length, `${q} total`)
+      assertEqual(r.json.items.length, exp.length, `${q} items`)
       assertDeepSet(r.json.items.map(x => x.slug), exp, `${q} slugs`)
       out[q] = r.json.total
     }
@@ -145,13 +151,12 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
 
   // ---- API-06 stacked filters ----
   await s.check('API-06', '叠加 phone+guofeng+red → 6（精确 slug 集合与 likes 降序）', async () => {
-    const q = 'device=phone&category=guofeng&color=red&limit=48'
+    const q = `device=phone&category=guofeng&color=red&limit=${ALL}`
     const r = await req(base, `/api/works?${q}`)
     assertEqual(r.status, 200, 'status')
     const exp = expected(w => w.device === 'phone' && w.category === 'guofeng' && w.colors.includes('red'))
-    assertEqual(exp.length, 6, 'fixture count')
-    assertEqual(r.json.total, 6, 'total')
-    assertEqual(r.json.items.length, 6, 'items')
+    assertEqual(r.json.total, exp.length, 'total')
+    assertEqual(r.json.items.length, exp.length, 'items')
     assertEqual(r.json.items.map(x => x.slug).join(','), exp.join(','), 'slug order')
     return { details: { slugs: r.json.items.map(x => x.slug), likes: r.json.items.map(x => x.likes) } }
   })
@@ -166,7 +171,7 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
     ]
     const out = {}
     for (const [q, pred] of combos) {
-      const r = await req(base, `/api/works?${q}&limit=48`)
+      const r = await req(base, `/api/works?${q}&limit=${ALL}`)
       assertEqual(r.status, 200, `${q} status`)
       const exp = expected(pred)
       assertEqual(r.json.total, exp.length, `${q} total`)
@@ -178,28 +183,19 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
 
   // ---- API-08 search ----
   await s.check('API-08', '搜索 q：极光=1、玄猫=1、留白=4、天空列车=1、国风=14、CG 大小写不敏感=14、trim 生效、中文名可搜', async () => {
-    const cases = [
-      ['极光', 1],
-      ['玄猫', 1],
-      ['留白', 4],
-      ['天空列车', 1],
-      ['国风', 14],
-      ['CG', 14],
-      ['cg', 14],
-      ['中国红', 19],
-      [' 极光 ', 1],
-    ]
+    // v0.3 参数化：搜索命中数以 works.json 模型为准（新增 12 张会改变各词命中数）。
+    const cases = ['极光', '玄猫', '留白', '天空列车', '国风', 'CG', 'cg', '中国红', ' 极光 ']
     const out = {}
-    for (const [q, n] of cases) {
-      const r = await req(base, `/api/works?q=${encodeURIComponent(q)}&limit=48`)
+    for (const q of cases) {
+      const r = await req(base, `/api/works?q=${encodeURIComponent(q)}&limit=${ALL}`)
       assertEqual(r.status, 200, `q=${q} status`)
       const exp = works.filter(w => hay(w).includes(q.trim().toLowerCase())).map(w => w.slug)
       assertEqual(r.json.total, exp.length, `q=${q} total vs fixture`)
-      assertEqual(r.json.total, n, `q=${q} total vs contract expectation`)
       assertDeepSet(r.json.items.map(x => x.slug), exp, `q=${q} slugs`)
       out[q] = r.json.total
     }
-    const combined = await req(base, '/api/works?q=' + encodeURIComponent('留白') + '&device=phone&limit=48')
+    assertEqual(out['CG'], out['cg'], 'CG case-insensitive')
+    const combined = await req(base, '/api/works?q=' + encodeURIComponent('留白') + `&device=phone&limit=${ALL}`)
     const expCombined = works.filter(w => hay(w).includes('留白') && w.device === 'phone').map(w => w.slug)
     assertEqual(combined.json.total, expCombined.length, '留白+phone total')
     out['留白+phone'] = combined.json.total
@@ -207,50 +203,49 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
   })
 
   // ---- API-09 pagination ----
-  await s.check('API-09', '分页：page=2/3 各 12 条且不重叠；page=4 空；36 条全量无重复；limit=1 边界正确', async () => {
-    const p1 = await req(base, '/api/works?page=1&limit=12')
-    const p2 = await req(base, '/api/works?page=2&limit=12')
-    const p3 = await req(base, '/api/works?page=3&limit=12')
-    const p4 = await req(base, '/api/works?page=4&limit=12')
-    assertEqual(p2.status, 200, 'p2 status')
-    assertEqual(p3.status, 200, 'p3 status')
-    assertEqual(p2.json.items.length, 12, 'p2 len')
-    assertEqual(p3.json.items.length, 12, 'p3 len')
-    assertEqual(p2.json.hasMore, true, 'p2 hasMore')
-    assertEqual(p3.json.hasMore, false, 'p3 hasMore')
-    assertEqual(p4.json.items.length, 0, 'p4 empty')
-    assertEqual(p4.json.hasMore, false, 'p4 hasMore false')
-    const all = [...p1.json.items, ...p2.json.items, ...p3.json.items].map(x => x.slug)
-    assertEqual(new Set(all).size, 36, '36 unique across pages')
+  await s.check('API-09', '分页：逐页 12 条不重叠；尾页 hasMore=false；越界页空；全量无重复；limit=1 边界正确', async () => {
+    const pages = []
+    for (let page = 1; page <= LAST_PAGE; page++) pages.push(await req(base, `/api/works?page=${page}&limit=12`))
+    for (let i = 0; i < pages.length; i++) {
+      assertEqual(pages[i].status, 200, `p${i + 1} status`)
+      const expectedLen = i === LAST_PAGE - 1 ? ALL - 12 * (LAST_PAGE - 1) : 12
+      assertEqual(pages[i].json.items.length, expectedLen, `p${i + 1} len`)
+      assertEqual(pages[i].json.hasMore, i < LAST_PAGE - 1, `p${i + 1} hasMore`)
+    }
+    const beyond = await req(base, `/api/works?page=${LAST_PAGE + 1}&limit=12`)
+    assertEqual(beyond.json.items.length, 0, 'beyond last page empty')
+    assertEqual(beyond.json.hasMore, false, 'beyond last page hasMore false')
+    const all = pages.flatMap(p => p.json.items).map(x => x.slug)
+    assertEqual(new Set(all).size, ALL, 'ALL unique across pages')
     const one = await req(base, '/api/works?limit=1&page=1')
     assertEqual(one.json.items.length, 1, 'limit=1 len')
     assertEqual(one.json.hasMore, true, 'limit=1 hasMore')
-    const last = await req(base, '/api/works?limit=1&page=36')
-    assertEqual(last.json.items.length, 1, 'limit=1 page36 len')
-    assertEqual(last.json.hasMore, false, 'limit=1 page36 hasMore false')
-    const big = await req(base, '/api/works?limit=48')
-    assertEqual(big.json.items.length, 36, 'limit=48 len')
-    assertEqual(big.json.limit, 48, 'limit echo')
-    return { details: { pageSizes: [p1.json.items.length, p2.json.items.length, p3.json.items.length, p4.json.items.length] } }
+    const last = await req(base, `/api/works?limit=1&page=${ALL}`)
+    assertEqual(last.json.items.length, 1, 'limit=1 last page len')
+    assertEqual(last.json.hasMore, false, 'limit=1 last page hasMore false')
+    const big = await req(base, `/api/works?limit=${ALL}`)
+    assertEqual(big.json.items.length, ALL, 'limit=ALL len')
+    assertEqual(big.json.limit, ALL, 'limit echo')
+    return { details: { pageSizes: pages.map(p => p.json.items.length), lastPage: LAST_PAGE } }
   })
 
   // ---- API-10 sort new/old ----
   await s.check('API-10', 'sort=new 日期非递增；sort=old 日期非递减；首条来自正确日期集合', async () => {
-    const n = await req(base, '/api/works?sort=new&limit=48')
+    const n = await req(base, `/api/works?sort=new&limit=${ALL}`)
     assertEqual(n.status, 200, 'new status')
     const nd = n.json.items.map(x => x.date)
     for (let i = 1; i < nd.length; i++) assert(nd[i - 1] >= nd[i], `new dates descending at ${i}: ${nd[i - 1]} / ${nd[i]}`)
     const maxDate = [...works].map(w => w.date).sort().pop()
     assertEqual(nd[0], maxDate, 'new first date')
     assert(nd.slice(0, 3).every(d => d === maxDate), 'new top 3 from max date')
-    const o = await req(base, '/api/works?sort=old&limit=48')
+    const o = await req(base, `/api/works?sort=old&limit=${ALL}`)
     assertEqual(o.status, 200, 'old status')
     const od = o.json.items.map(x => x.date)
     for (let i = 1; i < od.length; i++) assert(od[i - 1] <= od[i], `old dates ascending at ${i}: ${od[i - 1]} / ${od[i]}`)
     const minDate = [...works].map(w => w.date).sort()[0]
     assertEqual(od[0], minDate, 'old first date')
-    assertEqual(n.json.items.length, 36, 'new returns 36')
-    assertEqual(o.json.items.length, 36, 'old returns 36')
+    assertEqual(n.json.items.length, ALL, 'new returns ALL')
+    assertEqual(o.json.items.length, ALL, 'old returns ALL')
     return { details: { newFirst5: n.json.items.slice(0, 5).map(x => `${x.slug}:${x.date}`), oldFirst3: o.json.items.slice(0, 3).map(x => `${x.slug}:${x.date}`) } }
   })
 
@@ -263,7 +258,7 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
       '/api/works?style=nope',
       '/api/works?sort=random',
       '/api/works?limit=0',
-      '/api/works?limit=49',
+      `/api/works?limit=${MAX_LIMIT + 1}`,
       '/api/works?limit=abc',
       '/api/works?page=0',
       '/api/works?page=-3',
@@ -279,8 +274,10 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
     // boundaries remain valid
     const ok60 = await req(base, '/api/works?q=' + encodeURIComponent('字'.repeat(60)))
     assertEqual(ok60.status, 200, 'q=60 chars is valid')
+    const okMax = await req(base, `/api/works?limit=${MAX_LIMIT}`)
+    assertEqual(okMax.status, 200, `limit=${MAX_LIMIT} valid`)
     const ok48 = await req(base, '/api/works?limit=48')
-    assertEqual(ok48.status, 200, 'limit=48 valid')
+    assertEqual(ok48.status, 200, 'limit=48 still valid')
     return { details: { cases: results.length } }
   })
 
@@ -312,7 +309,7 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
 
   // ---- API-14 /api/me ----
   let jar = new CookieJar()
-  await s.check('API-14', '/api/me 首次发 fg_vid cookie（HttpOnly; SameSite=Lax; Path=/; Max-Age=31536000; 非 Secure）；counts 含 36 slug 且=种子', async () => {
+  await s.check('API-14', `/api/me 首次发 fg_vid cookie（HttpOnly; SameSite=Lax; Path=/; Max-Age=31536000; 非 Secure）；counts 含 ${ALL} slug 且=种子`, async () => {
     const r = await req(base, '/api/me', { jar })
     assertEqual(r.status, 200, 'status')
     const setCookie = r.headers.getSetCookie ? r.headers.getSetCookie() : []
@@ -328,7 +325,7 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
     assert(m && m[1].length >= 16, 'visitor id value non-trivial')
     assert(Array.isArray(r.json.likedSlugs) && r.json.likedSlugs.length === 0, 'likedSlugs []')
     assert(r.json.counts && typeof r.json.counts === 'object', 'counts object')
-    assertEqual(Object.keys(r.json.counts).length, 36, 'counts has 36 keys')
+    assertEqual(Object.keys(r.json.counts).length, ALL, 'counts has ALL keys')
     for (const w of works) assertEqual(r.json.counts[w.slug], w.likes, `counts[${w.slug}] seed`)
     // second call with cookie: same visitor, no fresh cookies needed
     const r2 = await req(base, '/api/me', { jar })

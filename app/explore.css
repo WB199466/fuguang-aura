@@ -1479,3 +1479,274 @@ html:has(.wallpaper-page) { scroll-padding-top: 86px; }
   .fg-explore .ticker-track { animation: none !important; }
   .fg-explore .ticker-group[aria-hidden="true"] { display: none; }
 }
+
+/* =========================================================
+   TODAY THEME · 「浮光宇宙-今日主题」+ /daily 归档
+   ========================================================= */
+.fg-explore .today-theme { padding-top: clamp(56px, 6.5vw, 96px); }
+.fg-explore .today-head { align-items: start; }
+.fg-explore .today-title {
+  margin-top: 14px; font-family: var(--serif); font-weight: 700;
+  font-size: clamp(32px, 3.9vw, 56px); line-height: 1.2; letter-spacing: .012em; color: var(--ivory);
+}
+.fg-explore .today-title em {
+  display: inline-block; font-style: normal; color: var(--gold-300); font-weight: 600;
+  background: linear-gradient(180deg, transparent 74%, rgba(200, 36, 42, .38) 74%, rgba(200, 36, 42, .38) 92%, transparent 92%);
+}
+.fg-explore .today-head-side { min-width: 0; }
+.fg-explore .today-date-chip, .fg-explore .today-fallback {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: .12em; line-height: 1.6;
+}
+.fg-explore .today-date-chip { color: var(--gold-300); }
+.fg-explore .today-date-chip time { color: var(--ivory); }
+.fg-explore .today-fallback {
+  padding: 5px 10px; border: 1px solid rgba(235, 201, 138, .4); color: var(--gold-200);
+  background: rgba(235, 201, 138, .06);
+}
+.fg-explore .today-fallback time { color: var(--ivory); }
+.fg-explore .today-intro { margin-top: 12px; color: var(--text-soft); font-size: 13.5px; line-height: 1.95; }
+.fg-explore .today-archive-link { margin-top: 14px; }
+
+.fg-explore .today-brief {
+  display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  gap: clamp(16px, 2vw, 26px); align-items: stretch;
+}
+.fg-explore .today-almanac {
+  position: relative; overflow: hidden;
+  padding: clamp(22px, 2.6vw, 36px);
+  color: #2b1512;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(178, 34, 34, .16), transparent 55%),
+    linear-gradient(155deg, #F7EDDC 0%, #EFDEC6 58%, #E7D1B2 100%);
+  border: 1px solid rgba(90, 42, 28, .35);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+}
+.fg-explore .today-almanac::before {
+  content: "宜"; position: absolute; right: -12px; bottom: -30px;
+  font-family: var(--serif); font-size: clamp(120px, 15vw, 220px); line-height: 1;
+  color: rgba(160, 24, 24, .07); pointer-events: none;
+}
+.fg-explore .today-almanac-kicker {
+  position: relative; display: flex; align-items: center; gap: 8px;
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase;
+  color: #8a3a2c;
+}
+.fg-explore .today-almanac-kicker span { opacity: .45; }
+.fg-explore .today-solar {
+  position: relative; margin-top: 14px; font-family: var(--serif); font-weight: 700;
+  font-size: clamp(32px, 3.6vw, 50px); line-height: 1.15; letter-spacing: .02em;
+}
+.fg-explore .today-lunar {
+  margin-top: 8px; font-family: var(--serif); font-weight: 600; font-size: 17px; letter-spacing: .06em;
+  color: #6c2c22;
+}
+.fg-explore .today-card-text {
+  position: relative; max-width: 26em; margin-top: 16px; font-family: var(--serif);
+  font-size: clamp(16px, 1.5vw, 19px); line-height: 1.95; color: #331a15;
+}
+.fg-explore .today-almanac-more { position: relative; margin-top: 14px; }
+.fg-explore .today-almanac-more summary {
+  display: inline-block; cursor: pointer; min-height: 32px; padding: 5px 2px;
+  font-size: 12px; letter-spacing: .04em; color: #8a2a20;
+  text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px;
+}
+.fg-explore .today-yiji { display: grid; gap: 10px; margin-top: 10px; }
+.fg-explore .today-yiji > div { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; }
+.fg-explore .today-yiji dt {
+  display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px;
+  font-family: var(--serif); font-weight: 700; font-size: 14px; color: #F7EDDC; background: #8f1d1d;
+}
+.fg-explore .today-yiji > div + div dt { background: #5a2a22; }
+.fg-explore .today-yiji dd { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 0; }
+.fg-explore .today-yiji dd span {
+  padding: 3px 8px; border: 1px solid rgba(90, 42, 28, .28); font-size: 12px; line-height: 1.5;
+  color: #3a1d17; background: rgba(255, 250, 240, .42);
+}
+.fg-explore .today-source { position: relative; margin-top: 12px; font-size: 10.5px; line-height: 1.6; color: rgba(60, 28, 22, .58); letter-spacing: .02em; }
+
+.fg-explore .today-poem {
+  position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center;
+  padding: clamp(22px, 2.8vw, 40px);
+  background:
+    radial-gradient(90% 80% at 100% 100%, rgba(180, 30, 36, .16), transparent 60%),
+    linear-gradient(160deg, #1b0d0d 0%, #140a0b 62%, #0c0606 100%);
+  border: 1px solid var(--line);
+}
+.fg-explore .today-poem::before {
+  content: "詩"; position: absolute; right: 14px; top: 4px;
+  font-family: var(--serif); font-size: clamp(110px, 12vw, 180px); line-height: 1;
+  color: rgba(235, 201, 138, .05); pointer-events: none;
+}
+.fg-explore .today-poem .today-almanac-kicker { color: var(--gold-400); }
+.fg-explore .today-poem-line { position: relative; margin: 0; }
+.fg-explore .today-poem-line + .today-poem-line { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line-soft); }
+.fg-explore .today-poem-line blockquote { margin: 0; }
+.fg-explore .today-poem-line blockquote p {
+  font-family: var(--serif); font-weight: 600; font-size: clamp(19px, 2vw, 27px);
+  line-height: 1.75; letter-spacing: .05em; color: var(--ivory);
+}
+.fg-explore .today-poem-line figcaption {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 8px;
+  font-size: 12px; color: var(--muted); line-height: 1.7;
+}
+.fg-explore .today-poem-line cite { font-style: normal; color: var(--gold-200); }
+.fg-explore .today-poem-empty { color: var(--muted); font-size: 13px; }
+
+/* 无黄历/诗词来源时：两张「今日上新」说明卡（2026-12-18 起双轨制：12 原创 + 20 参考二创） */
+.fg-explore .today-tracks {
+  display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  gap: clamp(16px, 2vw, 26px); align-items: stretch;
+}
+.fg-explore .today-track {
+  position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start;
+  gap: 8px; padding: clamp(22px, 2.6vw, 36px); border: 1px solid var(--line);
+}
+.fg-explore .today-track::before {
+  content: "新"; position: absolute; right: -12px; bottom: -30px;
+  font-family: var(--serif); font-size: clamp(120px, 15vw, 220px); line-height: 1;
+  color: rgba(160, 24, 24, .07); pointer-events: none;
+}
+.fg-explore .today-track--originals {
+  color: #2b1512;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(178, 34, 34, .16), transparent 55%),
+    linear-gradient(155deg, #F7EDDC 0%, #EFDEC6 58%, #E7D1B2 100%);
+  border-color: rgba(90, 42, 28, .35);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .35);
+}
+.fg-explore .today-track--originals .today-almanac-kicker { color: #8a3a2c; }
+.fg-explore .today-track--originals .today-track-desc { color: rgba(43, 21, 18, .74); }
+.fg-explore .today-track--originals .text-link { color: #7c2019; border-color: rgba(124, 32, 25, .4); }
+.fg-explore .today-track--reference-edits {
+  background:
+    radial-gradient(90% 80% at 100% 100%, rgba(180, 30, 36, .16), transparent 60%),
+    linear-gradient(160deg, #1b0d0d 0%, #140a0b 62%, #0c0606 100%);
+}
+.fg-explore .today-track--reference-edits::before {
+  content: "藏"; color: rgba(235, 201, 138, .05);
+}
+.fg-explore .today-track--reference-edits .today-almanac-kicker { color: var(--gold-400); }
+.fg-explore .today-track--reference-edits .today-track-desc { color: var(--text-soft); }
+.fg-explore .today-track .today-almanac-kicker { position: relative; }
+.fg-explore .today-track-count {
+  position: relative; font-family: var(--serif); font-weight: 600;
+  font-size: clamp(46px, 4.6vw, 64px); line-height: 1.05; letter-spacing: .02em;
+}
+.fg-explore .today-track-count small {
+  margin-left: 6px; font-family: var(--mono); font-size: 11px; font-weight: 500;
+  letter-spacing: .12em; opacity: .6;
+}
+.fg-explore .today-track-title {
+  position: relative; font-family: var(--serif); font-weight: 600;
+  font-size: clamp(20px, 2vw, 28px); letter-spacing: .04em; line-height: 1.4; color: inherit;
+}
+.fg-explore .today-track-desc {
+  position: relative; max-width: 48ch; font-size: 13px; line-height: 1.9;
+}
+.fg-explore .today-track-link { position: relative; margin-top: auto; }
+
+.fg-explore .today-works-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px;
+  margin: clamp(30px, 3.4vw, 46px) 0 16px;
+}
+.fg-explore .today-works-head h3 {
+  font-family: var(--serif); font-weight: 600; font-size: clamp(18px, 1.7vw, 23px);
+  letter-spacing: .04em; color: var(--ivory);
+}
+.fg-explore .today-works-head p { font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; color: var(--muted); }
+.fg-explore .today-works {
+  list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1.2vw, 18px);
+}
+.fg-explore .today-work { display: block; position: relative; }
+.fg-explore .today-work-media {
+  position: relative; display: block; aspect-ratio: 9 / 16; overflow: hidden;
+  background: var(--ink-1); border: 1px solid var(--line-soft);
+  transition: border-color .3s, transform .35s var(--ease-out), box-shadow .35s;
+}
+.fg-explore .today-work-media img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform .6s var(--ease-out), filter .4s;
+}
+.fg-explore .today-work-no {
+  position: absolute; left: 10px; top: 10px; padding: 3px 7px;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .12em; color: var(--ivory);
+  background: rgba(8, 4, 5, .62); border: 1px solid rgba(244, 233, 218, .18);
+  backdrop-filter: blur(4px);
+}
+.fg-explore .today-work:hover .today-work-media,
+.fg-explore .today-work:focus-visible .today-work-media {
+  border-color: var(--gold-300); transform: translateY(-3px);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, .45);
+}
+.fg-explore .today-work:hover .today-work-media img { transform: scale(1.035); filter: brightness(1.05); }
+.fg-explore .today-work-body { display: flex; flex-direction: column; gap: 3px; padding: 9px 2px 0; }
+.fg-explore .today-work-body strong { font-family: var(--serif); font-weight: 600; font-size: 15px; letter-spacing: .05em; color: var(--ivory); }
+.fg-explore .today-work-body small { font-size: 11.5px; line-height: 1.6; color: var(--muted); }
+.fg-explore .today-warn { margin-top: 12px; color: #ffb4a8; font-size: 12.5px; }
+
+/* /daily 归档 + /daily/[date] */
+.fg-explore .daily-main { padding-bottom: clamp(48px, 6vw, 88px); }
+.fg-explore .daily-main > .wrap:first-child, .fg-explore .daily-crumbs-wrap { padding-top: clamp(36px, 4.5vw, 64px); }
+.fg-explore .daily-h1 {
+  margin-top: 14px; font-family: var(--serif); font-weight: 700;
+  font-size: clamp(32px, 3.9vw, 56px); line-height: 1.2; letter-spacing: .012em; color: var(--ivory);
+}
+.fg-explore .daily-h1 em { font-style: normal; color: var(--gold-300); font-weight: 600; }
+.fg-explore .daily-lead { max-width: 44em; margin-top: 14px; color: var(--text-soft); font-size: 13.5px; line-height: 1.95; }
+.fg-explore .daily-empty {
+  margin-top: clamp(28px, 3.4vw, 44px); padding: clamp(24px, 3vw, 40px);
+  border: 1px dashed var(--line-strong); background: rgba(255, 240, 220, .02);
+  display: flex; flex-direction: column; align-items: flex-start; gap: 12px;
+  color: var(--text-soft); font-size: 13.5px; line-height: 1.9;
+}
+.fg-explore .daily-empty-title { font-family: var(--serif); font-size: clamp(22px, 2.2vw, 30px); color: var(--ivory); }
+.fg-explore .daily-list { list-style: none; margin: clamp(28px, 3.4vw, 44px) 0 0; padding: 0; display: grid; gap: 12px; }
+.fg-explore .daily-item {
+  display: grid; grid-template-columns: 150px minmax(0, 1fr) 168px 24px; align-items: center; gap: 16px;
+  padding: 16px 18px; border: 1px solid var(--line-soft); background: rgba(255, 240, 220, .02);
+  transition: border-color .25s, background .25s;
+}
+.fg-explore .daily-item:hover { border-color: var(--gold-300); background: rgba(235, 201, 138, .05); }
+.fg-explore .daily-item-when { display: flex; flex-direction: column; gap: 4px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; color: var(--muted); }
+.fg-explore .daily-item-when time { color: var(--gold-200); font-size: 13px; }
+.fg-explore .daily-item-text h2 { font-family: var(--serif); font-size: clamp(20px, 2vw, 28px); font-weight: 600; color: var(--ivory); letter-spacing: .04em; }
+.fg-explore .daily-item-text p { margin-top: 6px; color: var(--text-soft); font-size: 13px; line-height: 1.8; }
+.fg-explore .daily-item-thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+.fg-explore .daily-item-thumbs img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; border: 1px solid var(--line-soft); }
+.fg-explore .daily-item-go { font-family: var(--mono); color: var(--gold-300); font-size: 16px; }
+.fg-explore .daily-crumbs-wrap { padding-bottom: 0; }
+.fg-explore .daily-crumbs-wrap .wp-crumbs { padding-bottom: 0; }
+.fg-explore .daily-main .today-theme { padding-top: clamp(20px, 2.4vw, 34px); }
+.fg-explore .daily-pager {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px;
+  padding-top: 8px;
+}
+.fg-explore .daily-pager-links { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+
+@media (max-width: 1024px) {
+  .fg-explore .today-works { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fg-explore .daily-item { grid-template-columns: 130px minmax(0, 1fr) 136px 20px; }
+}
+@media (max-width: 900px) {
+  .fg-explore .today-brief { grid-template-columns: 1fr; }
+  .fg-explore .today-tracks { grid-template-columns: 1fr; }
+  .fg-explore .daily-item { grid-template-columns: minmax(0, 1fr) 120px 20px; }
+  .fg-explore .daily-item-when { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 10px; }
+  .fg-explore .daily-item-text { grid-column: 1; }
+}
+@media (max-width: 640px) {
+  .fg-explore .today-theme { padding-top: 48px; }
+  .fg-explore .today-head { gap: 14px; margin-bottom: 24px; }
+  .fg-explore .today-title { font-size: clamp(28px, 8vw, 40px); }
+  .fg-explore .today-intro { font-size: 12.5px; line-height: 1.85; }
+  .fg-explore .today-works { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .fg-explore .today-work-body strong { font-size: 14px; }
+  .fg-explore .today-work-body small { font-size: 11px; }
+  .fg-explore .today-works-head { margin-top: 26px; }
+  .fg-explore .today-works-head p { display: none; }
+  .fg-explore .daily-item { grid-template-columns: minmax(0, 1fr) 20px; padding: 14px; gap: 10px; }
+  .fg-explore .daily-item-thumbs { display: none; }
+  .fg-explore .daily-item-go { grid-column: 2; grid-row: 2; }
+}

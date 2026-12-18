@@ -1,6 +1,6 @@
 'use client'
 
-import { categories, featuredWorks } from '@/lib/fuguang/data'
+import { categories, featuredWorks, works } from '@/lib/fuguang/data'
 import type { Work } from '@/lib/fuguang/types'
 import type { MouseEvent } from 'react'
 
@@ -18,7 +18,7 @@ function deviceLabel(work: Work): string {
 }
 
 /**
- * 01 今日精选：编辑从 36 张里挑出的本周门面。
+ * 01 今日精选：编辑从全部馆藏里挑出的本周门面。
  * 链接指向 SSR 详情页；普通左键点击时由本站拦截并打开详情弹层。
  */
 export function Featured({ onOpen, onOpenSubmit }: FeaturedProps) {
@@ -78,7 +78,7 @@ export function Featured({ onOpen, onOpenSubmit }: FeaturedProps) {
             </h2>
           </div>
           <p className="section-lead">
-            编辑从 36 张里挑出的本周门面。每一张都标了真实设备比例：横着的是电脑壁纸，竖着的是手机壁纸，点开就能看大图和规格。
+            编辑从 {works.length} 张里挑出的本周门面。每一张都标了真实设备比例：横着的是电脑壁纸，竖着的是手机壁纸，点开就能看大图和规格。
           </p>
         </header>
 

@@ -144,6 +144,15 @@ const statusText = (input, shown) => {
   return isActive(input) ? `筛选出 ${n} 张 · 已显示 ${shown} 张` : `显示 ${shown} / ${n} 张`
 }
 
+/* v0.3 参数化：数量以 works.json 为准（36→48，手机 20→32，电脑 16→16），不再写死旧基线。 */
+const N_ALL = WORKS.length
+const N_PHONE = WORKS.filter((w) => w.device === 'phone').length
+const N_DESKTOP = WORKS.filter((w) => w.device === 'desktop').length
+const N_GUOFENG = WORKS.filter((w) => w.category === 'guofeng').length
+const N_GUOFENG_PHONE = WORKS.filter((w) => w.category === 'guofeng' && w.device === 'phone').length
+const N_STACK = WORKS.filter((w) => w.category === 'guofeng' && w.device === 'phone' && w.colors.includes('red')).length
+const N_STACK_STYLE = WORKS.filter((w) => w.category === 'guofeng' && w.device === 'phone' && w.colors.includes('red') && w.styles.includes('guofeng')).length
+
 const sameObj = (a, b) => {
   const ka = Object.keys(a || {})
   const kb = Object.keys(b || {})
@@ -378,6 +387,18 @@ async function expectCardsLength(page, n, label) {
   )
 }
 
+/** v0.3：每次「加载更多」只追加 12 张；数量 >24 时（手机 32 / 全量 48）需循环点到 n。 */
+async function loadMoreUntil(page, n, label) {
+  let st = await galleryState(page)
+  let guard = 0
+  while (st.cards.length < n && guard++ < 12) {
+    const before = st.cards.length
+    await page.locator('#loadMore').click()
+    st = await expectCardsLength(page, Math.min(n, before + 12), label)
+  }
+  return st
+}
+
 /* -------------------------------------------------------------------------- */
 /*                  详情 / 投稿 / 焦点 / 计数 读数（EX-10 起）                 */
 /* -------------------------------------------------------------------------- */
@@ -584,7 +605,7 @@ function assertDialogWork(d, w, seq, label, opts = {}) {
 export async function runExploreSuite(ctx) {
   const s = new Suite(
     'explore',
-    '首页 /explore：8 品类 / 36 作品 / 初始 12 / 手机 20 / 叠加 6 / 搜索 / 空态 / 排序 / 加载更多 / 详情 / 喜欢 / 下载 / 投稿 / 深链 / 移动菜单 / 无 console 错误',
+    `首页 /explore：8 品类 / ${N_ALL} 作品 / 初始 12 / 手机 ${N_PHONE} / 叠加 6 / 搜索 / 空态 / 排序 / 加载更多 / 详情 / 喜欢 / 下载 / 投稿 / 深链 / 移动菜单 / 无 console 错误`,
   )
   BASE = ctx.base
   DATA_DIR = ctx.dataDir || ''
@@ -637,7 +658,7 @@ export async function runExploreSuite(ctx) {
       assert(noJsInfo.h1.includes('每一屏') && noJsInfo.h1.includes('一眼惊艳'), `无 JS 时 h1 应可读：${noJsInfo.h1}`)
       assertEqual(noJsInfo.cards, 12, '无 JS 时首屏卡片数')
       assertEqual(noJsInfo.cats, 8, '无 JS 时品类卡数')
-      assert(noJsInfo.status.includes('12') && noJsInfo.status.includes('36'), `无 JS 时状态条应可读：${noJsInfo.status}`)
+      assert(noJsInfo.status.includes('12') && noJsInfo.status.includes(String(N_ALL)), `无 JS 时状态条应可读：${noJsInfo.status}`)
       assert(noJsInfo.featured >= 3, `无 JS 时精选入口数应 ≥3：${noJsInfo.featured}`)
       assert(noJsInfo.rank >= 6, `无 JS 时榜单行数应 ≥6：${noJsInfo.rank}`)
       assert(noJsInfo.bodyText > 500, '无 JS 时页面正文应非空')
@@ -710,9 +731,9 @@ export async function runExploreSuite(ctx) {
         const tabAll = d.deviceTabs.find((t) => t.device === 'all')
         const tabPhone = d.deviceTabs.find((t) => t.device === 'phone')
         const tabDesk = d.deviceTabs.find((t) => t.device === 'desktop')
-        assert(tabAll.text.includes('36'), `全部 tab 应显示 36：${tabAll.text}`)
-        assert(tabPhone.text.includes('20'), `手机 tab 应显示 20：${tabPhone.text}`)
-        assert(tabDesk.text.includes('16'), `电脑 tab 应显示 16：${tabDesk.text}`)
+        assert(tabAll.text.includes(String(N_ALL)), `全部 tab 应显示 ${N_ALL}：${tabAll.text}`)
+        assert(tabPhone.text.includes(String(N_PHONE)), `手机 tab 应显示 ${N_PHONE}：${tabPhone.text}`)
+        assert(tabDesk.text.includes(String(N_DESKTOP)), `电脑 tab 应显示 ${N_DESKTOP}：${tabDesk.text}`)
         assertEqual(tabAll.pressed, 'true', '默认应选中「全部」设备 tab')
         assert(tabPhone.text.includes('手机'), `手机 tab 文案应含手机：${tabPhone.text}`)
         assert(tabDesk.text.includes('电脑'), `电脑 tab 文案应含电脑：${tabDesk.text}`)
@@ -741,7 +762,7 @@ export async function runExploreSuite(ctx) {
         assert(d.heroQuickQueries.length >= 3, 'hero 应有 ≥3 个热门搜索词')
         assertDeepEqual(d.heroDeviceCta.sort(), ['desktop', 'phone'], 'hero 应有手机/电脑两个设备 CTA')
         const statsText = d.statWorks.join(' ')
-        assert(/36/.test(statsText) && /8/.test(statsText), `hero 统计应体现 36 作品 / 8 品类：${statsText}`)
+        assert(statsText.includes(String(N_ALL)) && /8/.test(statsText), `hero 统计应体现 ${N_ALL} 作品 / 8 品类：${statsText}`)
         await shot(page, 'explore-01-desktop-first-screen')
         return { details: { catCards: d.catCards.map((c) => c.id), sortOpts: d.sortOpts, deviceTabs: d.deviceTabs.map((t) => t.text), rankRows: d.rankRows } }
       } finally {
@@ -763,7 +784,7 @@ export async function runExploreSuite(ctx) {
         assertEqual(st.endVisible, false, '未加载完时不应显示 #galleryEnd')
         assertEqual(st.emptyVisible, false, '正常有结果时不应显示空态')
         assertEqual(st.statusVisible, true, '状态条应可见')
-        assertEqual(st.status, '显示 12 / 36 张', '初始状态条文案')
+        assertEqual(st.status, `显示 12 / ${N_ALL} 张`, '初始状态条文案')
         assertEqual(st.sort, 'hot', '默认排序应为 hot')
         assertEqual(st.activeDevice.join(','), 'all', '默认设备筛选应为 all')
         assertEqual(st.search, '', '默认搜索框应为空')
@@ -819,15 +840,13 @@ export async function runExploreSuite(ctx) {
         assertEqual(st.cards.length, 12, '手机筛选首屏仍应 12 张')
         assert(st.cardDevices.every((d) => d === 'phone'), '手机筛选下所有卡 data-device=phone')
         assertEqual(st.loadMoreVisible, true, '手机筛选 20 张时「加载更多」应可见')
-        assert(st.loadMoreText.includes('8') || st.loadMoreText.includes('12 / 20'), `加载更多提示应体现剩余 8 张：${st.loadMoreText}`)
+        assert(st.loadMoreText.includes(String(N_PHONE - 12)) || st.loadMoreText.includes(`12 / ${N_PHONE}`), `加载更多提示应体现剩余 ${N_PHONE - 12} 张：${st.loadMoreText}`)
         // 加载完手机 20 张
-        await page.locator('#loadMore').click()
-        await expectCardsLength(page, 20, 'phone-more')
-        st = await galleryState(page)
-        assertEqual(new Set(st.cards).size, 20, '手机加载完后 20 张应无重复')
+        st = await loadMoreUntil(page, N_PHONE, 'phone-more')
+        assertEqual(new Set(st.cards).size, N_PHONE, '手机加载完后应无重复')
         assert(st.cards.every((slug) => BY_SLUG.get(slug).device === 'phone'), '手机筛选加载更多后仍仅 phone 作品')
         assertDeepEqual(st.cards, model({ device: 'phone' }).map((w) => w.slug), '手机 20 张顺序应等于 hot 排序模型')
-        assertEqual(st.status, statusText({ device: 'phone' }, 20), '手机全部加载后状态条')
+        assertEqual(st.status, statusText({ device: 'phone' }, N_PHONE), '手机全部加载后状态条')
         assertEqual(st.loadMoreVisible, false, '手机 20 张加载完后应隐藏加载更多')
         assertEqual(st.endVisible, true, '手机 20 张加载完后应显示结束态')
         await shot(page, 'explore-03-phone-20-all')
@@ -836,22 +855,20 @@ export async function runExploreSuite(ctx) {
         st = await clickExpect(page, '#deviceTabs button.device-tab[data-device="desktop"]', { device: 'desktop' }, { label: '电脑 tab' })
         assertEqual(st.cards.length, 12, '电脑筛选首屏 12 张')
         assert(st.cardDevices.every((d) => d === 'desktop'), '电脑筛选下所有卡 data-device=desktop')
-        await page.locator('#loadMore').click()
-        await expectCardsLength(page, 16, 'desktop-more')
-        st = await galleryState(page)
+        st = await loadMoreUntil(page, N_DESKTOP, 'desktop-more')
         assertDeepEqual(st.cards, model({ device: 'desktop' }).map((w) => w.slug), '电脑 16 张顺序应等于 hot 模型')
         assert(st.cards.every((slug) => BY_SLUG.get(slug).device === 'desktop'), '电脑筛选下全部为 desktop')
-        assertEqual(st.status, statusText({ device: 'desktop' }, 16), '电脑全部加载后状态条')
+        assertEqual(st.status, statusText({ device: 'desktop' }, N_DESKTOP), '电脑全部加载后状态条')
         assertEqual(st.endVisible, true, '电脑 16 张加载完应显示结束态')
         await shot(page, 'explore-04-desktop-16-all')
 
         // 回全部：36、12 张
         st = await clickExpect(page, '#deviceTabs button.device-tab[data-device="all"]', {}, { label: '全部 tab' })
         assertEqual(st.cards.length, 12, '切回全部后应回到 12 张')
-        assertEqual(parseStatus(st.status).total, 36, '切回全部总数 36')
+        assertEqual(parseStatus(st.status).total, N_ALL, '切回全部总数')
         assertEqual(st.loadMoreVisible, true, '切回全部后应重新显示加载更多')
         assertEqual(st.endVisible, false, '切回全部后结束态应隐藏')
-        return { details: { phone: 20, desktop: 16, all: 36 } }
+        return { details: { phone: N_PHONE, desktop: N_DESKTOP, all: N_ALL } }
       } finally {
         await closeAllPages()
       }
@@ -865,15 +882,15 @@ export async function runExploreSuite(ctx) {
       try {
         await waitFilter(page, {}, { label: '初始' })
         let st = await clickExpect(page, '#categoryChips button.chip[data-value="guofeng"]', { category: 'guofeng' }, { label: '分类 → 国风' })
-        assertEqual(parseStatus(st.status).total, 8, '国风分类应为 8 张')
+        assertEqual(parseStatus(st.status).total, N_GUOFENG, '国风分类数量')
         st = await clickExpect(page, '#deviceTabs button.device-tab[data-device="phone"]', { category: 'guofeng', device: 'phone' }, { label: '国风 + 手机' })
-        assertEqual(parseStatus(st.status).total, 7, '国风 + 手机应为 7 张')
+        assertEqual(parseStatus(st.status).total, N_GUOFENG_PHONE, '国风 + 手机数量')
         st = await clickExpect(page, '#colorChips button.chip[data-value="red"]', { category: 'guofeng', device: 'phone', color: 'red' }, { label: '国风 + 手机 + 红' })
-        assertEqual(parseStatus(st.status).total, 6, '手机 + 国风 + 红 应为 6 张')
-        assertEqual(st.cards.length, 6, '叠加筛选后 6 张全部渲染')
-        assertEqual(st.loadMoreVisible, false, '6 张不足一页时不应显示加载更多')
-        assert(st.status.includes('筛选出 6 张'), `叠加筛选状态条应「筛选出 6 张」：${st.status}`)
-        assertEqual(st.emptyVisible, false, '6 张结果不应显示空态')
+        assertEqual(parseStatus(st.status).total, N_STACK, '手机 + 国风 + 红数量')
+        assertEqual(st.cards.length, N_STACK, '叠加筛选后全部渲染')
+        assertEqual(st.loadMoreVisible, false, '不足一页时不应显示加载更多')
+        assert(st.status.includes(`筛选出 ${N_STACK} 张`), `叠加筛选状态条应「筛选出 ${N_STACK} 张」：${st.status}`)
+        assertEqual(st.emptyVisible, false, '有结果不应显示空态')
         assertDeepEqual(st.params, { category: 'guofeng', device: 'phone', color: 'red' }, 'URL 应同步为 category→device→color')
         assertDeepEqual(st.activeCat.filter((v) => v !== 'all'), ['guofeng'], '分类激活态')
         assertDeepEqual(st.activeColor.filter((v) => v !== 'all'), ['red'], '色系激活态')
@@ -882,7 +899,7 @@ export async function runExploreSuite(ctx) {
 
         // 再加风格 guofeng（国风插画）→ 仍应为 6
         st = await clickExpect(page, '#styleChips button.chip[data-value="guofeng"]', { category: 'guofeng', device: 'phone', color: 'red', style: 'guofeng' }, { label: '再加风格 guofeng' })
-        assertEqual(parseStatus(st.status).total, 6, '手机 + 国风 + 红 + 国风插画 应为 6 张')
+        assertEqual(parseStatus(st.status).total, N_STACK_STYLE, '手机 + 国风 + 红 + 国风插画数量')
         assertDeepEqual(st.params, { category: 'guofeng', device: 'phone', color: 'red', style: 'guofeng' }, 'URL 应含 style')
 
         // 清空筛选
@@ -893,7 +910,7 @@ export async function runExploreSuite(ctx) {
         assertDeepEqual(st.params, {}, '清空后 URL 应无参数')
         assertDeepEqual(st.activeCat.filter((v) => v !== 'all'), [], '清空后无激活分类')
         await shot(page, 'explore-06-after-clear-filters')
-        return { details: { steps: { guofeng: 8, 'guofeng+phone': 7, 'guofeng+phone+red': 6, 'guofeng+phone+red+style=guofeng': 6 } } }
+        return { details: { steps: { guofeng: N_GUOFENG, 'guofeng+phone': N_GUOFENG_PHONE, 'guofeng+phone+red': N_STACK, 'guofeng+phone+red+style=guofeng': N_STACK_STYLE } } }
       } finally {
         await closeAllPages()
       }
@@ -919,25 +936,28 @@ export async function runExploreSuite(ctx) {
           }
         }
         let st = await doSearch('极光', {}, '搜索：极光')
-        assertEqual(st.cards.length, 1, '「极光」应命中 1 张')
-        assertEqual(st.cards[0], 'jiguang-rumeng', '「极光」应命中 jiguang-rumeng')
+        const jiGuang = model({ query: '极光' })
+        assertEqual(st.cards.length, Math.min(12, jiGuang.length), '「极光」首屏命中数应与模型一致')
+        assertDeepEqual(st.cards, jiGuang.slice(0, 12).map((w) => w.slug), '「极光」结果顺序应等于模型')
         assertDeepEqual(st.params, { q: '极光' }, '搜索后 URL 应含 q=极光')
-        assertEqual(st.loadMoreVisible, false, '1 张结果不应显示加载更多')
+        assertEqual(st.loadMoreVisible, jiGuang.length > 12, '加载更多显隐应与结果数一致')
         assertEqual(st.emptyVisible, false, '有结果不应显示空态')
         await shot(page, 'explore-07-search-jiguang')
 
         st = await doSearch('玄猫', {}, '搜索：玄猫')
-        assertDeepEqual(st.cards, ['xuanmao-wangyue'], '「玄猫」应命中 xuanmao-wangyue')
+        assertDeepEqual(st.cards, model({ query: '玄猫' }).slice(0, 12).map((w) => w.slug), '「玄猫」结果应等于模型')
         st = await doSearch('留白', {}, '搜索：留白')
-        assertEqual(st.cards.length, 4, '「留白」应命中 4 张')
-        assertDeepEqual(st.cards, model({ query: '留白' }).map((w) => w.slug), '「留白」结果顺序应等于 hot 模型')
-        assert(st.status.includes('筛选出 4 张'), `搜索留白状态条：${st.status}`)
+        const liuBai = model({ query: '留白' })
+        assertEqual(st.cards.length, Math.min(12, liuBai.length), '「留白」首屏命中数应与模型一致')
+        assertDeepEqual(st.cards, liuBai.slice(0, 12).map((w) => w.slug), '「留白」结果顺序应等于 hot 模型')
+        assert(st.status.includes(`筛选出 ${liuBai.length} 张`), `搜索留白状态条：${st.status}`)
         st = await doSearch('天空列车', {}, '搜索：天空列车')
-        assertDeepEqual(st.cards, ['tiankong-lieche'], '「天空列车」应命中 tiangkong-lieche')
+        assertDeepEqual(st.cards, model({ query: '天空列车' }).slice(0, 12).map((w) => w.slug), '「天空列车」结果应等于模型')
         st = await doSearch('国风', {}, '搜索：国风')
-        assertEqual(parseStatus(st.status).total, 14, '「国风」应命中 14 张（含分类/风格/tag 的 haystack）')
-        assertEqual(st.cards.length, 12, '「国风」14 张首屏应 12 张')
-        assertEqual(st.loadMoreVisible, true, '「国风」14 张应显示加载更多')
+        const guoFeng = model({ query: '国风' })
+        assertEqual(parseStatus(st.status).total, guoFeng.length, '「国风」命中数应与模型一致（含分类/风格/tag 的 haystack）')
+        assertEqual(st.cards.length, Math.min(12, guoFeng.length), '「国风」首屏卡片数')
+        assertEqual(st.loadMoreVisible, guoFeng.length > 12, '「国风」加载更多显隐')
         await shot(page, 'explore-08-search-guofeng-14')
 
         // 多词 AND：国风 手机 → 期望 = 国风 ∧ haystack 含「手机」；「国风 红色」无 → 空态
@@ -1030,7 +1050,7 @@ export async function runExploreSuite(ctx) {
         assertDeepEqual(st.cards, model({ sort: 'new' }).map((w) => w.slug).slice(0, 12), 'new 前 12 顺序')
         assertDeepEqual(st.params, { sort: 'new' }, 'URL sort=new')
         // 排序不算筛选：仅切 sort 时状态条仍是「显示 12 / 36 张」，不显示「清空筛选」
-        assertEqual(st.status, '显示 12 / 36 张', '仅排序时状态条不应变为筛选态')
+        assertEqual(st.status, `显示 12 / ${N_ALL} 张`, '仅排序时状态条不应变为筛选态')
         assertEqual(st.clearVisible, false, '仅排序时不应显示「清空筛选」')
         const newDates = st.cards.map((slug) => dateNum(BY_SLUG.get(slug).date))
         assertEqual(newDates.every((v, i) => i === 0 || v <= newDates[i - 1]), true, 'new 应按日期降序')
@@ -1046,7 +1066,7 @@ export async function runExploreSuite(ctx) {
 
         // 排序 + 筛选叠加：old + 手机 → 筛选保留、顺序 old、URL 同时含 device/sort
         st = await clickExpect(page, '#deviceTabs button.device-tab[data-device="phone"]', { sort: 'old', device: 'phone' }, { label: '排序 old + 手机' })
-        assertEqual(parseStatus(st.status).total, 20, 'old + 手机 应为 20 张')
+        assertEqual(parseStatus(st.status).total, N_PHONE, 'old + 手机数量')
         assertDeepEqual(st.cards, model({ sort: 'old', device: 'phone' }).map((w) => w.slug).slice(0, 12), 'old+手机 前 12 顺序')
         assertDeepEqual(st.params, { device: 'phone', sort: 'old' }, 'URL 应同时含 device 与 sort')
         assertEqual(st.sort, 'old', '切换设备后排序应保持 old')
@@ -1076,16 +1096,15 @@ export async function runExploreSuite(ctx) {
         st = await expectCardsLength(page, 24, 'more')
         assertDeepEqual(st.cards.slice(0, 12), first12, '加载更多后原有 12 张应原位保留')
         assertDeepEqual(st.cards, model({}).map((w) => w.slug).slice(0, 24), '24 张应为 hot 前 24 顺序')
-        assert(st.status.includes('显示 24 / 36 张'), `24 张状态条：${st.status}`)
+        assert(st.status.includes(`显示 24 / ${N_ALL} 张`), `24 张状态条：${st.status}`)
         assertEqual(st.loadMoreVisible, true, '24 张时仍应显示加载更多')
         assertEqual(st.endVisible, false, '24 张时不应显示结束态')
         await shot(page, 'explore-17-loadmore-24')
 
-        await page.locator('#loadMore').click()
-        st = await expectCardsLength(page, 36, 'more')
-        assertEqual(new Set(st.cards).size, 36, '36 张不应重复')
+        st = await loadMoreUntil(page, N_ALL, 'more')
+        assertEqual(new Set(st.cards).size, N_ALL, '全量不应重复')
         assertDeepEqual(st.cards, model({}).map((w) => w.slug), '36 张应为 hot 全量顺序')
-        assert(st.status.includes('显示 36 / 36 张'), `36 张状态条：${st.status}`)
+        assert(st.status.includes(`显示 ${N_ALL} / ${N_ALL} 张`), `全量状态条：${st.status}`)
         assertEqual(st.loadMoreVisible, false, '全部加载后应隐藏加载更多')
         assertEqual(st.endVisible, true, '全部加载后应显示结束态')
         assert(st.endText.length > 0, '结束态应有文案')
@@ -1096,10 +1115,9 @@ export async function runExploreSuite(ctx) {
         assertEqual(st.cards.length, 12, '切筛选后应重置回 12 张')
         assertEqual(st.loadMoreVisible, true, '切筛选后应重新显示加载更多')
         assertEqual(st.endVisible, false, '切筛选后结束态应隐藏')
-        await page.locator('#loadMore').click()
-        st = await expectCardsLength(page, 20, 'more')
-        assert(st.cards.length === 20 && new Set(st.cards).size === 20, '手机加载更多后应 20 张无重复')
-        assertEqual(st.status, statusText({ device: 'phone' }, 20), '手机加载完状态条')
+        st = await loadMoreUntil(page, N_PHONE, 'more')
+        assert(st.cards.length === N_PHONE && new Set(st.cards).size === N_PHONE, '手机加载更多后应无重复')
+        assertEqual(st.status, statusText({ device: 'phone' }, N_PHONE), '手机加载完状态条')
         assertEqual(st.endVisible, true, '手机加载完应显示结束态')
         assertEqual(st.loadMoreVisible, false, '手机加载完应隐藏加载更多')
 
@@ -1110,7 +1128,7 @@ export async function runExploreSuite(ctx) {
         assertEqual(st.loadMoreVisible, true, '刷新后应重新显示加载更多')
         assertEqual(st.endVisible, false, '刷新后不应显示结束态')
         await shot(page, 'explore-19-reload-resets-pagination')
-        return { details: { sequence: [12, 24, 36], phone: 20 } }
+        return { details: { sequence: [12, 24, N_ALL], phone: N_PHONE } }
       } finally {
         await closeAllPages()
       }
@@ -1173,16 +1191,16 @@ export async function runExploreSuite(ctx) {
           5000,
           '点「上一张」→ 回第 1 张',
         )
-        assertDeepEqual(parseIndexText(d.index), { n: 1, total: 36 }, '上一张回第 1 张后的编号')
+        assertDeepEqual(parseIndexText(d.index), { n: 1, total: N_ALL }, '上一张回第 1 张后的编号')
         // 首张再按上一张 → 循环到 36/36
         await page.locator('#wdPrev').click()
         d = await poll(
           () => dialogState(page),
-          (v) => v.open && v.title === seq[35].title && v.imgComplete,
+          (v) => v.open && v.title === seq[N_ALL - 1].title && v.imgComplete,
           5000,
-          '首张再上一张 → 循环到 36/36',
+          '首张再上一张 → 循环到末张',
         )
-        assertDialogWork(d, seq[35], seq, '循环上一张', lk(seq[35]))
+        assertDialogWork(d, seq[N_ALL - 1], seq, '循环上一张', lk(seq[N_ALL - 1]))
         await shot(page, 'explore-20-dialog-work')
         // 键盘：→ 从 36/36 循环回 1/36；← 回 36/36
         await page.keyboard.press('ArrowRight')
@@ -1192,15 +1210,15 @@ export async function runExploreSuite(ctx) {
           5000,
           '→ 键从 36/36 循环回 1/36',
         )
-        assertDeepEqual(parseIndexText(d.index), { n: 1, total: 36 }, '→ 键循环后的编号')
+        assertDeepEqual(parseIndexText(d.index), { n: 1, total: N_ALL }, '→ 键循环后的编号')
         await page.keyboard.press('ArrowLeft')
         d = await poll(
           () => dialogState(page),
-          (v) => v.open && v.title === seq[35].title && v.imgComplete,
+          (v) => v.open && v.title === seq[N_ALL - 1].title && v.imgComplete,
           5000,
-          '← 键回 36/36',
+          '← 键回末张',
         )
-        assertDeepEqual(parseIndexText(d.index), { n: 36, total: 36 }, '← 键后的编号')
+        assertDeepEqual(parseIndexText(d.index), { n: N_ALL, total: N_ALL }, '← 键后的编号')
 
         // Esc 关闭 + 焦点归还触发卡片链接 + 滚动位置保持
         await page.keyboard.press('Escape')
@@ -1241,22 +1259,22 @@ export async function runExploreSuite(ctx) {
         // 手机筛选（20 张，初始只加载 12 张）→ 详情序列 = 完整筛选结果 20 张（不是仅已加载的 12 张）
         await clickExpect(page, '#deviceTabs button.device-tab[data-device="phone"]', { device: 'phone' }, { label: '切换手机后' })
         const pseq = model({ device: 'phone' })
-        assertEqual(pseq.length, 20, '手机筛选应为 20 张')
+        assertEqual(pseq.length, N_PHONE, '手机筛选数量')
         const pw = pseq[0]
         await page.locator(`#gallery article.work-card[data-slug="${pw.slug}"] a.work-open[data-open-work]`).click()
         d = await poll(() => dialogState(page), (v) => v.open && v.title === pw.title, 5000, '手机筛选下打开首张')
-        assertDeepEqual(parseIndexText(d.index), { n: 1, total: 20 }, '手机筛选下详情编号应为 01 / 20（完整筛选列表）')
+        assertDeepEqual(parseIndexText(d.index), { n: 1, total: N_PHONE }, '手机筛选下详情编号应为 01 / 完整筛选列表')
         await page.locator('#wdPrev').click()
         d = await poll(
           () => dialogState(page),
-          (v) => v.open && v.title === pseq[19].title,
+          (v) => v.open && v.title === pseq[N_PHONE - 1].title,
           5000,
           '手机筛选下上一张应循环到第 20 张（含尚未加载的第 13–20 张）',
         )
-        assertDeepEqual(parseIndexText(d.index), { n: 20, total: 20 }, '手机筛选循环到 20 / 20')
+        assertDeepEqual(parseIndexText(d.index), { n: N_PHONE, total: N_PHONE }, '手机筛选循环到末张')
         await page.keyboard.press('Escape')
         await poll(() => dialogState(page), (v) => !v.open, 5000, '关闭手机筛选下的详情')
-        return { details: { sequence: seq.length, first: w0.slug, wrap: ['← from 1 → 36', '→ from 36 → 1'], phoneSequence: pseq.length } }
+        return { details: { sequence: seq.length, first: w0.slug, wrap: ['← from 1 → last', '→ from last → 1'], phoneSequence: pseq.length } }
       } finally {
         await closeAllPages()
       }
@@ -1377,7 +1395,7 @@ export async function runExploreSuite(ctx) {
         // —— 品类卡（国风）→ category=guofeng（8 张，重置其余条件）并滚到画廊 ——
         await clickAfterScrollSettles(page, page.locator('#categoryGrid button.cat-card[data-category-card="guofeng"]').first())
         const catSt = await waitFilter(page, { category: 'guofeng' }, { label: '品类卡 guofeng' })
-        assertEqual(parseStatus(catSt.status).total, 8, '品类卡国风应为 8 张')
+        assertEqual(parseStatus(catSt.status).total, N_GUOFENG, '品类卡国风数量')
         await waitGalleryInView('品类卡 国风')
         await page.locator('#clearFilters').click()
         await waitFilter(page, {}, { label: '品类卡后清空筛选' })
@@ -1419,8 +1437,9 @@ export async function runExploreSuite(ctx) {
       try {
         const input1 = { device: 'phone', category: 'guofeng', color: 'red', sort: 'old' }
         let st = await waitFilter(page, input1, { label: '深链 4 参数' })
-        assertDeepEqual(st.cards, model(input1).map((w) => w.slug), '深链 4 参数：首 6 张与模型一致')
-        assertEqual(st.cards.length, 6, '深链 4 参数应得 6 张')
+        const deepN = model(input1).length
+        assertDeepEqual(st.cards, model(input1).map((w) => w.slug), '深链 4 参数结果与模型一致')
+        assertEqual(st.cards.length, deepN, '深链 4 参数结果数')
         assertEqual(st.activeDevice.join(','), 'phone', '深链后设备 tab 高亮 phone')
         assertEqual(st.sort, 'old', '深链后排序控件应为 old')
         await shot(page, 'explore-22-deeplink-sort-old')
@@ -1453,11 +1472,13 @@ export async function runExploreSuite(ctx) {
         assert(exp3.length > 0, '数据前提：q=月 + 手机 + sort=new 应有结果')
         await reloadPage(page, `/explore?q=${encodeURIComponent('月')}&device=phone&sort=new`)
         st = await waitFilter(page, { query: '月', device: 'phone', sort: 'new' }, { label: 'q+device+sort 组合深链' })
+        // R9：馆藏 68 后该组合命中 >12 条，深链首屏仍是 12，需先加载更多再比对完整顺序。
+        if (st.cards.length < exp3.length) st = await loadMoreUntil(page, exp3.length, 'q+device+sort 组合深链加载更多')
         assertDeepEqual(st.cards, exp3.map((w) => w.slug), 'q+device+sort 组合深链：结果顺序')
         assertEqual(st.search, '月', '组合深链搜索框应为 月')
         assertDeepEqual(st.params, { device: 'phone', q: '月', sort: 'new' }, '组合深链 URL 参数')
         await shot(page, 'explore-23-deeplink-q-combo')
-        return { details: { deepLink: input1, count: 6, invalidNormalizedTo: '/explore' } }
+        return { details: { deepLink: input1, count: deepN, invalidNormalizedTo: '/explore' } }
       } finally {
         await closeAllPages()
       }
@@ -1564,6 +1585,13 @@ export async function runExploreSuite(ctx) {
         await poll(() => likeUiState(page, slug), (v) => v.pressed === 'true' && v.count === fmt(base + 1), 6000, '卡片再次点赞')
         await page.locator(likeSel).click()
         await poll(() => likeUiState(page, slug), (v) => v.pressed === 'false' && v.count === fmt(base), 6000, '卡片再次取消')
+        // R9：UI 是乐观更新，等 /api/me 确认取消已落库后再刷新，避免刷新中断 in-flight POST 造成假失败（EX-17）。
+        await poll(
+          () => apiMe(page),
+          (me) => !(me.likedSlugs || []).includes(slug) && me.counts?.[slug] === base,
+          6000,
+          '卡片再次取消 → /api/me 确认已取消且计数回基数',
+        )
         await reloadPage(page, '/explore')
         await waitFilter(page, {}, { label: '二次切换后刷新' })
         ui = await poll(() => likeUiState(page, slug), (v) => v.pressed === 'false' && v.count === fmt(base), 6000, '二次切换后刷新仍为未喜欢')

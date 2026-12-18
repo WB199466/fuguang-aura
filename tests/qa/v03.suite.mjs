@@ -18,6 +18,10 @@ const MOBILE = { width: 390, height: 844 }
 const FONT = 'Fuguang Display'
 const WORKS = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'fuguang', 'works.json'), 'utf8'))
 const BY_SLUG = new Map(WORKS.map((w) => [w.slug, w]))
+// v0.3 参数化：Ticker 分类/设备/全量计数取自 works.json。
+const N_ALL = WORKS.length
+const N_PHONE = WORKS.filter((w) => w.device === 'phone').length
+const N_CITY = WORKS.filter((w) => w.category === 'city').length
 const norm = (s) => String(s ?? '').replace(/\s+/g, ' ').trim()
 
 function diagProblems(diag) {
@@ -284,12 +288,12 @@ export async function runV03Suite({ base, browser }) {
           search: location.search,
           galleryTop: Math.round(document.querySelector('#gallery').getBoundingClientRect().top),
         })),
-        (v) => v.state.includes('category=city') && v.state.includes('total=3') && Math.abs(v.galleryTop) <= 160,
+        (v) => v.state.includes('category=city') && v.state.includes(`total=${N_CITY}`) && Math.abs(v.galleryTop) <= 160,
         5000,
         '点 Ticker 城市建筑后筛选与滚动',
       ).then((v) => {
         assert(v.search.includes('category=city'), `URL=${v.search}`)
-        assert(v.status.includes('3'), `状态栏=${v.status}`)
+        assert(v.status.includes(String(N_CITY)), `状态栏=${v.status}`)
       })
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }))
       await sleep(250)
@@ -301,7 +305,7 @@ export async function runV03Suite({ base, browser }) {
           search: location.search,
           y: Math.round(scrollY),
         })),
-        (v) => v.state.includes('device=phone') && v.state.includes('total=20') && v.y > 500,
+        (v) => v.state.includes('device=phone') && v.state.includes(`total=${N_PHONE}`) && v.y > 500,
         5000,
         '点 Ticker 手机壁纸',
       ).then((v) => assert(v.search.includes('device=phone'), `URL=${v.search}`))
@@ -312,7 +316,7 @@ export async function runV03Suite({ base, browser }) {
       await page.locator('nav.ticker [data-ticker-kind="all"]').first().click()
       await poll(
         () => page.evaluate(() => document.querySelector('[data-explore-state]')?.textContent || ''),
-        (s) => s.includes('device=all') && s.includes('category=all') && s.includes('total=36'),
+        (s) => s.includes('device=all') && s.includes('category=all') && s.includes(`total=${N_ALL}`),
         5000,
         '点 Ticker 全部壁纸',
       )
@@ -492,8 +496,8 @@ export async function runV03Suite({ base, browser }) {
         checked++
       }
     }
-    assertEqual(checked, 20 + 16 * 2, '变体数量')
-    assertEqual(fs.readdirSync(dir).filter((n) => n.endsWith('.webp')).length, 52, 'resolutions 目录 WebP 文件数')
+    assertEqual(checked, WORKS.filter((w) => w.device === 'phone').length + WORKS.filter((w) => w.device === 'desktop').length * 2, '变体数量')
+    assertEqual(fs.readdirSync(dir).filter((n) => n.endsWith('.webp')).length, checked, 'resolutions 目录 WebP 文件数')
     return { details: { desktop2K: a.body.filename, desktop4K: b.body.filename, phone2K: c.body.filename, invalidCode: d.body.error.code, filesChecked: checked } }
   })
 

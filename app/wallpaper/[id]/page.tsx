@@ -318,7 +318,7 @@ export default async function WallpaperPage({ params }: WallpaperPageProps) {
 
           <p className="wp-endnav">
             <a href="/explore" className="text-link">
-              ← 回到壁纸馆，继续逛 36 张馆藏
+              ← 回到壁纸馆，继续逛 {works.length} 张馆藏
             </a>
           </p>
         </div>

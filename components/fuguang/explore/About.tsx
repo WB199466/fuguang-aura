@@ -1,5 +1,7 @@
 'use client'
 
+import { works } from '@/lib/fuguang/data'
+
 interface AboutProps {
   onOpenSubmit: () => void
 }
@@ -15,7 +17,7 @@ const ABOUT_POINTS: Array<{ title: string; body: string }> = [
   },
   {
     title: '多维筛选，快速抵达',
-    body: '设备 × 题材 × 色系 × 风格 × 关键词，五条线索交叉，36 张里也能三秒找到你要的那一张。',
+    body: `设备 × 题材 × 色系 × 风格 × 关键词，五条线索交叉，${works.length} 张里也能三秒找到你要的那一张。`,
   },
   {
     title: '编辑精选，持续更新',

@@ -8,6 +8,11 @@ const ORIGIN = 'https://fuguang.art'
 const WORKS = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'fuguang', 'works.json'), 'utf8'))
 const SITE = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'fuguang', 'site.json'), 'utf8'))
 
+// v0.3：sitemap 追加已发布（approved）的每日主题；draft 不计入。
+const DAILY_INDEX = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'data', 'fuguang', 'daily', 'index.json'), 'utf8'))
+const DAILY_DATES = (DAILY_INDEX.entries || []).filter((e) => e.status === 'approved' && !e.demo).map((e) => e.date)
+const DAILY_LOCS = DAILY_DATES.length ? ['/daily', ...DAILY_DATES.map((d) => `/daily/${d}`)] : []
+
 function attr(tag, name) {
   const m = tag.match(new RegExp(`\\b${name}="([^"]*)"`))
   return m ? m[1].replace(/&amp;/g, '&') : null
@@ -61,16 +66,18 @@ export async function runSeoSuite({ base }) {
   })
 
   // SEO-02 sitemap.xml
-  await s.check('SEO-02', `sitemap.xml：200 XML，${WORKS.length} 张详情 + 星门/探索 = ${WORKS.length + 2} 条唯一绝对地址`, async () => {
+  await s.check('SEO-02', `sitemap.xml：200 XML，${WORKS.length} 张详情 + 星门/探索${DAILY_LOCS.length ? ` + ${DAILY_LOCS.length} 条每日主题` : ''} = ${WORKS.length + 2 + DAILY_LOCS.length} 条唯一绝对地址`, async () => {
     const { res, text } = await get(base, '/sitemap.xml')
     assertEqual(res.status, 200, 'sitemap 状态码')
     assert((res.headers.get('content-type') || '').includes('xml'), `content-type=${res.headers.get('content-type')}`)
     const locs = [...text.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim())
-    assertEqual(locs.length, WORKS.length + 2, 'sitemap URL 数')
+    assertEqual(locs.length, WORKS.length + 2 + DAILY_LOCS.length, 'sitemap URL 数')
     assertEqual(new Set(locs).size, locs.length, 'sitemap URL 应唯一')
     assert(locs.includes(`${ORIGIN}/`), '缺星门入口')
     assert(locs.includes(`${ORIGIN}/explore`), '缺探索页')
     for (const work of WORKS) assert(locs.includes(`${ORIGIN}/wallpaper/${work.slug}`), `缺作品 ${work.slug}`)
+    for (const p of DAILY_LOCS) assert(locs.includes(`${ORIGIN}${p}`), `缺每日主题 ${p}`)
+    if (!DAILY_LOCS.length) assert(!locs.some((l) => l.includes('/daily')), '无 approved 条目时不应收录 /daily')
     for (const loc of locs) assert(loc.startsWith(`${ORIGIN}/`), `非本站 URL: ${loc}`)
     assert(!locs.some((loc) => loc.includes('/api/') || loc.includes('?')), 'sitemap 不应收 API 或查询串地址')
     const lastmods = [...text.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1])

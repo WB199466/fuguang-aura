@@ -130,7 +130,7 @@ async function findCanvasPoint(page) {
 }
 
 export async function runGateSuite({ base, browser }) {
-  const s = new Suite('gate', '星门入口 /：4 旋臂 / 36 items / 388·276 粒子 / 拖拽 / 缩放 3 档 / 重置 / 暂停 / 键盘 / 悬停·聚焦·点击星粒 / 双入口 / reduced-motion / 无 console 错误')
+  const s = new Suite('gate', `星门入口 /：4 旋臂 / ${workList.length} items / 388·276 粒子 / 拖拽 / 缩放 3 档 / 重置 / 暂停 / 键盘 / 悬停·聚焦·点击星粒 / 双入口 / reduced-motion / 无 console 错误`)
 
   async function open(viewport = DESKTOP, ctxOpts = {}) {
     const ctx = await browser.newContext({ viewport, ...ctxOpts })
@@ -205,16 +205,16 @@ export async function runGateSuite({ base, browser }) {
     const h = await open(DESKTOP)
     try {
       const sn = await snap(h.page)
-      assert(sn.itemCount === 36, `itemCount=${sn.itemCount}`)
-      assert(sn.itemsLen === 36, `items.length=${sn.itemsLen}`)
-      assert(Array.isArray(sn.itemSlugs) && sn.itemSlugs.length === 36, `itemSlugs.length=${sn.itemSlugs && sn.itemSlugs.length}`)
-      assert(new Set(sn.itemSlugs).size === 36, `itemSlugs 有重复: unique=${new Set(sn.itemSlugs).size}`)
+      assert(sn.itemCount === workList.length, `itemCount=${sn.itemCount}（应 ${workList.length}）`)
+      assert(sn.itemsLen === workList.length, `items.length=${sn.itemsLen}`)
+      assert(Array.isArray(sn.itemSlugs) && sn.itemSlugs.length === workList.length, `itemSlugs.length=${sn.itemSlugs && sn.itemSlugs.length}`)
+      assert(new Set(sn.itemSlugs).size === workList.length, `itemSlugs 有重复: unique=${new Set(sn.itemSlugs).size}`)
       const got = [...sn.itemSlugs].sort()
       const missing = ALL_SLUGS.filter(x => !got.includes(x))
       const extra = got.filter(x => !ALL_SLUGS.includes(x))
       assert(missing.length === 0 && extra.length === 0, `slug 集合不一致 missing=${JSON.stringify(missing)} extra=${JSON.stringify(extra)}`)
       assert(sn.particleCount === 388, `particleCount=${sn.particleCount}`)
-      assert(sn.distinctItems === 36, `粒子只覆盖 ${sn.distinctItems} 张作品（应 36）`)
+      assert(sn.distinctItems === workList.length, `粒子只覆盖 ${sn.distinctItems} 张作品（应 ${workList.length}）`)
       return { details: { itemCount: sn.itemCount, unique: new Set(sn.itemSlugs).size, distinctItems: sn.distinctItems } }
     } finally {
       await close(h)
@@ -247,7 +247,7 @@ export async function runGateSuite({ base, browser }) {
       const plen = await h.page.evaluate(() => window.__fuguangGate.state.particles.length)
       assert(plen === 276, `state.particles.length=${plen}`)
       assert(sn.structure.rowsPerLane === 14 && sn.structure.total === 276, `structure=${JSON.stringify(sn.structure)}`)
-      assert(sn.arms === 4 && sn.itemCount === 36, `arms=${sn.arms} itemCount=${sn.itemCount}`)
+      assert(sn.arms === 4 && sn.itemCount === workList.length, `arms=${sn.arms} itemCount=${sn.itemCount}`)
       assert(sn.ui.particleCount.replace(/\s/g, '').includes('276'), `#particleCount 文本=${JSON.stringify(sn.ui.particleCount)}（应含 276）`)
       const probe = await h.page.evaluate(() => {
         const vis = sel => Array.from(document.querySelectorAll(sel)).some(el => {
@@ -643,7 +643,7 @@ export async function runGateSuite({ base, browser }) {
       const b = await snap(h.page)
       assert(a.reducedMotion === true, `reducedMotion=${a.reducedMotion}`)
       assert(a.spinning === false && a.paused === true, `spinning=${a.spinning} paused=${a.paused}`)
-      assert(a.count === 388 && a.itemCount === 36, `粒子/item 数异常: ${a.count}/${a.itemCount}`)
+      assert(a.count === 388 && a.itemCount === workList.length, `粒子/item 数异常: ${a.count}/${a.itemCount}`)
       const drift = diffNums(a2, b, 0.0005)
       assert(Object.keys(drift).length === 0, `reduced-motion 下仍在运动: ${JSON.stringify(drift)}`)
       const vis = await h.page.evaluate(() => {

@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-12-18T08:52:56.516Z",
+  "entries": [
+    {
+      "date": "2026-12-18",
+      "theme": "浮光宇宙-一抹中国红",
+      "headline": "一抹中国红",
+      "intro": "12 张原创《一抹中国红》领衔今日主题；另有 20 张参考二创《人物时尚》同日入馆藏。32 张 9:16 新作，一次上新。",
+      "calendar": null,
+      "poem": null,
+      "tracks": [
+        {
+          "key": "originals",
+          "label": "今日原创",
+          "labelEn": "ORIGINALS",
+          "count": "12",
+          "countUnit": "张",
+          "title": "一抹中国红 · 十二帧",
+          "desc": "文生图原创，今日主题的 12 张 9:16 新作。作品归馆藏，主题归今天。",
+          "href": "#today-works",
+          "linkLabel": "看今日 12 张原创"
+        },
+        {
+          "key": "reference-edits",
+          "label": "今日同场",
+          "labelEn": "ALSO IN",
+          "count": "20",
+          "countUnit": "张",
+          "title": "人物时尚 · 二十帧",
+          "desc": "参考二创（图生图）同日入馆藏：非真实照片、非本人，不得作为真人肖像使用；不计入今日原创主题。",
+          "href": "/explore?category=people",
+          "linkLabel": "看人物时尚馆藏"
+        }
+      ],
+      "works": [
+        "2026-12-18-r7-01-kunlun-chixia",
+        "2026-12-18-r7-02-honglian-duhai",
+        "2026-12-18-r7-03-hongchou-wuxue",
+        "2026-12-18-r7-04-danxia-yuri",
+        "2026-12-18-r7-05-xueluo-gongqiang",
+        "2026-12-18-r7-06-chixing-yinqing",
+        "2026-12-18-r7-07-hongfeng-zhantai",
+        "2026-12-18-r7-08-zhuri-liubai",
+        "2026-12-18-r7-09-zhuhuan-guixia",
+        "2026-12-18-r7-10-chibi-guzhou",
+        "2026-12-18-r7-11-hongfeng-gudao",
+        "2026-12-18-r7-12-changan-hongye"
+      ],
+      "release": "2026-12-18",
+      "status": "approved",
+      "demo": false,
+      "updatedAt": "2026-12-18T17:15:00+08:00"
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { works } from '@/lib/fuguang/data'
 import type { CategoryId, Collection, DeviceId, Work } from '@/lib/fuguang/types'
+import type { DailyEntry } from '@/lib/fuguang/daily'
 import {
   DEFAULT_FILTER,
   PAGE_SIZE,
@@ -24,6 +25,7 @@ import { SiteHeader } from './SiteHeader'
 import { Hero } from './Hero'
 import { Ticker } from './Ticker'
 import { Featured } from './Featured'
+import { TodayTheme } from './TodayTheme'
 import { Categories } from './Categories'
 import { Library } from './Library'
 import { Ranking } from './Ranking'
@@ -39,6 +41,8 @@ const WORK_BY_SLUG: ReadonlyMap<string, Work> = new Map(works.map((work) => [wor
 interface ExploreAppProps {
   /** 服务端从 searchParams 归一化得到的初始筛选状态（首帧 SSR 即按此渲染）。 */
   initialFilter: ExploreFilter
+  /** 「浮光宇宙-今日主题」：仅当存在 approved 的 daily 条目时传入；无数据时区块不渲染。 */
+  today?: { entry: DailyEntry; isFallback: boolean } | null
 }
 
 function errorMessageOf(error: unknown, fallback: string): string {
@@ -54,7 +58,7 @@ function errorMessageOf(error: unknown, fallback: string): string {
  * - 投稿、下载、轻提示、全屏 / 弹层打开时锁定页面滚动（由 dialog 负责）；
  * - 站内快捷入口（Hero 搜索 / 热门词 / 设备 CTA、分类卡、专题、footer 快速链接）。
  */
-export function ExploreApp({ initialFilter }: ExploreAppProps) {
+export function ExploreApp({ initialFilter, today = null }: ExploreAppProps) {
   const [filter, setFilter] = useState<ExploreFilter>(initialFilter)
   const [queryDraft, setQueryDraft] = useState(initialFilter.query)
   const [paging, setPaging] = useState<{ key: string; limit: number }>({ key: '', limit: PAGE_SIZE })
@@ -381,6 +385,7 @@ export function ExploreApp({ initialFilter }: ExploreAppProps) {
           onDevice={handleQuickDevice}
           onAll={handleAllWallpapers}
         />
+        {today ? <TodayTheme entry={today.entry} isFallback={today.isFallback} /> : null}
         <Featured onOpen={openWork} onOpenSubmit={openSubmit} />
         <Categories onCategory={handleCategory} />
         <Library

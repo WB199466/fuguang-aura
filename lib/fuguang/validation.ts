@@ -18,7 +18,7 @@ export const MAX_QUERY_LENGTH = 60
 export const DEFAULT_PAGE = 1
 export const DEFAULT_LIMIT = 12
 export const MIN_LIMIT = 1
-export const MAX_LIMIT = 48
+export const MAX_LIMIT = 96
 
 export const NAME_MAX_LENGTH = 40
 export const EMAIL_MAX_LENGTH = 120
