@@ -14,8 +14,9 @@ interface TodayThemeProps {
 /**
  * 「浮光宇宙-今日主题」：今日 12 张原创 9:16 新作。
  * - 有可靠来源时：黄历文字卡 + 1–2 句已核验诗词（逐句署名）。
- * - 无黄历/诗词来源时（2026-12-18 起）：不编造，改由 tracks 两张「今日上新」说明卡交代当日双轨构成
- *   （12 张原创进今日主题；20 张参考二创只入馆藏，不称原创、不进这 12 张）。
+ * - 无黄历/诗词来源时（2026-12-18 起）：不编造，改由 tracks「今日上新」说明卡交代当日构成
+ *   （12 张原创进今日主题；参考二创只入馆藏，不称原创、不进这 12 张。12-18 为 2 张卡：原创 + 人物同场；
+ *   12-19 起为 3 张卡：原创 + 手机参考二创 + 电脑参考二创）。
  * 纯展示 Server Component，无客户端状态；卡片链接为真实 /wallpaper/<slug> 地址，无 JS 也可用。
  */
 export function TodayTheme({
@@ -129,7 +130,7 @@ export function TodayTheme({
             ) : null}
           </div>
         ) : tracks.length > 0 ? (
-          <div className="today-tracks" aria-label="今日上新说明">
+          <div className="today-tracks" data-tracks={tracks.length} aria-label="今日上新说明">
             {tracks.map((track) => (
               <article className={`today-track today-track--${track.key}`} key={track.key}>
                 <p className="today-almanac-kicker">

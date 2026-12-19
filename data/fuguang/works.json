@@ -2359,5 +2359,1576 @@
     "thumb": "/v2/thumbs/2026-12-18-r8-20-black-gown-stairs.webp",
     "legacy": false,
     "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-01-jinwu-poxiao",
+    "title": "金乌破晓",
+    "sub": "金乌破晓，万峰披金",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 996,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "金乌破晓，万峰披金。国风工笔重彩：金乌朝阳跃出云海群峰，双鹤与苍松（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "国风工笔",
+      "日出",
+      "云海",
+      "仙鹤",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "green",
+      "white"
+    ],
+    "styles": [
+      "guofeng"
+    ],
+    "alt": "国风工笔重彩：金乌朝阳跃出云海群峰，双鹤与苍松",
+    "image": "/v2/gallery/2026-12-19-r10-01-jinwu-poxiao.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-01-jinwu-poxiao.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-02-yunhai-jinding",
+    "title": "云海金顶",
+    "sub": "一峰破云，日出金顶",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1002,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "一峰破云，日出金顶。写实摄影：尖峰破云海，晨光金顶与前景松枝（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "风光摄影",
+      "云海",
+      "金顶",
+      "松",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "blue",
+      "white"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "写实摄影：尖峰破云海，晨光金顶与前景松枝",
+    "image": "/v2/gallery/2026-12-19-r10-02-yunhai-jinding.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-02-yunhai-jinding.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-03-huyang-jinqiu",
+    "title": "胡杨金秋",
+    "sub": "千年胡杨，一水金秋",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1008,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "千年胡杨，一水金秋。写实摄影：金色胡杨林与蜿蜒河道倒影，逆光金叶（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "胡杨",
+      "秋色",
+      "河流",
+      "逆光",
+      "摄影",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "写实摄影：金色胡杨林与蜿蜒河道倒影，逆光金叶",
+    "image": "/v2/gallery/2026-12-19-r10-03-huyang-jinqiu.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-03-huyang-jinqiu.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-04-jinling-titian",
+    "title": "金岭梯田",
+    "sub": "天光落镜，梯田流金",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1014,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "天光落镜，梯田流金。写实摄影：晨雾中的元阳梯田，金橙水镜与 S 形曲线（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "梯田",
+      "晨雾",
+      "日出",
+      "曲线",
+      "摄影",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "green"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "写实摄影：晨雾中的元阳梯田，金橙水镜与 S 形曲线",
+    "image": "/v2/gallery/2026-12-19-r10-04-jinling-titian.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-04-jinling-titian.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-05-jinmailang",
+    "title": "金麦浪",
+    "sub": "金风过处，麦浪如潮",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1020,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "金风过处，麦浪如潮。写实摄影：逆光金色麦穗近景，孤树与农舍（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "麦浪",
+      "麦穗",
+      "逆光",
+      "田野",
+      "摄影",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "写实摄影：逆光金色麦穗近景，孤树与农舍",
+    "image": "/v2/gallery/2026-12-19-r10-05-jinmailang.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-05-jinmailang.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-06-jinpu",
+    "title": "金瀑",
+    "sub": "飞瀑千尺，碎金入潭",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1026,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "飞瀑千尺，碎金入潭。写实 CG：三段式金色瀑布，水雾与苔藓岩壁（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "瀑布",
+      "CG",
+      "金光",
+      "水雾",
+      "峡谷",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "green",
+      "blue"
+    ],
+    "styles": [
+      "cg"
+    ],
+    "alt": "写实 CG：三段式金色瀑布，水雾与苔藓岩壁",
+    "image": "/v2/gallery/2026-12-19-r10-06-jinpu.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-06-jinpu.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-07-yinxing-changjie",
+    "title": "银杏长街",
+    "sub": "一街银杏，半城秋色",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1032,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "一街银杏，半城秋色。动漫背景：银杏金色长街与复古电车、拱门（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "银杏",
+      "动漫",
+      "电车",
+      "长街",
+      "秋",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "anime"
+    ],
+    "alt": "动漫背景：银杏金色长街与复古电车、拱门",
+    "image": "/v2/gallery/2026-12-19-r10-07-yinxing-changjie.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-07-yinxing-changjie.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-08-hegui-jintan",
+    "title": "鹤归金滩",
+    "sub": "鹤归金滩，落日成诗",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1038,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "鹤归金滩，落日成诗。写实生态：五只丹顶鹤在金色湿地落日下（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "丹顶鹤",
+      "湿地",
+      "落日",
+      "生态",
+      "摄影",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "red"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "写实生态：五只丹顶鹤在金色湿地落日下",
+    "image": "/v2/gallery/2026-12-19-r10-08-hegui-jintan.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-08-hegui-jintan.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-09-xueshan-jinguan",
+    "title": "雪山金冠",
+    "sub": "一峰戴金，万籁俱寂",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1044,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "一峰戴金，万籁俱寂。极简图形：深蓝留白、金色雪峰与小小日轮（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "极简",
+      "雪山",
+      "金冠",
+      "留白",
+      "版画",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "minimal"
+    ],
+    "alt": "极简图形：深蓝留白、金色雪峰与小小日轮",
+    "image": "/v2/gallery/2026-12-19-r10-09-xueshan-jinguan.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-09-xueshan-jinguan.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-10-jinhe-chenwu",
+    "title": "金河晨雾",
+    "sub": "金河晨雾，千山初醒",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1050,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "金河晨雾，千山初醒。写实航拍：金色晨雾中的 S 形河道与群岭（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "航拍",
+      "晨雾",
+      "河流",
+      "金河",
+      "群山",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "green",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "写实航拍：金色晨雾中的 S 形河道与群岭",
+    "image": "/v2/gallery/2026-12-19-r10-10-jinhe-chenwu.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-10-jinhe-chenwu.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-11-jinsong-wuling",
+    "title": "金松雾岭",
+    "sub": "松涛万壑，云海鎏金",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1056,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "松涛万壑，云海鎏金。国风工笔：青绿层叠松岭与鎏金云海（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "国风",
+      "青绿",
+      "松岭",
+      "云海",
+      "工笔",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "green",
+      "white"
+    ],
+    "styles": [
+      "guofeng"
+    ],
+    "alt": "国风工笔：青绿层叠松岭与鎏金云海",
+    "image": "/v2/gallery/2026-12-19-r10-11-jinsong-wuling.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-11-jinsong-wuling.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r10-12-muhai-rongjin",
+    "title": "暮海熔金",
+    "sub": "海蚀成门，落日熔金",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1062,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师",
+    "date": "2026.12.19",
+    "desc": "海蚀成门，落日熔金。写实摄影：海蚀拱门与长曝海浪，金色落日（AI 文生图原创）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "海蚀柱",
+      "日落",
+      "长曝",
+      "海浪",
+      "摄影",
+      "鎏金",
+      "AI原创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "写实摄影：海蚀拱门与长曝海浪，金色落日",
+    "image": "/v2/gallery/2026-12-19-r10-12-muhai-rongjin.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r10-12-muhai-rongjin.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-01",
+    "title": "彩虹牧场",
+    "sub": "彩虹落在牧场",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 955,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "彩虹落在牧场。草原上两头牛低头吃草，远处彩虹、山脉与农舍（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "草原",
+      "彩虹",
+      "牛",
+      "牧场",
+      "治愈",
+      "摄影",
+      "手机参考二创"
+    ],
+    "colors": [
+      "green",
+      "blue",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "草原上两头牛低头吃草，远处彩虹、山脉与农舍",
+    "image": "/v2/gallery/2026-12-19-r11-phone-01.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-01.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-02",
+    "title": "白阶蓝门",
+    "sub": "白阶通向晴空",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 959,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "白阶通向晴空。白墙蓝门的纯白阶梯与红粉盆栽，晴空地中海式光影（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "白楼梯",
+      "蓝门",
+      "地中海",
+      "盆栽",
+      "蓝天",
+      "摄影",
+      "手机参考二创"
+    ],
+    "colors": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "白墙蓝门的纯白阶梯与红粉盆栽，晴空地中海式光影",
+    "image": "/v2/gallery/2026-12-19-r11-phone-02.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-02.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-03",
+    "title": "孤树斜阳",
+    "sub": "孤树接住斜阳",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 963,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "孤树接住斜阳。枯草地上的孤树与金色逆光，远处稀疏树影（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "孤树",
+      "夕阳",
+      "草原",
+      "逆光",
+      "剪影",
+      "摄影",
+      "手机参考二创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "枯草地上的孤树与金色逆光，远处稀疏树影",
+    "image": "/v2/gallery/2026-12-19-r11-phone-03.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-03.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-04",
+    "title": "雪夜白桦",
+    "sub": "雪夜白桦如诗",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 967,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "雪夜白桦如诗。深蓝雪夜的白桦林，路灯、雪地与远处小屋暖光（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "雪夜",
+      "白桦林",
+      "雪路",
+      "路灯",
+      "冷蓝",
+      "摄影",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "深蓝雪夜的白桦林，路灯、雪地与远处小屋暖光",
+    "image": "/v2/gallery/2026-12-19-r11-phone-04.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-04.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-05",
+    "title": "夜窗暖灯",
+    "sub": "窗里藏着一盏灯",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 971,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "窗里藏着一盏灯。夜色中亮着冷白与暖橙灯光的方格玻璃窗（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "夜窗",
+      "暖灯",
+      "玻璃窗",
+      "夜景",
+      "冷暖对比",
+      "摄影",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "夜色中亮着冷白与暖橙灯光的方格玻璃窗",
+    "image": "/v2/gallery/2026-12-19-r11-phone-05.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-05.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-06",
+    "title": "紫霞弯月",
+    "sub": "紫霞弯月照小镇",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 975,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "紫霞弯月照小镇。紫蓝暮色、小月与屋顶棕榈剪影，窗灯温暖（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "紫霞",
+      "弯月",
+      "小镇",
+      "棕榈",
+      "暮色",
+      "夜景",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "red",
+      "dark"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "紫蓝暮色、小月与屋顶棕榈剪影，窗灯温暖",
+    "image": "/v2/gallery/2026-12-19-r11-phone-06.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-06.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-07",
+    "title": "金顶法轮",
+    "sub": "金顶法轮转晴空",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 979,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "金顶法轮转晴空。藏式寺庙彩绘斗拱与金顶法轮，仰视对称屋檐（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "藏式",
+      "寺庙",
+      "金顶",
+      "法轮",
+      "彩绘",
+      "建筑",
+      "手机参考二创"
+    ],
+    "colors": [
+      "red",
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "藏式寺庙彩绘斗拱与金顶法轮，仰视对称屋檐",
+    "image": "/v2/gallery/2026-12-19-r11-phone-07.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-07.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-08",
+    "title": "草坡听海",
+    "sub": "草坡尽头是海",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 983,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "草坡尽头是海。草坡、海、天三条横带，背对镜头的人站在草坡中间（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "草坡",
+      "海岸",
+      "蓝海",
+      "人物",
+      "留白",
+      "治愈",
+      "手机参考二创"
+    ],
+    "colors": [
+      "green",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "草坡、海、天三条横带，背对镜头的人站在草坡中间",
+    "image": "/v2/gallery/2026-12-19-r11-phone-08.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-08.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-09",
+    "title": "天使晴空",
+    "sub": "天使停在晴空下",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 987,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "天使停在晴空下。米白色古典天使雕像立于青灰绿天空前（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "天使",
+      "雕像",
+      "晴空",
+      "雕塑",
+      "浅青",
+      "极简",
+      "手机参考二创"
+    ],
+    "colors": [
+      "white",
+      "cyan"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "米白色古典天使雕像立于青灰绿天空前",
+    "image": "/v2/gallery/2026-12-19-r11-phone-09.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-09.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-10",
+    "title": "雪原粉霞",
+    "sub": "雪原披上粉霞",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 991,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "雪原披上粉霞。淡粉晨空下的雾凇雪林与远山，雪原留白（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "雪原",
+      "雾凇",
+      "粉霞",
+      "雪山",
+      "冬日",
+      "治愈",
+      "手机参考二创"
+    ],
+    "colors": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "淡粉晨空下的雾凇雪林与远山，雪原留白",
+    "image": "/v2/gallery/2026-12-19-r11-phone-10.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-10.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-11",
+    "title": "旋臂星河",
+    "sub": "旋臂搅动星河",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 995,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "旋臂搅动星河。深黑宇宙中倾斜的螺旋星系，旋臂与尘埃细节（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "星系",
+      "星河",
+      "宇宙",
+      "螺旋",
+      "深空",
+      "天文",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "深黑宇宙中倾斜的螺旋星系，旋臂与尘埃细节",
+    "image": "/v2/gallery/2026-12-19-r11-phone-11.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-11.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-12",
+    "title": "山巅基督",
+    "sub": "山巅展开怀抱",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 999,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "山巅展开怀抱。里约基督像展开双臂，俯瞰海湾、城市与落日（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "基督像",
+      "里约",
+      "落日",
+      "海湾",
+      "城市",
+      "地标",
+      "手机参考二创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "里约基督像展开双臂，俯瞰海湾、城市与落日",
+    "image": "/v2/gallery/2026-12-19-r11-phone-12.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-12.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-13",
+    "title": "蓝林仰望",
+    "sub": "蓝林深处有光",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1003,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "蓝林深处有光。深蓝冷调中仰望树冠剪影，枝叶间透出蓝色天光（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "蓝林",
+      "树冠",
+      "剪影",
+      "仰拍",
+      "深蓝",
+      "夜景",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "dark"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "深蓝冷调中仰望树冠剪影，枝叶间透出蓝色天光",
+    "image": "/v2/gallery/2026-12-19-r11-phone-13.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-13.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-14",
+    "title": "翠岭千重",
+    "sub": "翠岭一重又一重",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1007,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "翠岭一重又一重。俯瞰翠绿山岭，薄雾与明暗坡面层层（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "航拍",
+      "山岭",
+      "翠绿",
+      "薄雾",
+      "层峦",
+      "群山",
+      "手机参考二创"
+    ],
+    "colors": [
+      "green",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "俯瞰翠绿山岭，薄雾与明暗坡面层层",
+    "image": "/v2/gallery/2026-12-19-r11-phone-14.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-14.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-15",
+    "title": "碎金滩",
+    "sub": "碎金漫过浅滩",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1011,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "碎金漫过浅滩。金色斜阳下，浪花漫上沙滩的碎金反光（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "金滩",
+      "浪花",
+      "沙滩",
+      "夕阳",
+      "碎金",
+      "海浪",
+      "手机参考二创"
+    ],
+    "colors": [
+      "gold",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "金色斜阳下，浪花漫上沙滩的碎金反光",
+    "image": "/v2/gallery/2026-12-19-r11-phone-15.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-15.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-16",
+    "title": "枯树晴空",
+    "sub": "枯树与蓝天对望",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1015,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "枯树与蓝天对望。湛蓝天空下的苍白枯树与草地远山（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "枯树",
+      "蓝天",
+      "孤树",
+      "草地",
+      "极简",
+      "晴空",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "green"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "湛蓝天空下的苍白枯树与草地远山",
+    "image": "/v2/gallery/2026-12-19-r11-phone-16.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-16.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-17",
+    "title": "银河雪峰",
+    "sub": "星河垂落雪峰",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1019,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "星河垂落雪峰。银河横贯夜空，下方雪山剪影与暗色针叶林（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "银河",
+      "星空",
+      "雪山",
+      "夜色",
+      "星野",
+      "摄影",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "dark",
+      "white"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "银河横贯夜空，下方雪山剪影与暗色针叶林",
+    "image": "/v2/gallery/2026-12-19-r11-phone-17.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-17.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-18",
+    "title": "绿谷晨雾",
+    "sub": "绿谷晨雾未散",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1023,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "绿谷晨雾未散。无人机视角的翠绿山谷与晨雾，层叠山脊（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "山谷",
+      "晨雾",
+      "翠绿",
+      "山脊",
+      "航拍",
+      "云雾",
+      "手机参考二创"
+    ],
+    "colors": [
+      "green",
+      "white"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "无人机视角的翠绿山谷与晨雾，层叠山脊",
+    "image": "/v2/gallery/2026-12-19-r11-phone-18.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-18.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-19",
+    "title": "紫日枝影",
+    "sub": "紫日挂在枝头",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1027,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "紫日挂在枝头。紫红暮空中的鲜红圆日，前景枯枝剪影（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "紫红",
+      "红日",
+      "枯枝",
+      "暮色",
+      "剪影",
+      "晚霞",
+      "手机参考二创"
+    ],
+    "colors": [
+      "blue",
+      "red",
+      "dark"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "紫红暮空中的鲜红圆日，前景枯枝剪影",
+    "image": "/v2/gallery/2026-12-19-r11-phone-19.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-19.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r11-phone-20",
+    "title": "极光雪谷",
+    "sub": "极光铺满雪谷",
+    "category": "landscape",
+    "device": "phone",
+    "ratio": "9:16",
+    "res": "1080×1920",
+    "likes": 1031,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "极光铺满雪谷。极光横跨夜空，雪山与冰湖倒影（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "手机壁纸",
+      "极光",
+      "雪山",
+      "极夜",
+      "星空",
+      "冰湖",
+      "夜景",
+      "手机参考二创"
+    ],
+    "colors": [
+      "green",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "极光横跨夜空，雪山与冰湖倒影",
+    "image": "/v2/gallery/2026-12-19-r11-phone-20.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r11-phone-20.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-01",
+    "title": "雪路朝雾",
+    "sub": "雪路伸向晨雾",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 945,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "雪路伸向晨雾。雪后雾凇林间一条雪路，居中透视，远处薄雾（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "雪路",
+      "雾凇",
+      "雪林",
+      "冬日",
+      "极简",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "white",
+      "blue",
+      "dark"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "雪后雾凇林间一条雪路，居中透视，远处薄雾",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-01.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-01.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-02",
+    "title": "极光碎石",
+    "sub": "极光落进原野",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 949,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "极光落进原野。深蓝夜色中的紫粉极光与孤树剪影（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "极光",
+      "星夜",
+      "孤树",
+      "奇幻",
+      "深蓝",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "blue",
+      "green"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "深蓝夜色中的紫粉极光与孤树剪影",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-02.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-02.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-03",
+    "title": "海上落日",
+    "sub": "落日与我们",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 953,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "落日与我们。海上落日与两个划桨者的剪影，橙红海面（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "海上落日",
+      "剪影",
+      "晚霞",
+      "海面",
+      "治愈",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "gold",
+      "red",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "海上落日与两个划桨者的剪影，橙红海面",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-03.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-03.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-04",
+    "title": "樱野晴空",
+    "sub": "樱花开在塬上",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 957,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "樱花开在塬上。晴空下的粉色樱花大树与绿色草地（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "樱花",
+      "草地",
+      "晴天",
+      "春日",
+      "明快",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "晴空下的粉色樱花大树与绿色草地",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-04.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-04.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-05",
+    "title": "蓝花原野",
+    "sub": "蓝花铺到天边",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 961,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "蓝花铺到天边。蓝色花海、白云与远山（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "蓝花",
+      "花海",
+      "蓝天",
+      "白云",
+      "春日",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "blue",
+      "white",
+      "green"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "蓝色花海、白云与远山",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-05.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-05.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-06",
+    "title": "山湖远眺",
+    "sub": "山湖入画来",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 965,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "山湖入画来。俯瞰绿色山岭与深蓝湖湾，云影薄雾（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "山湖",
+      "航拍",
+      "翠岭",
+      "湖湾",
+      "云影",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "green",
+      "blue"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "俯瞰绿色山岭与深蓝湖湾，云影薄雾",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-06.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-06.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-07",
+    "title": "岩峰野花",
+    "sub": "岩峰下的野花",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 969,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "岩峰下的野花。岩峰石林与开满野花的草甸，斜阳金山（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "岩峰",
+      "野花",
+      "草甸",
+      "蓝天",
+      "高山",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "green",
+      "blue",
+      "gold"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "岩峰石林与开满野花的草甸，斜阳金山",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-07.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-07.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-08",
+    "title": "向日葵田",
+    "sub": "向日葵追着光",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 973,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "向日葵追着光。向日葵花田与蓝天白云，明快乡野（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "向日葵",
+      "花田",
+      "蓝天",
+      "白云",
+      "乡野",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "gold",
+      "blue",
+      "green"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "向日葵花田与蓝天白云，明快乡野",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-08.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-08.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-09",
+    "title": "海天一线",
+    "sub": "海天只剩一线",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 977,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "海天只剩一线。极简海天一线：浅蓝天空与平静青蓝海面（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "海天一线",
+      "极简",
+      "青蓝",
+      "留白",
+      "平静",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "blue",
+      "white"
+    ],
+    "styles": [
+      "minimal"
+    ],
+    "alt": "极简海天一线：浅蓝天空与平静青蓝海面",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-09.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-09.webp",
+    "legacy": false,
+    "featured": false
+  },
+  {
+    "slug": "2026-12-19-r12-desktop-10",
+    "title": "星夜彗尾",
+    "sub": "彗星划过星夜",
+    "category": "landscape",
+    "device": "desktop",
+    "ratio": "16:9",
+    "res": "1920×1080",
+    "likes": 981,
+    "author": "浮光宇宙",
+    "role": "AI 造梦师 · 参考二创",
+    "date": "2026.12.19",
+    "desc": "彗星划过星夜。星空、彗星与远山灯火，深蓝夜空（AI 参考二创：图生图重绘，非原创、非真实照片；参考截图不入站）",
+    "tags": [
+      "自然风景",
+      "电脑壁纸",
+      "16:9",
+      "星空",
+      "彗星",
+      "银河",
+      "山脉",
+      "夜景",
+      "电脑参考二创"
+    ],
+    "colors": [
+      "blue",
+      "gold",
+      "dark"
+    ],
+    "styles": [
+      "photo"
+    ],
+    "alt": "星空、彗星与远山灯火，深蓝夜空",
+    "image": "/v2/gallery/2026-12-19-r12-desktop-10.webp",
+    "thumb": "/v2/thumbs/2026-12-19-r12-desktop-10.webp",
+    "legacy": false,
+    "featured": false
   }
 ]

@@ -57,7 +57,7 @@ export async function runApiSuite({ base, dataDir, restart, root }) {
   const PHONE = works.filter(w => w.device === 'phone').length
   const DESKTOP = works.filter(w => w.device === 'desktop').length
   const LAST_PAGE = Math.ceil(ALL / 12)
-  const MAX_LIMIT = 96 // 与 lib/fuguang/validation.ts MAX_LIMIT 对齐（R9：馆藏 68，上限 96）
+  const MAX_LIMIT = 240 // 与 lib/fuguang/validation.ts MAX_LIMIT 对齐（R13：馆藏 110，上限 240；R9 时 96）
   // FUGUANG_DATA_DIR is the store root itself (files: likes.json, downloads.json, submissions.json, rate-limit.json).
   const dataFile = name => path.join(dataDir, name)
   const readDataFile = name => {

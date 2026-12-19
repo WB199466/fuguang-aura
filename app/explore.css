@@ -1593,10 +1593,13 @@ html:has(.wallpaper-page) { scroll-padding-top: 86px; }
 .fg-explore .today-poem-line cite { font-style: normal; color: var(--gold-200); }
 .fg-explore .today-poem-empty { color: var(--muted); font-size: 13px; }
 
-/* 无黄历/诗词来源时：两张「今日上新」说明卡（2026-12-18 起双轨制：12 原创 + 20 参考二创） */
+/* 无黄历/诗词来源时：「今日上新」说明卡（2026-12-18 双轨 2 张；2026-12-19 起三轨 3 张：原创 + 手机参考二创 + 电脑参考二创） */
 .fg-explore .today-tracks {
   display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
   gap: clamp(16px, 2vw, 26px); align-items: stretch;
+}
+.fg-explore .today-tracks[data-tracks="3"] {
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.04fr) minmax(0, 1.04fr);
 }
 .fg-explore .today-track {
   position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start;
@@ -1618,16 +1621,24 @@ html:has(.wallpaper-page) { scroll-padding-top: 86px; }
 .fg-explore .today-track--originals .today-almanac-kicker { color: #8a3a2c; }
 .fg-explore .today-track--originals .today-track-desc { color: rgba(43, 21, 18, .74); }
 .fg-explore .today-track--originals .text-link { color: #7c2019; border-color: rgba(124, 32, 25, .4); }
-.fg-explore .today-track--reference-edits {
+.fg-explore .today-track--reference-edits,
+.fg-explore .today-track--reference-phone,
+.fg-explore .today-track--reference-desktop {
   background:
     radial-gradient(90% 80% at 100% 100%, rgba(180, 30, 36, .16), transparent 60%),
     linear-gradient(160deg, #1b0d0d 0%, #140a0b 62%, #0c0606 100%);
 }
-.fg-explore .today-track--reference-edits::before {
+.fg-explore .today-track--reference-edits::before,
+.fg-explore .today-track--reference-phone::before,
+.fg-explore .today-track--reference-desktop::before {
   content: "藏"; color: rgba(235, 201, 138, .05);
 }
-.fg-explore .today-track--reference-edits .today-almanac-kicker { color: var(--gold-400); }
-.fg-explore .today-track--reference-edits .today-track-desc { color: var(--text-soft); }
+.fg-explore .today-track--reference-edits .today-almanac-kicker,
+.fg-explore .today-track--reference-phone .today-almanac-kicker,
+.fg-explore .today-track--reference-desktop .today-almanac-kicker { color: var(--gold-400); }
+.fg-explore .today-track--reference-edits .today-track-desc,
+.fg-explore .today-track--reference-phone .today-track-desc,
+.fg-explore .today-track--reference-desktop .today-track-desc { color: var(--text-soft); }
 .fg-explore .today-track .today-almanac-kicker { position: relative; }
 .fg-explore .today-track-count {
   position: relative; font-family: var(--serif); font-weight: 600;
@@ -1731,7 +1742,8 @@ html:has(.wallpaper-page) { scroll-padding-top: 86px; }
 }
 @media (max-width: 900px) {
   .fg-explore .today-brief { grid-template-columns: 1fr; }
-  .fg-explore .today-tracks { grid-template-columns: 1fr; }
+  .fg-explore .today-tracks,
+  .fg-explore .today-tracks[data-tracks="3"] { grid-template-columns: 1fr; }
   .fg-explore .daily-item { grid-template-columns: minmax(0, 1fr) 120px 20px; }
   .fg-explore .daily-item-when { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 10px; }
   .fg-explore .daily-item-text { grid-column: 1; }

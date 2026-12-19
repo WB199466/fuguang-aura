@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-19",
+  "theme": "浮光宇宙-鎏金 · 山河十二帧",
+  "headline": "鎏金 · 山河十二帧",
+  "intro": "12 张原创《鎏金 · 山河十二帧》领衔今日主题；另有 20 张手机参考二创、10 张电脑参考二创同日入馆藏。42 张新作，一次上新。",
+  "calendar": null,
+  "poem": null,
+  "tracks": [
+    {
+      "key": "originals",
+      "label": "今日原创",
+      "labelEn": "ORIGINALS",
+      "count": "12",
+      "countUnit": "张",
+      "title": "鎏金 · 山河十二帧",
+      "desc": "文生图原创，今日主题的 12 张 9:16 新作。作品归馆藏，主题归今天。",
+      "href": "#today-works",
+      "linkLabel": "看今日 12 张原创"
+    },
+    {
+      "key": "reference-phone",
+      "label": "今日同场 · 参考二创",
+      "labelEn": "ALSO IN",
+      "count": "20",
+      "countUnit": "张",
+      "title": "手机参考二创 · 二十帧",
+      "desc": "参考二创（图生图）同日入馆藏：基于内部手机参考截图重绘，非原创、非真实照片；参考截图不入站，不计入今日原创主题。",
+      "href": "/explore?q=手机参考二创",
+      "linkLabel": "看手机参考二创"
+    },
+    {
+      "key": "reference-desktop",
+      "label": "今日同场 · 参考二创",
+      "labelEn": "ALSO IN",
+      "count": "10",
+      "countUnit": "张",
+      "title": "电脑参考二创 · 十帧",
+      "desc": "参考二创（图生图）同日入馆藏：基于内部电脑参考截图重绘，非原创、非真实照片；参考截图不入站，不计入今日原创主题。",
+      "href": "/explore?q=电脑参考二创",
+      "linkLabel": "看电脑参考二创"
+    }
+  ],
+  "works": [
+    "2026-12-19-r10-01-jinwu-poxiao",
+    "2026-12-19-r10-02-yunhai-jinding",
+    "2026-12-19-r10-03-huyang-jinqiu",
+    "2026-12-19-r10-04-jinling-titian",
+    "2026-12-19-r10-05-jinmailang",
+    "2026-12-19-r10-06-jinpu",
+    "2026-12-19-r10-07-yinxing-changjie",
+    "2026-12-19-r10-08-hegui-jintan",
+    "2026-12-19-r10-09-xueshan-jinguan",
+    "2026-12-19-r10-10-jinhe-chenwu",
+    "2026-12-19-r10-11-jinsong-wuling",
+    "2026-12-19-r10-12-muhai-rongjin"
+  ],
+  "release": "2026-12-19",
+  "status": "approved",
+  "demo": false,
+  "updatedAt": "2026-12-20T00:40:00+08:00"
+}
