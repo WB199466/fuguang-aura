@@ -605,7 +605,7 @@ function assertDialogWork(d, w, seq, label, opts = {}) {
 export async function runExploreSuite(ctx) {
   const s = new Suite(
     'explore',
-    `首页 /explore：8 品类 / ${N_ALL} 作品 / 初始 12 / 手机 ${N_PHONE} / 叠加 6 / 搜索 / 空态 / 排序 / 加载更多 / 详情 / 喜欢 / 下载 / 投稿 / 深链 / 移动菜单 / 无 console 错误`,
+    `首页 /explore：8 品类 / ${N_ALL} 作品 / 初始 12 / 手机 ${N_PHONE} / 叠加 ${N_STACK} / 搜索 / 空态 / 排序 / 加载更多 / 详情 / 喜欢 / 下载 / 投稿 / 深链 / 移动菜单 / 无 console 错误`,
   )
   BASE = ctx.base
   DATA_DIR = ctx.dataDir || ''
@@ -875,9 +875,9 @@ export async function runExploreSuite(ctx) {
     })
 
     /* ---------------------------------------------------------------------- */
-    /* EX-05 叠加筛选 6                                                        */
+    /* EX-05 叠加筛选（数量随馆藏动态）                                         */
     /* ---------------------------------------------------------------------- */
-    await s.check('EX-05', '叠加筛选：手机 + 国风 + 红 = 6；再加风格「国风插画」仍 6；aria-pressed/URL 同步；清空筛选回 36/12', async () => {
+    await s.check('EX-05', `叠加筛选：手机 + 国风 + 红 = ${N_STACK}；再加风格「国风插画」= ${N_STACK_STYLE}；aria-pressed/URL 同步；清空筛选回 12/${N_ALL}`, async () => {
       const { page } = await openPage({ name: 'ex05-combo' })
       try {
         await waitFilter(page, {}, { label: '初始' })
@@ -887,19 +887,27 @@ export async function runExploreSuite(ctx) {
         assertEqual(parseStatus(st.status).total, N_GUOFENG_PHONE, '国风 + 手机数量')
         st = await clickExpect(page, '#colorChips button.chip[data-value="red"]', { category: 'guofeng', device: 'phone', color: 'red' }, { label: '国风 + 手机 + 红' })
         assertEqual(parseStatus(st.status).total, N_STACK, '手机 + 国风 + 红数量')
+        // R17：馆藏 132 后该组合 21 张 > 12，首屏 12 张需加载更多，断言随数据参数化。
+        assertEqual(st.cards.length, Math.min(12, N_STACK), '叠加筛选首屏卡片数')
+        assertEqual(st.loadMoreVisible, N_STACK > 12, '叠加筛选加载更多显隐应与结果数一致')
+        if (st.cards.length < N_STACK) st = await loadMoreUntil(page, N_STACK, '叠加筛选加载更多')
         assertEqual(st.cards.length, N_STACK, '叠加筛选后全部渲染')
-        assertEqual(st.loadMoreVisible, false, '不足一页时不应显示加载更多')
+        assertDeepEqual(st.cards, model({ category: 'guofeng', device: 'phone', color: 'red' }).map((w) => w.slug), '叠加筛选全量顺序应等于 hot 模型')
+        assertEqual(st.loadMoreVisible, false, '全部加载完后不应显示加载更多')
+        assertEqual(st.endVisible, true, '全部加载完后应显示结束态')
         assert(st.status.includes(`筛选出 ${N_STACK} 张`), `叠加筛选状态条应「筛选出 ${N_STACK} 张」：${st.status}`)
         assertEqual(st.emptyVisible, false, '有结果不应显示空态')
         assertDeepEqual(st.params, { category: 'guofeng', device: 'phone', color: 'red' }, 'URL 应同步为 category→device→color')
         assertDeepEqual(st.activeCat.filter((v) => v !== 'all'), ['guofeng'], '分类激活态')
         assertDeepEqual(st.activeColor.filter((v) => v !== 'all'), ['red'], '色系激活态')
         assertDeepEqual(st.activeDevice, ['phone'], '设备激活态')
-        await shot(page, 'explore-05-combo-phone-guofeng-red-6')
+        await shot(page, 'explore-05-combo-phone-guofeng-red')
 
         // 再加风格 guofeng（国风插画）→ 仍应为 6
         st = await clickExpect(page, '#styleChips button.chip[data-value="guofeng"]', { category: 'guofeng', device: 'phone', color: 'red', style: 'guofeng' }, { label: '再加风格 guofeng' })
         assertEqual(parseStatus(st.status).total, N_STACK_STYLE, '手机 + 国风 + 红 + 国风插画数量')
+        if (st.cards.length < N_STACK_STYLE) st = await loadMoreUntil(page, N_STACK_STYLE, '加风格后加载更多')
+        assertDeepEqual(st.cards, model({ category: 'guofeng', device: 'phone', color: 'red', style: 'guofeng' }).map((w) => w.slug), '加风格后全量顺序应等于 hot 模型')
         assertDeepEqual(st.params, { category: 'guofeng', device: 'phone', color: 'red', style: 'guofeng' }, 'URL 应含 style')
 
         // 清空筛选
@@ -1438,6 +1446,9 @@ export async function runExploreSuite(ctx) {
         const input1 = { device: 'phone', category: 'guofeng', color: 'red', sort: 'old' }
         let st = await waitFilter(page, input1, { label: '深链 4 参数' })
         const deepN = model(input1).length
+        // R17：馆藏 132 后深链组合 21 张 > 12，首屏仍是 12，需先加载更多再比对完整顺序。
+        assertEqual(st.cards.length, Math.min(12, deepN), '深链 4 参数首屏卡片数')
+        if (st.cards.length < deepN) st = await loadMoreUntil(page, deepN, '深链 4 参数加载更多')
         assertDeepEqual(st.cards, model(input1).map((w) => w.slug), '深链 4 参数结果与模型一致')
         assertEqual(st.cards.length, deepN, '深链 4 参数结果数')
         assertEqual(st.activeDevice.join(','), 'phone', '深链后设备 tab 高亮 phone')
@@ -1449,6 +1460,9 @@ export async function runExploreSuite(ctx) {
         const sel = page.locator('#sortSelect')
         await sel.selectOption('new')
         st = await waitFilter(page, { ...input1, sort: 'new' }, { label: '深链后改排序 new' })
+        const expNew = model({ ...input1, sort: 'new' })
+        assertEqual(st.cards.length, Math.min(12, expNew.length), '改排序 new 后首屏卡片数（排序切换重置分页）')
+        if (st.cards.length < expNew.length) st = await loadMoreUntil(page, expNew.length, '改排序 new 后加载更多')
         assertDeepEqual(st.cards, model({ ...input1, sort: 'new' }).map((w) => w.slug), '改排序 new 后顺序')
         assertEqual(st.params.sort, 'new', '改排序后 URL 应 sort=new')
         assertEqual(await page.evaluate(() => history.length), h0, '筛选/排序变化应使用 replaceState（history.length 不变）')

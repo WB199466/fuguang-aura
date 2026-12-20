@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-19T16:32:57.595Z",
+  "generatedAt": "2026-12-20T14:30:40.366Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "theme": "浮光宇宙-赤霄十二帧",
+      "headline": "赤霄十二帧",
+      "intro": "12 张原创《赤霄十二帧》领衔今日主题；另有 10 张电脑参考二创同日入馆藏。22 张新作，一次上新。",
+      "calendar": null,
+      "poem": null,
+      "tracks": [
+        {
+          "key": "originals",
+          "label": "今日原创",
+          "labelEn": "ORIGINALS",
+          "count": "12",
+          "countUnit": "张",
+          "title": "赤霄十二帧",
+          "desc": "文生图原创，今日主题的 12 张 9:16 新作。作品归馆藏，主题归今天。",
+          "href": "#today-works",
+          "linkLabel": "看今日 12 张原创"
+        },
+        {
+          "key": "reference-desktop",
+          "label": "今日同场 · 参考二创",
+          "labelEn": "ALSO IN",
+          "count": "10",
+          "countUnit": "张",
+          "title": "电脑参考二创 · 十帧",
+          "desc": "参考二创（图生图）同日入馆藏：基于内部电脑参考截图重绘，非原创、非真实照片；参考截图不入站，不计入今日原创主题。",
+          "href": "/explore?q=电脑参考二创 2026.12.20",
+          "linkLabel": "看电脑参考二创"
+        }
+      ],
+      "works": [
+        "2026-12-20-r16-01-cuihuo-chengfeng",
+        "2026-12-20-r16-02-yijian-poxiao",
+        "2026-12-20-r16-03-zhuque-liaoyuan",
+        "2026-12-20-r16-04-chicheng-qiandeng",
+        "2026-12-20-r16-05-chili-yueyuan",
+        "2026-12-20-r16-06-bailu-xianhuo",
+        "2026-12-20-r16-07-zhangu-zhenhai",
+        "2026-12-20-r16-08-guizhou-zhaoye",
+        "2026-12-20-r16-09-xueling-chiqi",
+        "2026-12-20-r16-10-hongqiang-tingyu",
+        "2026-12-20-r16-11-chilian-zhaoye",
+        "2026-12-20-r16-12-yijian-guigui"
+      ],
+      "release": "2026-12-20",
+      "status": "approved",
+      "demo": false,
+      "updatedAt": "2026-12-20T22:45:00+08:00"
+    },
     {
       "date": "2026-12-19",
       "theme": "浮光宇宙-鎏金 · 山河十二帧",
